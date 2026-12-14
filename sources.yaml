@@ -1,0 +1,110 @@
+# Settings for the messy source generator (step 7).
+# It reads the truth (data/truth/) and writes what the pipeline gets to see
+# (data/sources/) plus the hidden answer key (data/answer_key/).
+
+seed: 7
+paths:
+  truth_dir: data/truth
+  output_dir: data/sources
+  answer_key_dir: data/answer_key
+  llm_cache_dir: data/llm_cache          # written texts, so reruns are free and identical
+
+llm:
+  enabled: true                          # false = plain templates, no API calls (offline/testing)
+  model: deepseek/deepseek-v4.1-flash-1017
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY        # read from .env
+  temperature: 1.0
+  max_tokens: 400
+  reasoning: false                       # this model thinks by default; not needed for short messages
+  parallel_requests: 8
+
+# ---------- Free-text reports (intake) ----------
+reports:
+  # Share of truth records that someone writes a report about.
+  share:
+    fault: 0.20
+    maintenance: 0.25
+    delay: 0.30
+    delay_fleet_fault: 0.60              # fault delays get reported more often
+    cleaning: 0.40
+    complaint: 1.00
+  # Shares of all non-complaint reports:
+  mixed_share: 0.10                      # one report, two record types (fault + repair, delay + fault)
+  duplicate_share: 0.05                  # a second person reports the same fault
+  missing_set_share: 0.05                # no set mentioned: the assistant should ask
+  mixed_repair_within_hours: 6           # "found it and fixed it": repair started this soon
+  typo_rate: 0.02                        # per word, not in IDs or numbers
+  typo_roles: [driver, crew, depot_staff, passenger]
+
+  # How people refer to sets and coaches in free text ({n} = 101, {pos} = 3).
+  set_forms: ["S{n}", "{n}", "set {n}", "unit {n}", "Set {n}"]
+  coach_forms: ["coach {pos}", "car {pos}", "C{pos}", "coach {pos}"]
+  cafe_forms: ["cafe car", "the buffet", "cafe coach"]
+
+  roles:
+    driver: "a train driver. Terse, radio style, abbreviations, 24h times, no greeting."
+    crew: "an on-board train manager. Chatty, full sentences, mentions passengers."
+    depot_staff: "a depot technician. Technical shorthand, mostly lowercase, job-focused."
+    inspector: "a fleet inspector. Formal, short labelled lines like 'Unit:' or 'Finding:'."
+    control: "a control room controller. Log style, starts with the time, clipped."
+    passenger: "a passenger writing to customer services."
+  passenger_moods: [annoyed, polite, sarcastic, furious, disappointed, matter-of-fact]
+
+  non_fault_reasons:                     # flavour for non-fault delays (the truth only has the category)
+    operations: [crew arrived late, late running of the previous service, dispatch delay, platform change]
+    infrastructure: [signal failure, points failure, temporary speed restriction, overhead line problem]
+    external: [trespasser on the line, police incident, bad weather, passenger taken ill]
+
+# ---------- Structured exports (other systems) ----------
+exports:
+  coverage: 0.95                         # share of truth rows that made it into each export
+
+  fault_log:
+    date_format: "%d/%m/%Y %H:%M"
+    set_format: "{n}"
+    misc_code_share: 0.05                # entries filed under the catch-all code
+    # Legacy codes of the fault system: several taxonomy fault types share one code.
+    codes:
+      DR10: {description: Door system fault, fault_types: [DOR-01, DOR-02]}
+      DR20: {description: Door step fault, fault_types: [DOR-03]}
+      DR30: {description: Internal door fault, fault_types: [DOR-04]}
+      AC10: {description: Saloon climate control, fault_types: [HVC-01, HVC-02, HVC-03]}
+      AC20: {description: Cab climate control, fault_types: [HVC-04]}
+      WC10: {description: Toilet unserviceable, fault_types: [TLT-01, TLT-02, TLT-03]}
+      WC20: {description: Toilet tank system, fault_types: [TLT-04]}
+      BR10: {description: Brake system, fault_types: [BRK-01, BRK-02]}
+      TR10: {description: Traction system, fault_types: [TRC-01, TRC-02]}
+      HV10: {description: High voltage / pantograph, fault_types: [PWR-01, PWR-02]}
+      LV10: {description: Auxiliary supply, fault_types: [PWR-03]}
+      CP10: {description: Coupler, fault_types: [CPL-01]}
+      RG10: {description: Running gear, fault_types: [BOG-01, BOG-02]}
+      SF10: {description: Fire detection, fault_types: [SAF-01]}
+      SF20: {description: Passenger alarm, fault_types: [SAF-02]}
+      CB10: {description: Cab equipment, fault_types: [CAB-01, CAB-02]}
+      PI10: {description: PIS / PA, fault_types: [PIS-01, PIS-02]}
+      PI20: {description: Reservation display, fault_types: [PIS-03]}
+      LT10: {description: Lighting, fault_types: [LGT-01, LGT-02]}
+      IN10: {description: Seats and interior trim, fault_types: [INT-01, INT-02]}
+      IN20: {description: Passenger power / wifi, fault_types: [INT-03, INT-04]}
+      CT10: {description: Catering equipment, fault_types: [CAT-01, CAT-02]}
+      XX99: {description: Other / miscellaneous, fault_types: []}
+
+  exam_schedule:
+    date_format: "%d-%b-%Y"
+    set_format: "TS-{n}"
+    exam_names: {E1: A-EXAM, E2: B-EXAM, E3: C-EXAM}
+
+  delay_log:
+    date_format: "%Y-%m-%dT%H:%M"
+    set_format: "Set {n}"
+    min_minutes: 3                       # shorter delays aren't logged
+    unit_known_share: 0.8                # fleet delays: unit filled in
+    cause_codes: {fleet faults: FL, operations: OP, infrastructure: IN, external: EX}
+    station_codes:
+      Northgate: NGT
+      Harbourside: HBS
+      Westbrook: WBK
+      Kingsmere: KGM
+      Ashford Vale: ASV
+      Rivermouth: RVM

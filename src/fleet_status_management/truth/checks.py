@@ -23,7 +23,7 @@ def soft_check(condition: bool | np.bool_, message: str) -> None:
 
 def links(child: pd.Series, parent: pd.Series) -> bool:
     """Every non-empty value in child exists in parent (a foreign key)."""
-    return child.dropna().isin(parent).all()
+    return bool(child.dropna().isin(parent).all())
 
 
 def check_fleet(trainsets: pd.DataFrame, coaches: pd.DataFrame) -> None:

@@ -72,15 +72,15 @@ def generate_complaints(services: pd.DataFrame, coaches: pd.DataFrame, defects: 
     active = active[(active["raised_date"] <= active["sched_departure"])
                     & (active["fixed_at"].isna() | (active["fixed_at"] > active["sched_departure"]))]
     complain = rng.random(len(active)) < settings["per_visible_fault_per_service"]
-    for row in active[complain].itertuples():
-        coach = row.coach_id if isinstance(row.coach_id, str) else str(rng.choice(coaches_by_set[row.set_id]))
-        add(row.service_id, [row.set_id], topic_for(row.fault_type, row.system), row.defect_id, coach)
+    for row in active[complain].to_dict("records"):
+        coach = row["coach_id"] if isinstance(row["coach_id"], str) else str(rng.choice(coaches_by_set[row["set_id"]]))
+        add(row["service_id"], [row["set_id"]], topic_for(row["fault_type"], row["system"]), row["defect_id"], coach)
 
     # 2. Delays: each delay point brings Poisson(minutes x rate) complaints.
-    for delay in delays.itertuples():
-        defect_id = delay.caused_by_defect_id if isinstance(delay.caused_by_defect_id, str) else None
-        for _ in range(rng.poisson(delay.minutes * settings["per_delay_minute"])):
-            add(delay.service_id, sets_of_service[delay.service_id], "delay", defect_id)
+    for delay in delays.to_dict("records"):
+        defect_id = delay["caused_by_defect_id"] if isinstance(delay["caused_by_defect_id"], str) else None
+        for _ in range(rng.poisson(delay["minutes"] * settings["per_delay_minute"])):
+            add(delay["service_id"], sets_of_service[delay["service_id"]], "delay", defect_id)
 
     # 3. Cleanliness, per set: rate scales with the set's latest cleaning score.
     done = cleaning.dropna(subset=["date_completed"]).sort_values("date_completed")
@@ -89,8 +89,8 @@ def generate_complaints(services: pd.DataFrame, coaches: pd.DataFrame, defects: 
                         left_on="sched_departure", right_on="date_completed", by="set_id")
     score = ran["score"].fillna(CLEANLINESS_REFERENCE_SCORE)
     rate = settings["cleanliness_rate_per_set_service"] * (11 - score) / (11 - CLEANLINESS_REFERENCE_SCORE)
-    for row in ran[rng.random(len(ran)) < rate].itertuples():
-        add(row.service_id, [row.set_id], "cleanliness", coach_id=None)
+    for row in ran[rng.random(len(ran)) < rate].to_dict("records"):
+        add(row["service_id"], [row["set_id"]], "cleanliness", coach_id=None)
 
     # 4. Unrelated background complaints, per service.
     for service_id, set_ids in sets_of_service.items():

@@ -30,15 +30,15 @@ class Odometer:
         self.first_day = by_day.index[0]
         self.last_day = by_day.index[-1]
         self.start_mileage = start_mileage
-        self.avg_daily_km = (by_day.iloc[-1] - start_mileage) / len(by_day)
+        self.avg_daily_km = (float(by_day.iloc[-1]) - start_mileage) / len(by_day)
 
     def km_at(self, day: pd.Timestamp) -> float:
         """Odometer at the end of `day`."""
         if day < self.first_day:  # before the window: assume an average day's running
             return self.start_mileage - (self.first_day - day).days * self.avg_daily_km
         if day > self.last_day:
-            return self.by_day.iloc[-1] + (day - self.last_day).days * self.avg_daily_km
-        return self.by_day.loc[day]
+            return float(self.by_day.iloc[-1]) + (day - self.last_day).days * self.avg_daily_km
+        return float(self.by_day.loc[day])
 
     def day_reaching(self, target_km: float) -> pd.Timestamp:
         """First day the odometer reaches target_km."""
@@ -93,19 +93,22 @@ def generate_exams(trainsets: pd.DataFrame, services: pd.DataFrame, exam_types: 
     for set_id, start_mileage in zip(trainsets["set_id"], trainsets["start_mileage_km"]):
         odo = Odometer(odometer[set_id], start_mileage)
 
-        for exam in exam_types.itertuples():
-            duration = pd.Timedelta(hours=exam.duration_hours)
+        for exam in exam_types.to_dict("records"):
+            exam_type = str(exam["exam_type"])
+            interval_days = int(exam["interval_days"])
+            interval_km = float(exam["interval_km"])
+            duration = pd.Timedelta(hours=float(exam["duration_hours"]))
 
             # Where the set is in this exam's cycle at the start: the last exam
             # was done somewhere within one cycle before the window.
-            km_cycle_days = exam.interval_km / odo.avg_daily_km if odo.avg_daily_km else math.inf
-            cycle_days = min(exam.interval_days, km_cycle_days)
+            km_cycle_days = interval_km / odo.avg_daily_km if odo.avg_daily_km else math.inf
+            cycle_days = min(interval_days, km_cycle_days)
             last_done = start - pd.Timedelta(days=int(rng.uniform(0, cycle_days)))
             last_km = odo.km_at(last_done)
 
             while True:
-                due = min(last_done + pd.Timedelta(days=exam.interval_days),
-                          odo.day_reaching(last_km + exam.interval_km))
+                due = min(last_done + pd.Timedelta(days=interval_days),
+                          odo.day_reaching(last_km + interval_km))
                 raised = max(due - random_days(exams["task_raised_days_before_due"], rng),
                              last_done + pd.Timedelta(days=1))
                 if raised > as_of:
@@ -121,7 +124,7 @@ def generate_exams(trainsets: pd.DataFrame, services: pd.DataFrame, exam_types: 
                     "planned_date": planned,
                     "campaign_category": str(rng.choice(categories, p=category_weights)),
                     "is_critical": bool(rng.random() < exams["critical_share"]),
-                    "exam_type": exam.exam_type,
+                    "exam_type": exam_type,
                 })
 
                 outcome = rng.random()

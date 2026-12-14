@@ -54,11 +54,11 @@ def generate_delays(services: pd.DataFrame, defects: pd.DataFrame, fault_types: 
         })
 
     # Fault delays, oldest defect first.
-    for defect in defects.sort_values("raised_date").itertuples():
-        if rng.random() >= delay_risk[defect.fault_type]:
+    for defect in defects.sort_values("raised_date").to_dict("records"):
+        if rng.random() >= delay_risk[defect["fault_type"]]:
             continue
-        set_services = services_by_set.get(defect.set_id, ran.iloc[:0])  # spares may have none
-        raised = defect.raised_date
+        set_services = services_by_set.get(defect["set_id"], ran.iloc[:0])  # spares may have none
+        raised = defect["raised_date"]
         running = set_services[(set_services["sched_departure"] <= raised)
                                & (set_services["sched_arrival"] > raised)]
         if len(running):
@@ -75,20 +75,20 @@ def generate_delays(services: pd.DataFrame, defects: pd.DataFrame, fault_types: 
             stops = stops_of[(service["origin"], service["destination"])]
             stop_index = 0
         minutes = rng.integers(settings["fault_minutes"][0], settings["fault_minutes"][1] + 1)
-        add(service["service_id"], stops[stop_index], minutes, "fleet faults", defect.defect_id)
+        add(service["service_id"], stops[stop_index], minutes, "fleet faults", defect["defect_id"])
 
     # Non-fault delays, per service (not per set).
     causes = list(settings["cause_weights"])
     cause_weights = np.array(list(settings["cause_weights"].values()))
     cause_weights = cause_weights / cause_weights.sum()
-    for service in ran.drop_duplicates("service_id").itertuples():
+    for service in ran.drop_duplicates("service_id").to_dict("records"):
         if rng.random() >= settings["non_fault_rate_per_service"]:
             continue
-        stops = stops_of[(service.origin, service.destination)]
+        stops = stops_of[(service["origin"], service["destination"])]
         n_points = 1 + rng.binomial(settings["max_points_per_service"] - 1, EXTRA_POINT_CHANCE)
         for location in rng.choice(stops, size=min(n_points, len(stops)), replace=False):
             minutes = rng.integers(settings["non_fault_minutes"][0], settings["non_fault_minutes"][1] + 1)
-            add(service.service_id, str(location), minutes, str(rng.choice(causes, p=cause_weights)))
+            add(service["service_id"], str(location), minutes, str(rng.choice(causes, p=cause_weights)))
 
     return pd.DataFrame(rows)
 
