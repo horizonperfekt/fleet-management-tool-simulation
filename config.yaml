@@ -1,0 +1,89 @@
+# Settings for the truth generator.
+# Change numbers here and rerun; the code should not need editing.
+
+simulation:
+  start_date: 2026-06-01
+  end_date: 2026-11-30
+  as_of: 2026-11-30          # "today" for status: open defects, overdue exams
+  seed: 115                   # same seed = same data every run
+
+paths:
+  seeds_dir: seeds
+  output_dir: data/truth
+
+fleet:
+  n_sets: 20                       # sets in the daily timetable
+  n_spare_sets: 2                  # extra sets that cover for sets in planned maintenance
+  n_coaches_options: [8, 10]       # each set gets one of these
+  coach_types:                     # how coaches in a set are typed by position
+    driving: [first, last]
+    first_class_share: 0.25        # share of the remaining coaches
+    cafe_coaches: 1
+  reliability:                     # hidden reliability_factor per set
+    mean: 1.0
+    spread: 0.25                   # lognormal sigma
+    bad_actors: 3                  # sets forced to a high factor
+    bad_actor_factor: [2.0, 3.0]   # range for those sets
+  start_mileage_km: [500000, 2500000]   # odometer range at simulation start
+
+services:
+  sets_required_per_service: 2
+  per_set_per_day: 2
+  cancel_rate: 0.01
+  stations: [Northgate, Harbourside, Westbrook, Kingsmere, Ashford Vale, Rivermouth]
+  lines:                           # services run a line end to end, in either direction
+    # stops in order; origin = first stop, destination = last (reversed on the way back)
+    # delays can happen at any stop
+    - {stops: [Northgate, Kingsmere, Harbourside], distance_km: 480, duration_min: 150}
+    - {stops: [Northgate, Ashford Vale, Westbrook], distance_km: 620, duration_min: 195}
+    - {stops: [Westbrook, Rivermouth, Harbourside], distance_km: 410, duration_min: 135}
+  first_departure: "06:00"
+  last_departure: "20:00"
+
+depot:
+  night_window: ["18:00", "23:00"]       # planned exams and repairs start in this window
+
+exams:
+  task_raised_days_before_due: [7, 21]   # when the task appears in the schedule
+  on_time_share: 0.85                    # planned on or before due date
+  late_days: [1, 10]                     # how late the rest are planned
+  skipped_share: 0.02                    # never carried out
+  cancelled_share: 0.03                  # maintenance event cancelled, rebooked later
+  campaign_category_weights: {routine: 0.65, comfort: 0.25, security: 0.10}
+  critical_share: 0.15                   # is_critical = true
+
+faults:
+  base_rate_per_set_per_week: 2          # multiplied by reliability_factor
+  severity_override_share: 0.10          # defect severity differs from default by 1
+  repair:
+    immediate_share: 0.50                # fixed within a day
+    deferred_days: [1, 14]               # the rest wait for a later slot
+    urgent_start_hours: [0.5, 3]         # breakdown-critical or severity 3: taken out of service
+                                         # (after finishing the current run)
+    duration_hours: [1, 8]
+  repeats:
+    share: 0.15                          # fixes that don't hold
+    gap_days: [1, 21]                    # time until the fault comes back
+
+delays:
+  non_fault_rate_per_service: 0.20       # delays from operations/infrastructure/external
+  cause_weights: {operations: 0.40, infrastructure: 0.40, external: 0.20}
+  fault_minutes: [5, 90]
+  non_fault_minutes: [2, 45]
+  max_points_per_service: 3
+
+complaints:
+  per_visible_fault_per_service: 0.05    # chance a passenger complains about an active visible fault
+  per_delay_minute: 0.004                # delay complaints scale with minutes
+  unrelated_rate_per_service: 0.02       # staff, other
+  cleanliness_rate_per_set_service: 0.01 # at a cleaning score of 7; scales with (11 - score) / 4
+  coach_known_share: 0.6                 # passenger names a coach
+
+cleaning:                                # cut-first
+  routine_every_days: 3
+  deep_every_days: 60
+  start_window: ["18:00", "21:00"]       # after the last arrival, done before the first departure
+  duration_hours: {routine: 2, deep: 8}
+  score_mean: {routine: 7.0, deep: 8.5}
+  score_sd: 1.5
+  score_range: [1, 10]

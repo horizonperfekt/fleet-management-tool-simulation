@@ -1,0 +1,4 @@
+exam_type,description,interval_days,interval_km,tolerance_days,duration_hours
+E1,light exam,14,10000,3,4
+E2,intermediate exam,60,40000,10,10
+E3,heavy exam,120,160000,14,48
