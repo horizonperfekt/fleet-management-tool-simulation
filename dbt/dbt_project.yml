@@ -1,0 +1,34 @@
+# The dbt project: what it's called, where things live, and default settings per folder.
+# Run dbt from this folder:  cd dbt  then  uv run dbt build
+name: fleet_status
+version: "1.0.0"
+profile: fleet_status          # which connection to use (see profiles.yml)
+
+model-paths: ["models"]
+seed-paths: ["seeds", "../seeds"]   # dbt's own lookup tables + the shared taxonomy (fault_types, exam_types)
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+# Settings the models read with {{ var('as_of') }}. Change on the command line:
+#   uv run dbt build --vars "{as_of: '2026-11-15'}"
+vars:
+  as_of: "2026-11-30"          # "today" for the status: the day the exports were taken
+  recent_days: 28              # "recent" window for fault and delay counts
+  repeat_days: 21              # same set, coach and fault type again within this = possible repeat
+  fault_match_hours: 24        # a reported fault matches a fault-log fault raised or closed within this many hours
+
+models:
+  fleet_status:
+    staging:
+      +materialized: table     # a stored copy, so the warehouse works without the CSVs
+                               # (a view would keep the relative CSV path and break when
+                               # opened from another folder)
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: table
+
+seeds:
+  fleet_status:
+    fault_types:
+      +column_types: {allowed_coach_types: varchar}   # mostly empty, so dbt can't guess its type

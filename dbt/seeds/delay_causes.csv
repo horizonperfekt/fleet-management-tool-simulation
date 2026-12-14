@@ -1,0 +1,5 @@
+cause_code,cause_category
+FL,fleet faults
+OP,operations
+IN,infrastructure
+EX,external

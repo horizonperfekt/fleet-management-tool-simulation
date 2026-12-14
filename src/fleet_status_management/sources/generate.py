@@ -51,14 +51,21 @@ def main() -> None:
     key_dir.mkdir(parents=True, exist_ok=True)
 
     # 1. Structured exports
-    fault_log, fault_key = exports.fault_log(truth, fault_types, settings, rng)
+    note_rng = np.random.default_rng([settings["seed"], 1])  # own stream: see exports.fault_log
+    fault_log, fault_key = exports.fault_log(truth, settings, rng, note_rng)
     exam_export, exam_key = exports.exam_schedule(truth, settings, rng)
     delay_export, delay_key = exports.delay_log(truth, settings, rng)
-    for name, df in [("fault_log", fault_log), ("fault_codes", exports.fault_codes(settings)),
-                     ("exam_schedule", exam_export), ("delay_log", delay_export)]:
+    cleaning_rng = np.random.default_rng([settings["seed"], 2])  # own stream: adding it changed nothing else
+    cleaning_export, cleaning_key = exports.cleaning_log(truth, settings, cleaning_rng)
+    for name, df in [("fleet_register", exports.fleet_register(truth, settings)),
+                     ("unit_allocation", exports.unit_allocation(truth, settings)),
+                     ("fault_log", fault_log), ("fault_codes", exports.fault_codes(settings)),
+                     ("exam_schedule", exam_export), ("delay_log", delay_export),
+                     ("cleaning_log", cleaning_export)]:
         df.to_csv(out_dir / f"{name}.csv", index=False)
         print(f"{name}: {len(df)} rows")
-    for name, df in [("fault_log", fault_key), ("exam_schedule", exam_key), ("delay_log", delay_key)]:
+    for name, df in [("fault_log", fault_key), ("exam_schedule", exam_key), ("delay_log", delay_key),
+                     ("cleaning_log", cleaning_key)]:
         df.to_csv(key_dir / f"{name}_key.csv", index=False)
 
     # 2. Free-text reports and complaints: choose, render facts, write

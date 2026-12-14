@@ -1,0 +1,86 @@
+﻿ref,kind,role,sent,text,answer_key_says,ok,note
+C00041,complaint,passenger,19/06/2026 22:33,"Dear Customer Services,
+
+I travelled on the 15:00 Harbourside to Northgate on 17 Jun 2026 and was seated in coach 9. I wanted to let you know, politely, that the table surface at my seat was in poor condition, with visible damage to the edging and surface. It looked as though it had been that way for some time, and I thought it worth reporting so it can be looked at. I hope this is helpful.","COMPLAINT: 15:00 17 Jun Harbourside-Northgate, coach 9, topic seats and interior",,
+C00147,complaint,passenger,20/07/2026 03:31,"Dear Customer Services,
+
+I am writing to raise a concern about the behaviour of a member of staff during my journey on the 13:00 Harbourside to Northgate service on 18 Jul 2026. When I asked for assistance with a seating query in coach 5, the member of staff responded curtly and made me feel as though I was an inconvenience rather than a fare-paying passenger. I appreciate that staff are busy, but I had hoped for a more helpful and courteous response, and I would be grateful if this could be looked into.
+
+Yours faithfully,
+[Name]","COMPLAINT: 13:00 18 Jul Harbourside-Northgate, coach 5, topic staff",,
+C00199,complaint,passenger,04/08/2026 18:48,"I'm writing about the 15:00 Westbrook to Northgate on 02 Aug 2026. The toilet on board wasn't working for the whole journey, which made things difficult. Please look into why this wasn't dealt with before the train left.","COMPLAINT: 15:00 02 Aug Westbrook-Northgate, topic toilets",,
+C00295,complaint,passenger,03/09/2026 09:32,"I'm writing about my journey on the 07:00 Harbourside to Westbrook on 01 Sep 2026, and I have to say the seat reservation system was a triumph of modern technology. Despite booking well in advance, I was treated to the sight of my reserved seat cheerfully displaying someone else's name, which sparked a delightful little negotiation at seven in the morning. It's impressive how a system can turn a simple trip into a game of musical chairs with strangers. Perhaps next time I'll book a seat and take a lucky guess where I might actually end up.","COMPLAINT: 07:00 01 Sep Harbourside-Westbrook, topic other",,
+C00373,complaint,passenger,22/09/2026 16:21,"I travelled on the 14:00 Northgate to Harbourside service on Sunday 20 September and would like to raise a problem with the onboard information screens. Throughout the journey the displays were either completely blank or showing details that didn't match where we actually were. As someone who relies on these screens to know when to get off, I found this quite unhelpful, and I'd be grateful if you could look into it.","COMPLAINT: 14:00 20 Sep Northgate-Harbourside, topic information",,
+C00566,complaint,passenger,07/11/2026 20:16,"I'm writing about the 15:00 Harbourside to Northgate yesterday, 06 Nov 2026. When I booked, I paid to reserve a specific seat, but on boarding I found that the reservation hadn't been set up at all and the seat was taken. I'd like to know why a piad reservation failed to appear and how you intend to put this right. Please treat this as a formal complaint.","COMPLAINT: 15:00 06 Nov Harbourside-Northgate, topic other",,
+C00585,complaint,passenger,12/11/2026 10:24,"Hello,
+
+I travelled on the 15:00 Harbourside to Westbrook service yesterday, and I'd like to raise a problem with the journey. I was in Coach 1, where the heating in the saloon wasn't working at all, so the carriage stayed cold for the whole trip. I appreciate these things can happen, but it made the journey rather uncomfortable, and I'd be grateful if it could be looked into. Thank you.","COMPLAINT: 15:00 11 Nov Harbourside-Westbrook, coach 1, topic temperature",,
+R00012,fault,crew,02/06/2026 09:51,"Morning, quick one for you — on S105 in coach 1 the door step isn't coming out when it sohuld, so passengers are having to manage a bit of a drop getting on and off. I first spotted it at 09:37 today and it's still the same now.","set S105 | FAULT: door step not deploying, coach 1, noticed 09:37 02 Jun",,
+R00033,delay,control,04/06/2026 10:09,"10:09 — T041, 07:00 Harbourside to Northgate today, arrived Northgate 27 late due to a points failure.","DELAY: T041 07:00 04 Jun Harbourside-Northgate, 27 min at Northgate, cause infrastructure",,
+R00058,delay+fault,driver,06/06/2026 11:35,"T071 08:00 Northgate to Harbourside, 49 late at Kingsmere. Radio u/s on Set 113.","set S113 | FAULT: train radio fault, noticed 09:02 06 Jun | DELAY: T071 08:00 06 Jun Northgate-Harbourside, 49 min at Kingsmere, cause fleet faults",,
+R00107,cleaning,inspector,13/06/2026 20:48,"Unit: S105
+Finding: Routine clean completed 20:33 today, scored 6/10. Interior fittings were generally acceptable but the floor areas were left noticeably grubby.","set S105 | CLEANING: routine, score 6/10, finished 20:33 13 Jun",,
+R00163,delay,control,19/06/2026 10:06,"10:06 — T011, the 06:00 Northgate to Harbourside today, arrived at Harbourside 38 min late. Knock-on from the preceding service running behind time.","DELAY: T011 06:00 19 Jun Northgate-Harbourside, 38 min at Harbourside, cause operations",,
+R00248,maintenance,depot_staff,27/06/2026 23:37,"119, C9 — seat was knackered, wouldn't recline. sorted it, job done 23:21 tonight.","set S119 | MAINTENANCE: repair of seat broken or recline not working, finished 23:21 27 Jun",,
+R00259,fault+repair,inspector,28/06/2026 22:22,"Unit: S116
+Finding: Brake fault alarm raised at 15:58 today, serious enough that the train may need to come out of service.
+Status: Rectified on the spot by myself/colleague, completed at 22:18.","set S116 | FAULT: brake fault alarm, noticed 15:58 28 Jun | MAINTENANCE: repair of brake fault alarm, finished 22:18 28 Jun",,
+R00265,maintenance,depot_staff,30/06/2026 00:13,"108 E1 light exam done 23:58 last night, all ok.","set S108 | MAINTENANCE: E1 exam, finished 23:58 29 Jun",,
+R00312,fault+repair,inspector,05/07/2026 03:59,"Unit: 109
+Finding: Main circuit breaker tripped at 19:09 yesterday evening; serious, train may have to come out of service.
+Rectified: Fixed on the spot with a colleague, completed 03:15 today.","set S109 | FAULT: main circuit breaker trip, noticed 19:09 04 Jul | MAINTENANCE: repair of main circuit breaker trip, finished 03:15 05 Jul",,
+R00348,maintenance,depot_staff,08/07/2026 18:36,"S113 E3 exam signed off, finished 18:02 today. All done, no issues.","set S113 | MAINTENANCE: E3 exam, finished 18:02 08 Jul",,
+R00382,delay+fault,driver,11/07/2026 19:20,"T052 14:00 Northgate–Westbrook toady, 71 late at Ashford Vale. Car 4 on 109 has a wheel flat.","set S109 | FAULT: wheel flat, coach 4, noticed 15:35 11 Jul | DELAY: T052 14:00 11 Jul Northgate-Westbrook, 71 min at Ashford Vale, cause fleet faults",,
+R00384,cleaning,inspector,11/07/2026 21:50,"Unit: routine clean completed 21:31 today.
+Score: 3/10.
+Finding: standard of cleaning poor, with visible grime remaining in the coach.","set NOT mentioned (truth: S113) -> assistant should ask | CLEANING: routine, score 3/10, finished 21:31 11 Jul",,
+R00411,cleaning,depot_staff,14/07/2026 22:54,"s113 routine clean done 22:04 tonight, score 5/10 - floors and seats ok but bins were still half flul and the toilet area needed another go over.","set S113 | CLEANING: routine, score 5/10, finished 22:04 14 Jul",,
+R00438,cleaning,depot_staff,16/07/2026 20:13,"unit 104 routine clean done 20:01, gave it 7/10. cab area fine but the floor down the saloon still had grime in the corners, could do with a better pass next time.","set S104 | CLEANING: routine, score 7/10, finished 20:01 16 Jul",,
+R00620,maintenance,depot_staff,02/08/2026 05:15,"111 done, 04:38. seat res display in car 2 was dead, repaired and tested ok.","set S111 | MAINTENANCE: repair of seat reservation display not working, finished 04:38 02 Aug",,
+R00625,delay+fault,driver,02/08/2026 12:46,"T021 06:00 Northgate to Westbrook today, 73 late at Northgate. Door on 122 C3 wouldn't open from outside.","set S122 | FAULT: external door fails to open, coach 3, noticed 18:43 01 Aug | DELAY: T021 06:00 02 Aug Northgate-Westbrook, 73 min at Northgate, cause fleet faults",,
+R00707,fault,crew,11/08/2026 19:52,"Set 115, coach 1 — one of the outside doors won't open, I noticed it at 19:39 today. Had passengers trying to get off through it and I had to send them along to the next one. Could smoeone take a look when we're nxet in?","set S115 | FAULT: external door fails to open, coach 1, noticed 19:39 11 Aug",,
+R00725,delay,driver,13/08/2026 18:16,"T092 15:00 Harbourside to Westbrook, 13 Aug, arrived Westbrook 3 late. eDlay down to previous service running behind time.","DELAY: T092 15:00 13 Aug Harbourside-Westbrook, 3 min at Westbrook, cause operations",,
+R00758,maintenance,depot_staff,17/08/2026 01:19,"unit 110 wheel flat on car 6 repaired, finished 00:24 today.","set S110 | MAINTENANCE: repair of wheel flat, finished 00:24 17 Aug",,
+R00873,fault+repair,depot_staff,27/08/2026 23:28,"112 traction converter tripped at 18:56 today, serious enough it was looking like the unit might have to come off. sorted on the spot by me and a colleague, dnoe by 22:47.","set S112 | FAULT: traction converter trip, noticed 18:56 27 Aug | MAINTENANCE: repair of traction converter trip, finished 22:47 27 Aug",,
+R00923,maintenance,depot_staff,01/09/2026 22:21,"repair done on C2 ext door not opening, completed 21:44 today.","set NOT mentioned (truth: S112) -> assistant should ask | MAINTENANCE: repair of external door fails to open, finished 21:44 01 Sep",,
+R00929,fault+repair,inspector,02/09/2026 06:06,"Unit: 103
+Finding: Traction converter tripped at 21:24 last night; serious enough that the unit may need to come out of service.
+Status: Rectified on the spot, completed 05:08 today.","set S103 | FAULT: traction converter trip, noticed 21:24 01 Sep | MAINTENANCE: repair of traction converter trip, finished 05:08 02 Sep",,
+R00943,delay,control,04/09/2026 12:01,"12:01 T051, the 07:00 Westbrook to Northgate today, arrived Northgate 27 late — inherited the delay from the preceding service running behind time.","DELAY: T051 07:00 04 Sep Westbrook-Northgate, 27 min at Northgate, cause operations",,
+R00974,cleaning,inspector,07/09/2026 20:52,"Unit: set 110
+Clean: Routine clean completed at 20:41 today.
+Score: 7/10
+Finding: Generally acceptable, though spill marks were left on the floor near the seating area and the window ledges still held dust.","set S110 | CLEANING: routine, score 7/10, finished 20:41 07 Sep",,
+R00991,fault,crew,09/09/2026 09:49,"Morning, reporting a bit of damage onboard Set 114 — one of the tables in Coach C3 has seen better days, the edging is coming away and the trim's looking pretty sorry for itself. I spotted it at 09:28 today when a couple of passengers pointed it out to me. Nothing that's causing anyone grief right now, but worth getting someone to take a look.","set S114 | FAULT: table or trim damaged, coach 3, noticed 09:28 09 Sep",,
+R01046,fault+repair,depot_staff,14/09/2026 05:59,"S101 C5 - passenger outlet dead, reported 18:35 yesterday. sorted on the spot, done 05:29 today.","set S101 | FAULT: power socket not working, coach 5, noticed 18:35 13 Sep | MAINTENANCE: repair of power socket not working, finished 05:29 14 Sep",,
+R01066,delay,driver,16/09/2026 09:56,"T061 0700 Harbourside to Westbrook today, 10 late into Westbrook, signals down.","DELAY: T061 07:00 16 Sep Harbourside-Westbrook, 10 min at Westbrook, cause infrastructure",,
+R01092,delay+fault,driver,18/09/2026 19:06,"T082 15:00 Westbrook-Northgate 15 late off Westbrook, S116 C8 cab a/c u/s.","set S116 | FAULT: cab air conditioning not working, coach 8, noticed 14:46 18 Sep | DELAY: T082 15:00 18 Sep Westbrook-Northgate, 15 min at Westbrook, cause fleet faults",,
+R01119,delay+fault,driver,21/09/2026 11:06,"T061 07:00 Harbourside to Westbrook, 12 late off Harbourside this morning. Traction converter on 112 tripped out.","set S112 | FAULT: traction converter trip, noticed 19:25 20 Sep | DELAY: T061 07:00 21 Sep Harbourside-Westbrook, 12 min at Harbourside, cause fleet faults",,
+R01196,fault,crew,29/09/2026 22:28,"On set 114 in coach 1, one of the power sockets isn't working — a passenger pointed it out to me and I noticed it myself at 22:09 tdoay. Could someone take a look when the train's next in? Ta.","set S114 | FAULT: power socket not working, coach 1, noticed 22:09 29 Sep",,
+R01246,maintenance,depot_staff,03/10/2026 22:55,"set 113 done, power socket in car 3 fixed, finished 22:14 today.","set S113 | MAINTENANCE: repair of power socket not working, finished 22:14 03 Oct",,
+R01281,cleaning,inspector,07/10/2026 23:11,"Unit: Set 117
+Clean: Routine clean completed at 22:41 today.
+Score: 7/10
+Finding: Interior generally presentable; however, some surfaces were missed and litter remained under the seats.","set S117 | CLEANING: routine, score 7/10, finished 22:41 07 Oct",,
+R01342,fault,inspector,14/10/2026 14:14,"Unit: 109
+Coach: cafe coach
+Finding: power socket unusable, no supply detected
+Noticed at 13:47 today","set S109 | FAULT: power socket not working, coach 4, noticed 13:47 14 Oct | DUPLICATE of R01341 (same fault)",,
+R01344,fault+repair,depot_staff,15/10/2026 04:09,"set 103 brake fault alarm flagged last night at 20:09, serious enough it could've pulled the uint from service. got it sorted on the spot, done by 04:07 today.","set S103 | FAULT: brake fault alarm, noticed 20:09 14 Oct | MAINTENANCE: repair of brake fault alarm, finished 04:07 15 Oct",,
+R01390,delay,driver,18/10/2026 11:15,"T071 0800 Northgate-Harbourside today, 25 late at Kingsmere. Held up by a temporary speed restriction.","DELAY: T071 08:00 18 Oct Northgate-Harbourside, 25 min at Kingsmere, cause infrastructure",,
+R01456,fault,crew,23/10/2026 01:20,"Just flagging that the loo in car 10 on Set 114 is out of order — I noticed last night around 22:40 and it's been unusable since, so passengers have been sent to the next coach along.","set S114 | FAULT: toilet out of order, coach 10, noticed 22:40 22 Oct | DUPLICATE of R01460 (same fault)",,
+R01463,fault,inspector,23/10/2026 19:12,"Unit: S120
+Coach: C4
+Finding: Power socket is dead; no supply at this seat.
+Noticed: 16:38 today.","set S120 | FAULT: power socket not working, coach 4, noticed 16:38 23 Oct | DUPLICATE of R01466 (same fault)",,
+R01639,cleaning,depot_staff,10/11/2026 21:21,"routine clean done 20:49 today, scored 7/10. floors and windows came up fine but the bins were left full and there's still grime round the seat bases.","set NOT mentioned (truth: S101) -> assistant should ask | CLEANING: routine, score 7/10, finished 20:49 10 Nov",,
+R01695,cleaning,inspector,15/11/2026 21:55,"Unit: S116
+Clean: Routine clean completed at 21:24 today.
+Score: 10/10
+Finding: Interior presentation excellent throughout; floors and tables spotless.","set S116 | CLEANING: routine, score 10/10, finished 21:24 15 Nov",,
+R01725,fault,driver,19/11/2026 08:31,"Set 119 coach 10 cab a/c u/s, noticed 0827 today.","set S119 | FAULT: cab air conditioning not working, coach 10, noticed 08:27 19 Nov",,
+R01815,cleaning,inspector,28/11/2026 22:42,Unit: routine clean completed 22:19 today. Score: 9/10. Interior generally in good order; only light soiling to a couple of floor areas.,"set NOT mentioned (truth: S105) -> assistant should ask | CLEANING: routine, score 9/10, finished 22:19 28 Nov",,
+R01836,cleaning,inspector,30/11/2026 22:06,"Unit: routine clean completed 21:30 today.
+Score: 8/10
+Finding: generally good standard; floors and surfaces clean, though a couple of areas needed extra attention.","set NOT mentioned (truth: S116) -> assistant should ask | CLEANING: routine, score 8/10, finished 21:30 30 Nov",,
+R01839,maintenance,depot_staff,01/12/2026 00:05,"set 111 done last night, PA in car 4 wasn't audible. repaired and tested, finished 23:27.","set S111 | MAINTENANCE: repair of announcements inaudible, finished 23:27 30 Nov",,

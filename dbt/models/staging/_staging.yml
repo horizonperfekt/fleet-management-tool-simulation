@@ -1,0 +1,184 @@
+# Docs and tests for the other staging models (stg_fault_log has its own file).
+version: 2
+
+models:
+  - name: stg_fleet_register
+    description: The operator's list of sets, one row per set. The master list other tables are checked against.
+    columns:
+      - name: set_id
+        data_tests: [unique, not_null]
+      - name: n_coaches
+        data_tests: [not_null]
+
+  - name: stg_unit_allocation
+    description: Which set ran which train. One row per train per set (two per train), spare cover included.
+    data_tests:
+      - unique_combination:
+          columns: [service_id, set_id]
+    columns:
+      - name: service_id
+        data_tests: [not_null]
+      - name: set_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('stg_fleet_register'), field: set_id}
+      - name: unit_position
+        data_tests:
+          - accepted_values:
+              arguments: {values: [1, 2]}
+
+  - name: stg_fault_codes
+    description: The fault system's legacy codes and what they're called.
+    columns:
+      - name: legacy_code
+        data_tests: [unique, not_null]
+
+  - name: stg_exam_schedule
+    description: Exam tasks from the planning system, one row per task.
+    columns:
+      - name: exam_task_ref
+        data_tests: [unique, not_null]
+      - name: set_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('stg_fleet_register'), field: set_id}
+      - name: exam_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: [E1, E2, E3]}
+      - name: due_date
+        data_tests: [not_null]
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments: {values: [open, in_progress, completed, cancelled]}
+
+  - name: stg_delay_log
+    description: Delays from the performance team's log, one row per delay at a station.
+    columns:
+      - name: delay_ref
+        data_tests: [unique, not_null]
+      - name: service_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('stg_unit_allocation'), field: service_id}
+      - name: delay_minutes
+        data_tests: [not_null]
+      - name: station_code
+        data_tests:
+          - relationships:
+              arguments: {to: ref('stations'), field: station_code}
+      - name: cause_code
+        data_tests:
+          - relationships:
+              arguments: {to: ref('delay_causes'), field: cause_code}
+      - name: set_id
+        description: Only filled for fleet-fault delays where the unit was known.
+        data_tests:
+          - relationships:
+              arguments: {to: ref('stg_fleet_register'), field: set_id}
+
+  - name: stg_intake_cleaning
+    description: Cleaning inspections extracted from intake reports. One row per record.
+    data_tests:
+      - unique_combination:
+          columns: [report_id, record_no]
+    columns:
+      - name: set_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('stg_fleet_register'), field: set_id}
+          - not_null:
+              config:
+                severity: warn       # unmatched check: cleaning reports without a set
+      - name: clean_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: [routine, deep]}
+      - name: score
+        data_tests:
+          - accepted_values:
+              arguments: {values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
+
+  - name: stg_cleaning_log
+    description: The cleaning contractor's job sheet, one row per clean.
+    columns:
+      - name: cleaning_ref
+        data_tests: [unique, not_null]
+      - name: set_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('stg_fleet_register'), field: set_id}
+      - name: clean_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: [routine, deep]}
+      - name: score
+        data_tests:
+          - accepted_values:
+              arguments: {values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
+
+  - name: stg_intake_reports
+    description: One row per free-text report, with the assistant's record types, unclear flag and question.
+    columns:
+      - name: report_id
+        data_tests: [unique, not_null]
+      - name: extraction_error
+        data_tests:
+          - accepted_values:
+              arguments: {values: []}
+              config:
+                severity: warn       # reports the assistant couldn't read
+
+  - name: stg_intake_faults
+    description: Faults found in reports, one row per record.
+    data_tests:
+      - unique_combination:
+          columns: [report_id, record_no]
+    columns:
+      - name: set_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('stg_fleet_register'), field: set_id}
+      - name: fault_type
+        data_tests:
+          - relationships:
+              arguments: {to: ref('fault_types'), field: fault_type}
+
+  - name: stg_intake_maintenance
+    description: Exam and repair events found in reports, one row per record.
+    data_tests:
+      - unique_combination:
+          columns: [report_id, record_no]
+    columns:
+      - name: set_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('stg_fleet_register'), field: set_id}
+      - name: job
+        data_tests:
+          - accepted_values:
+              arguments: {values: [exam, repair]}
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments: {values: [completed, in_progress, cancelled]}
+
+  - name: stg_intake_delays
+    description: Delays found in reports, one row per record.
+    data_tests:
+      - unique_combination:
+          columns: [report_id, record_no]
+    columns:
+      - name: service_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('stg_unit_allocation'), field: service_id}
+      - name: location
+        data_tests:
+          - relationships:
+              arguments: {to: ref('stations'), field: location}

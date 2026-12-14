@@ -12,3 +12,8 @@ wheels/
 .env
 data/
 fleet-status-project-plan.md
+
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/

@@ -26,9 +26,76 @@ def fault_codes(settings: dict) -> pd.DataFrame:
     return pd.DataFrame({"code": list(codes), "description": [c["description"] for c in codes.values()]})
 
 
-def fault_log(truth: dict, fault_types: pd.DataFrame, settings: dict,
-              rng: np.random.Generator) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """One row per defect (most of them): legacy code, unit, car, priority, open/closed."""
+def fault_note(fault_type: str, position: int | None, cfg: dict, rng: np.random.Generator) -> str:
+    """What staff typed in the description: shorthand, sometimes with the car, sometimes in lowercase."""
+    note = str(rng.choice(cfg["notes"][fault_type]))
+    if position is not None and rng.random() < cfg["note_car_share"]:
+        note += str(rng.choice([f" CAR {position}", f" C{position}", f" - CAR {position}"]))
+    if rng.random() < cfg["note_lowercase_share"]:
+        note = note.lower()
+    return note
+
+
+def fleet_register(truth: dict, settings: dict) -> pd.DataFrame:
+    """The operator's list of sets: unit, number of cars, in the timetable or spare."""
+    cfg = settings["exports"]["fleet_register"]
+    sets = truth["trainset"]
+    return pd.DataFrame({
+        "unit": [format_set(s, cfg["set_format"]) for s in sets["set_id"]],
+        "cars": sets["n_coaches"],
+        "role": ["SPARE" if spare else "SERVICE" for spare in sets["is_spare"]],
+    })
+
+
+def unit_allocation(truth: dict, settings: dict) -> pd.DataFrame:
+    """The allocation system: one row per train with the two units that formed it (spare cover included)."""
+    cfg = settings["exports"]["unit_allocation"]
+    rows = []
+    for service_id, s in truth["service"].groupby("service_id", sort=False):
+        first = s.iloc[0]
+        units = [format_set(set_id, cfg["set_format"]) for set_id in s["set_id"]]
+        rows.append({
+            "date": format_date(first["service_date"], cfg["date_format"]),
+            "train": first["train_service"],
+            "dep": f"{first['sched_departure']:%H:%M}",
+            "origin": first["origin"],
+            "destination": first["destination"],
+            "unit_1": units[0],
+            "unit_2": units[1] if len(units) > 1 else "",
+            "status": "CANCELLED" if first["cancelled"] else "RAN",
+        })
+    return pd.DataFrame(rows)
+
+
+def cleaning_log(truth: dict, settings: dict, rng: np.random.Generator) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """The cleaning contractor's job sheet: one row per clean (most of them), score out of 10."""
+    cfg = settings["exports"]["cleaning_log"]
+    cleans = keep_share(truth["cleaning_inspection"].sort_values("date_started"),
+                        settings["exports"]["coverage"], rng)
+    rows, key = [], []
+    for n, c in enumerate(cleans.to_dict("records"), start=1):
+        job = f"CJ{n:05d}"
+        finished = c["date_completed"]
+        rows.append({
+            "job": job,
+            "date": format_date(c["date_started"], cfg["date_format"]),
+            "unit": format_set(c["set_id"], cfg["set_format"]),
+            "clean": cfg["clean_names"][c["type"]],
+            "start": f"{c['date_started']:%H:%M}",
+            "finish": "" if pd.isna(finished) else f"{finished:%H:%M}",
+            "score": "" if pd.isna(c["score"]) else f"{int(c['score'])}/10",
+        })
+        key.append({"job": job, "inspection_id": c["inspection_id"]})
+    return pd.DataFrame(rows), pd.DataFrame(key)
+
+
+def fault_log(truth: dict, settings: dict, rng: np.random.Generator,
+              note_rng: np.random.Generator) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """One row per defect (most of them): legacy code, unit, car, priority, open/closed.
+
+    note_rng is a separate random stream for the description wording, so changing
+    the notes doesn't change which rows are kept or anything generated after this.
+    """
     cfg = settings["exports"]["fault_log"]
     code_of = legacy_code_lookup(cfg["codes"])
     repairs = truth["maintenance_event"].dropna(subset=["defect_id"]).set_index("defect_id")
@@ -52,7 +119,7 @@ def fault_log(truth: dict, fault_types: pd.DataFrame, settings: dict,
             "unit": format_set(d["set_id"], cfg["set_format"]),
             "car": "" if position is None else str(position),
             "fault_code": code,
-            "description": fault_types.loc[d["fault_type"], "description"].upper(),
+            "description": fault_note(d["fault_type"], position, cfg, note_rng),
             "raised": format_date(d["raised_date"], cfg["date_format"]),
             "priority": PRIORITY_BY_SEVERITY[d["severity_score"]],
             "status": status,

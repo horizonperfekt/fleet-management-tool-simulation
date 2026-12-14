@@ -1,0 +1,41 @@
+# Docs and tests for stg_fault_log. `dbt build` runs every test listed here;
+# a failing test stops anything that depends on this model.
+version: 2
+
+models:
+  - name: stg_fault_log
+    description: Fault-log export, cleaned. One row per fault.
+    columns:
+      - name: fault_ref
+        description: The fault system's own reference.
+        data_tests: [unique, not_null]
+      - name: set_id
+        description: Set in warehouse form ('S101'). Null if the unit couldn't be read.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('stg_fleet_register'), field: set_id}
+      - name: legacy_code
+        description: Fault system code, e.g. DR10. Several fault types can share one code.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: source('raw', 'fault_codes')
+                field: code
+      - name: raised_at
+        data_tests: [not_null]
+      - name: severity
+        description: 3 = most severe (from priority P1).
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3]
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [open, in_repair, closed]
+      - name: closed_at
+        description: Filled only when status is closed.

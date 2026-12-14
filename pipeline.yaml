@@ -1,0 +1,20 @@
+# Settings for the pipeline side (intake assistant). The pipeline reads only
+# data/sources/ and shared reference tables, never data/truth/ or data/answer_key/.
+
+paths:
+  sources_dir: data/sources
+  output_dir: data/intake               # extracted records (read by dbt)
+  cache_dir: data/intake_cache          # one file per LLM answer
+  fault_types: seeds/fault_types.csv    # shared taxonomy
+  exam_types: seeds/exam_types.csv
+  stations: dbt/seeds/stations.csv
+  delay_causes: dbt/seeds/delay_causes.csv
+
+llm:
+  model: z-ai/glm-5.3-flash             # a different model from the one that wrote the reports
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY       # read from .env
+  temperature: 0                        # extraction: same input -> same answer
+  max_tokens: 6000                      # includes the model's reasoning tokens
+  reasoning_effort: medium                 # this model always reasons (can't be switched off)
+  parallel_requests: 8

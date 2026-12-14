@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: fleet_status
+    description: >
+      One row per set: open and severe faults, recent faults and possible repeats,
+      overdue and next exams, fault delays in the recent window. As of var('as_of');
+      "recent" = the last var('recent_days') days.
+    columns:
+      - name: set_id
+        data_tests: [unique, not_null]
+      - name: open_faults
+        data_tests: [not_null]
+      - name: overdue_exams
+        data_tests: [not_null]
+      - name: next_exam_due
+        description: Earliest due date among exam tasks not yet completed. Empty when the next task hasn't been raised yet.
+      - name: next_exam_type
+

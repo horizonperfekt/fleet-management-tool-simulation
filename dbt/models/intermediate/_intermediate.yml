@@ -1,0 +1,76 @@
+# Unified layer: sources combined and mapped to the shared taxonomy.
+# Tests with severity: warn are the unmatched-record checks: they don't stop the
+# build, they report how many rows couldn't be resolved by rules alone.
+version: 2
+
+models:
+  - name: int_faults
+    description: Every fault - fault log first, plus reported faults the log doesn't have (channel). Fault type from the taxonomy, or a reason why not.
+    columns:
+      - name: fault_ref
+        data_tests: [unique, not_null]
+      - name: type_method
+        description: "code = the legacy code means one type; text = keyword rules on the note; llm = read from a report by the intake assistant; ambiguous / unknown = unresolved."
+        data_tests:
+          - accepted_values:
+              arguments: {values: [code, text, llm, ambiguous, unknown]}
+      - name: channel
+        data_tests:
+          - accepted_values:
+              arguments: {values: [fault_log, intake_report]}
+      - name: status
+        description: open / in_repair / closed from the fault log. Report-only faults - closed if the same report says it was fixed, else unknown.
+        data_tests:
+          - accepted_values:
+              arguments: {values: [open, in_repair, closed, unknown]}
+      - name: fault_type
+        description: Null when rules can't tell (see type_method and candidate_types).
+        data_tests:
+          - relationships:
+              arguments: {to: ref('fault_types'), field: fault_type}
+          - not_null:
+              config:
+                severity: warn       # unmatched check: faults without a fault type
+
+  - name: int_exams
+    description: Exam tasks with tolerance, latest-per-type flag and overdue flag.
+    columns:
+      - name: exam_task_ref
+        data_tests: [unique, not_null]
+      - name: tolerance_days
+        data_tests: [not_null]
+
+  - name: int_delays
+    description: Delays with station names and cause categories.
+    columns:
+      - name: delay_ref
+        data_tests: [unique, not_null]
+      - name: location
+        data_tests: [not_null]
+      - name: cause_category
+        data_tests: [not_null]
+      - name: set_id
+        data_tests:
+          - not_null:
+              config:
+                severity: warn       # unmatched check: fleet-fault delays without a set
+                where: "is_fleet_fault"
+
+  - name: int_cleaning
+    description: Finished cleans per set. Cleaning log first; intake reports only for cleans missing from the log.
+    columns:
+      - name: channel
+        data_tests:
+          - accepted_values:
+              arguments: {values: [cleaning_log, intake_report]}
+
+  - name: int_intake_records
+    description: Everything the intake assistant filed, all record types in one list (shared columns only).
+    data_tests:
+      - unique_combination:
+          columns: [report_id, record_type, record_no]
+    columns:
+      - name: record_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: [fault, maintenance_event, delay, cleaning_inspection]}

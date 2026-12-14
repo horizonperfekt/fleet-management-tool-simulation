@@ -1,0 +1,41 @@
+# Lookup tables. legacy_code_map, stations and delay_causes are the operator's own
+# reference lists; fault_note_rules are keyword rules written from the notes seen
+# in the fault log. fault_types and exam_types come from ../seeds (shared taxonomy).
+version: 2
+
+seeds:
+  - name: fault_types
+    columns:
+      - name: fault_type
+        data_tests: [unique, not_null]
+  - name: exam_types
+    columns:
+      - name: exam_type
+        data_tests: [unique, not_null]
+  - name: legacy_code_map
+    description: Which fault types each legacy code can mean (two for shared codes, none for XX99).
+    columns:
+      - name: legacy_code
+        data_tests:
+          - relationships:
+              arguments: {to: ref('stg_fault_codes'), field: legacy_code}
+      - name: fault_type
+        data_tests:
+          - relationships:
+              arguments: {to: ref('fault_types'), field: fault_type}
+  - name: fault_note_rules
+    description: Keyword patterns (regex, on the upper-cased note) that point to one fault type.
+    columns:
+      - name: fault_type
+        data_tests:
+          - unique
+          - relationships:
+              arguments: {to: ref('fault_types'), field: fault_type}
+  - name: stations
+    columns:
+      - name: station_code
+        data_tests: [unique, not_null]
+  - name: delay_causes
+    columns:
+      - name: cause_code
+        data_tests: [unique, not_null]

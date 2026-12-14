@@ -64,31 +64,98 @@ exports:
     date_format: "%d/%m/%Y %H:%M"
     set_format: "{n}"
     misc_code_share: 0.05                # entries filed under the catch-all code
-    # Legacy codes of the fault system: several taxonomy fault types share one code.
+    # Legacy codes of the fault system. Most fault types have their own code; five
+    # groups share one, where telling them apart matters (e.g. door won't close
+    # = train stops, door won't open = annoyance). Only the description can split them.
     codes:
-      DR10: {description: Door system fault, fault_types: [DOR-01, DOR-02]}
+      DR10: {description: External door fault, fault_types: [DOR-01, DOR-02]}
       DR20: {description: Door step fault, fault_types: [DOR-03]}
       DR30: {description: Internal door fault, fault_types: [DOR-04]}
-      AC10: {description: Saloon climate control, fault_types: [HVC-01, HVC-02, HVC-03]}
+      AC10: {description: Saloon air conditioning, fault_types: [HVC-01, HVC-03]}
+      AC11: {description: Saloon heating, fault_types: [HVC-02]}
       AC20: {description: Cab climate control, fault_types: [HVC-04]}
-      WC10: {description: Toilet unserviceable, fault_types: [TLT-01, TLT-02, TLT-03]}
+      WC10: {description: Toilet unserviceable, fault_types: [TLT-01]}
+      WC11: {description: Toilet flush, fault_types: [TLT-02]}
+      WC12: {description: Toilet water supply, fault_types: [TLT-03]}
       WC20: {description: Toilet tank system, fault_types: [TLT-04]}
       BR10: {description: Brake system, fault_types: [BRK-01, BRK-02]}
-      TR10: {description: Traction system, fault_types: [TRC-01, TRC-02]}
+      TR10: {description: Traction converter, fault_types: [TRC-01]}
+      TR11: {description: Traction motor temperature, fault_types: [TRC-02]}
       HV10: {description: High voltage / pantograph, fault_types: [PWR-01, PWR-02]}
       LV10: {description: Auxiliary supply, fault_types: [PWR-03]}
       CP10: {description: Coupler, fault_types: [CPL-01]}
-      RG10: {description: Running gear, fault_types: [BOG-01, BOG-02]}
+      RG10: {description: Wheelset, fault_types: [BOG-01]}
+      RG11: {description: Ride / suspension, fault_types: [BOG-02]}
       SF10: {description: Fire detection, fault_types: [SAF-01]}
       SF20: {description: Passenger alarm, fault_types: [SAF-02]}
       CB10: {description: Cab equipment, fault_types: [CAB-01, CAB-02]}
-      PI10: {description: PIS / PA, fault_types: [PIS-01, PIS-02]}
+      PI10: {description: Information screens, fault_types: [PIS-01]}
+      PI11: {description: Public address, fault_types: [PIS-02]}
       PI20: {description: Reservation display, fault_types: [PIS-03]}
-      LT10: {description: Lighting, fault_types: [LGT-01, LGT-02]}
-      IN10: {description: Seats and interior trim, fault_types: [INT-01, INT-02]}
-      IN20: {description: Passenger power / wifi, fault_types: [INT-03, INT-04]}
-      CT10: {description: Catering equipment, fault_types: [CAT-01, CAT-02]}
+      LT10: {description: Saloon lighting, fault_types: [LGT-01]}
+      LT20: {description: Emergency lighting, fault_types: [LGT-02]}
+      IN10: {description: Seats, fault_types: [INT-01]}
+      IN11: {description: Interior trim, fault_types: [INT-02]}
+      IN20: {description: Passenger power sockets, fault_types: [INT-03]}
+      IN21: {description: Wifi, fault_types: [INT-04]}
+      CT10: {description: Catering equipment, fault_types: [CAT-01]}
+      CT11: {description: Hot drinks machine, fault_types: [CAT-02]}
       XX99: {description: Other / miscellaneous, fault_types: []}
+
+    # The description column: what staff typed. Shorthand, a few variants per fault
+    # type. Some are vague on purpose ("DOOR FAULT"): even the text can't always tell.
+    note_car_share: 0.4                  # note mentions the car ("CAR 3", "C3")
+    note_lowercase_share: 0.15           # typed without caps lock
+    notes:
+      DOR-01: [DR WONT CLS, EXT DOOR NOT CLOSING, DOOR FAIL TO CLOSE - ISOLATED, DOORS NOT PROVING CLOSED, DOOR FAULT]
+      DOR-02: [DR WONT OPEN, EXT DOOR NOT OPENING, DOOR FAIL TO OPEN AT STN, PAX DOOR STUCK SHUT, DOOR FAULT]
+      DOR-03: [STEP NOT DEPLOYING, D/STEP U/S, DOOR STEP FAULT]
+      DOR-04: [INT DOOR STICKING, GANGWAY DOOR SLOW, INTERNAL DOOR STUCK]
+      HVC-01: [AC NOT CLG, SALOON TOO HOT, "AIRCON NOT COOLING, PAX COMPLAINING", HVAC FAULT]
+      HVC-02: [NO HEAT IN SALOON, HEATING U/S, SALOON COLD]
+      HVC-03: [AC NOISY, AIRCON LEAKING WATER, WATER DRIPPING FROM AC VENT, HVAC FAULT]
+      HVC-04: [CAB AC U/S, CAB TOO HOT, CAB AIRCON FAULT]
+      TLT-01: [TOILET U/S, WC OOO, TOILET LOCKED OUT OF USE]
+      TLT-02: [WC WONT FLUSH, TOILET FLUSH FAULT, FLUSH U/S]
+      TLT-03: [NO WATER IN WC, SINK NO WATER, WC WATER TANK EMPTY]
+      TLT-04: [CET TANK SENSOR FAULT, WC TANK FULL ALARM, RETENTION TANK SENSOR]
+      BRK-01: [BRAKE FAULT ALARM, BRK FLT IND IN CAB, BRAKES NOT RELEASING, BRAKE FAULT]
+      BRK-02: [PADS WORN, BRAKE PAD WEAR EXCESSIVE, PADS BELOW LIMIT, BRAKE FAULT]
+      TRC-01: [TCU TRIP, TRACTION CONV TRIPPED, LOSS OF TRACTION - CONV]
+      TRC-02: [TM OVERTEMP, TRACTION MOTOR HOT, MOTOR TEMP ALARM]
+      PWR-01: [PANTO DAMAGED, PAN HORN BENT, PANTOGRAPH DAMAGE - DROPPED, HV FAULT]
+      PWR-02: [VCB TRIP, MAIN BREAKER TRIPPED, MCB TRIP, HV FAULT]
+      PWR-03: [AUX POWER LOST, LOSS OF AUX SUPPLY, APS FAULT]
+      CPL-01: [COUPLER WONT COUPLE, AUTO COUPLER FAULT, UNABLE TO COUPLE]
+      BOG-01: [WHEEL FLAT, FLAT ON WHEELSET, WHEEL FLAT REPORTED BY DRIVER]
+      BOG-02: [ROUGH RIDING, SUSPENSION NOISE, "BAD RIDE, KNOCKING"]
+      SAF-01: [FIRE ALARM FALSE ACT, SPURIOUS FIRE ALARM, SMOKE DET FAULT]
+      SAF-02: [PECU U/S, PASS ALARM NOT WORKING, EMERG ALARM FAULT]
+      CAB-01: [RADIO FAULT, GSMR U/S, CAB RADIO NO COMMS, CAB EQUIP FAULT]
+      CAB-02: [WIPER U/S, WINDSCREEN WIPER FAULT, WIPER NOT PARKING, CAB EQUIP FAULT]
+      PIS-01: [PIS BLANK, SCREENS SHOWING WRONG STN, CIS DISPLAYS OFF]
+      PIS-02: [PA INAUDIBLE, ANNOUNCEMENTS NOT HEARD, PA FAULT]
+      PIS-03: [RES DISPLAY U/S, SEAT RES SCREENS BLANK, RESERVATIONS NOT SHOWING]
+      LGT-01: [SALOON LIGHTS OUT, LIGHTING U/S, LIGHTS FLICKERING]
+      LGT-02: [EMERG LIGHTING FAULT, EM LIGHTS FAILED TEST]
+      INT-01: [SEAT BROKEN, SEAT WONT RECLINE, SEAT U/S]
+      INT-02: [TABLE DAMAGED, TRIM LOOSE, PANEL DAMAGED]
+      INT-03: [SOCKETS U/S, NO POWER AT SEATS, PLUG SOCKET FAULT]
+      INT-04: [WIFI DOWN, NO WIFI, WIFI NOT CONNECTING]
+      CAT-01: [FRIDGE U/S, OVEN FAULT CAFE, CAFE CHILLER WARM]
+      CAT-02: [COFFEE MACHINE U/S, HOT DRINKS U/S, COFFEE M/C FAULT]
+
+  fleet_register:                        # the asset list every operator has (complete, no gaps)
+    set_format: "{n}"
+
+  unit_allocation:                       # the allocation system: which units ran each train (complete)
+    date_format: "%Y-%m-%d"
+    set_format: "{n}"
+
+  cleaning_log:                          # the cleaning contractor's job sheet
+    date_format: "%d/%m/%Y"
+    set_format: "Unit {n}"
+    clean_names: {routine: ROUTINE, deep: DEEP CLEAN}
 
   exam_schedule:
     date_format: "%d-%b-%Y"

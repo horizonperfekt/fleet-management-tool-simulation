@@ -1,0 +1,9 @@
+# Where dbt builds the warehouse. dbt finds this file because it sits in the folder dbt runs from.
+# No passwords here: DuckDB is just a local file.
+fleet_status:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/warehouse.duckdb   # the warehouse (data/ is git-ignored; rebuild with dbt build)
+      threads: 4

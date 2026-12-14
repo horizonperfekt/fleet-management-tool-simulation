@@ -1,0 +1,45 @@
+# Sources: the raw files dbt reads, declared once so models can say {{ source('raw', 'fault_log') }}.
+# The pipeline only ever reads data/sources/ (never data/truth/ or data/answer_key/).
+# Everything is read as text: staging decides how to parse it, so odd values can't break loading.
+version: 2
+
+sources:
+  - name: raw
+    description: Exports and reports from the operator's systems, as delivered.
+    config:
+      external_location: "read_csv('../data/sources/{name}.csv', all_varchar = true)"
+    tables:
+      - name: intake_reports
+        description: Free-text reports from staff (report_id, submitted_at, reporter_role, text).
+        config:
+          external_location: "read_json('../data/sources/intake_reports.jsonl')"
+      - name: fleet_register
+        description: The operator's list of sets. Unit as '101', number of cars, SERVICE or SPARE.
+      - name: unit_allocation
+        description: Allocation system. One row per train per day with the two units that formed it (unit as '101').
+      - name: fault_log
+        description: Fault system export. One row per fault, legacy fault codes, unit as '101', car number.
+      - name: fault_codes
+        description: The fault system's own list of legacy codes.
+      - name: exam_schedule
+        description: Maintenance planning export. One row per exam task, unit as 'TS-101'.
+      - name: cleaning_log
+        description: Cleaning contractor's job sheet. One row per clean, unit as 'Unit 101', score as '9/10'.
+      - name: delay_log
+        description: Performance team's delay log. One row per delay at a station, unit as 'Set 101' for fleet delays.
+
+  - name: intake
+    description: Records the intake assistant extracted from free-text reports (pipeline output, data/intake/).
+    config:
+      external_location: "read_csv('../data/intake/{name}.csv', all_varchar = true)"
+    tables:
+      - name: cleaning_inspections
+        description: One row per cleaning inspection found in a report. Set as written by the reporter.
+      - name: faults
+        description: One row per fault found in a report. Set and coach as written.
+      - name: maintenance_events
+        description: One row per exam or repair event found in a report.
+      - name: delays
+        description: One row per delay found in a report. Train as written.
+      - name: reports
+        description: One row per report - record types found, unclear flag, clarifying question, error.

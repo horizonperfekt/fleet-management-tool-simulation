@@ -7,6 +7,7 @@ rerun with the same settings costs nothing and gives the same text.
 import hashlib
 import json
 import os
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -20,6 +21,9 @@ SYSTEM_PROMPT = ("You write realistic, synthetic messages for a training dataset
                  "train fleet. Output only the message itself: no preamble, no quotes, no sign-off "
                  "unless it fits the writer.")
 RETRIES = 4
+# The writer sometimes copies the send time we give it as context: "Sent at 09:32 on 03 Sep 2026."
+SENT_AT_LINE = re.compile(r"^\s*sent at \d{1,2}:\d{2}(?:,| on) \d{1,2} \w+ \d{4}[.:]?\s*"
+                          r"|\s*sent at \d{1,2}:\d{2}(?:,| on) \d{1,2} \w+ \d{4}\.?\s*$", re.IGNORECASE)
 
 
 def build_prompt(role_description: str, facts: list[str], is_complaint: bool, sent_at) -> str:
@@ -36,6 +40,10 @@ def build_prompt(role_description: str, facts: list[str], is_complaint: bool, se
     return (what + role_description + f"\nThe message is sent at {sent_at:%H:%M on %d %b %Y}."
             + "\n\nFacts:\n" + "\n".join(f"- {f}" for f in facts)
             + "\n\nRules:\n" + "\n".join(f"- {r}" for r in rules))
+
+
+def clean(text: str) -> str:
+    return SENT_AT_LINE.sub("", text)
 
 
 def template_text(facts: list[str]) -> str:
@@ -98,7 +106,7 @@ class Writer:
                 done = 0
                 texts = []
                 for text in pool.map(lambda p: self.call_llm(client, p), prompts):
-                    texts.append(text)
+                    texts.append(clean(text))
                     done += 1
                     if done % 100 == 0 or done == len(prompts):
                         print(f"  written {done}/{len(prompts)}")
