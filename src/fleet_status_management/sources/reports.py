@@ -107,6 +107,8 @@ class ReportBuilder:
         self.make_duplicates(round(self.cfg["duplicate_share"] * n_reports))
         self.hide_sets(round(self.cfg["missing_set_share"] * n_reports))
 
+        # Complaints: NOT USED by the pipeline (out of scope for v1). Kept because they share
+        # the random sequence with the reports: removing them would change every report.
         for c in self.sample(self.truth["complaints"], share["complaint"]).to_dict("records"):
             self.add("complaint", "passenger", c["submitted_at"], {"complaint": c["complaint_id"]}, None)
         return self.specs

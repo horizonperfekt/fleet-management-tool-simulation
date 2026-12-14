@@ -1,5 +1,8 @@
 """Generate passenger complaints.
 
+NOT USED by the pipeline (out of scope for v1, see the plan). Kept because
+removing it would change the random draws and so the rest of the generated data.
+
 Four kinds, all on services that ran:
   - about a passenger-visible fault that was active on one of the sets
   - about a delay (more delay minutes, more complaints)

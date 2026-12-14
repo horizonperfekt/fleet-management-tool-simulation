@@ -169,7 +169,7 @@ models:
               arguments: {values: [completed, in_progress, cancelled]}
 
   - name: stg_intake_delays
-    description: Delays found in reports, one row per record.
+    description: Delays found in reports, one row per record. Not used by the mart (intake delays are out of scope for v1; fleet delays come from the delay log).
     data_tests:
       - unique_combination:
           columns: [report_id, record_no]

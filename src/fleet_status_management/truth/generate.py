@@ -76,6 +76,7 @@ def main() -> None:
     services = apply_delays(services, delays)
 
     # 7. Cleaning, then complaints (cleanliness complaints follow the cleaning score)
+    #    Complaints: NOT USED by the pipeline (out of scope for v1); kept so the random draws don't change.
     cleaning = generate_cleaning(trainsets, services, config, rng)
     complaints = generate_complaints(services, coaches, defects, events, delays, cleaning,
                                      fault_types, config, rng)

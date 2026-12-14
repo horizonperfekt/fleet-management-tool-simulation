@@ -22,6 +22,7 @@ SHEET = PROJECT_ROOT / "evaluation" / "review_sheet.csv"
 SEED = 50
 TIME = "%H:%M %d %b"
 # How many to pick of each kind (complaints, then each report kind), 50 in all.
+# Complaint rows can be skipped: complaints are out of scope for v1.
 PICKS = {"fault": 5, "maintenance": 7, "delay": 6, "cleaning": 6, "fault+repair": 6,
          "delay+fault": 5, "complaint": 7}
 DUPLICATES = 3    # extra fault reports that repeat an earlier one

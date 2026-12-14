@@ -35,6 +35,9 @@ class MaintenanceEvent(Record):
     at: str | None = Field(description="Finish time if completed, start time if in progress, planned start if cancelled; 'YYYY-MM-DD HH:MM'.")
 
 
+# NOT USED downstream (intake delays are out of scope for v1): still extracted and scored in step 10,
+# but the mart takes delays from the delay log. Kept so the assistant still recognises delay reports.
+# (A comment, not a docstring: a docstring would change the schema and the cache key.)
 class Delay(Record):
     train_ref: str | None = Field(description="Train number exactly as written, e.g. 'T012'. null if not stated.")
     service_date: str | None = Field(description="Date of the train's journey, 'YYYY-MM-DD'.")

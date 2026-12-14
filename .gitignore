@@ -17,3 +17,6 @@ fleet-status-project-plan.md
 dbt/target/
 dbt/logs/
 dbt/dbt_packages/
+
+# hand-check sheet: local only (results are summarised in the plan / README)
+evaluation/review_sheet.csv

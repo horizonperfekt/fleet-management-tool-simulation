@@ -4,7 +4,7 @@ models:
   - name: fleet_status
     description: >
       One row per set: open and severe faults, recent faults and possible repeats,
-      overdue and next exams, fault delays in the recent window. As of var('as_of');
+      overdue and next exams, latest cleaning. As of var('as_of');
       "recent" = the last var('recent_days') days.
     columns:
       - name: set_id

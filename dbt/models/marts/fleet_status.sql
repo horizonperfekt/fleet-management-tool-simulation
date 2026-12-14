@@ -43,19 +43,6 @@ exams as (
 
 ),
 
-delays as (
-
-    select
-        set_id,
-        count(*) filter (where sched_departure >= {{ recent_start }})               as fault_delays_recent,
-        cast(coalesce(sum(delay_minutes) filter (where sched_departure >= {{ recent_start }}), 0) as integer)
-                                                                                    as fault_delay_minutes_recent
-    from {{ ref('int_delays') }}
-    where is_fleet_fault and set_id is not null
-    group by set_id
-
-),
-
 cleaning as (
 
     -- latest finished clean per set, up to the end of the as_of day
@@ -88,12 +75,9 @@ select
     cleaning.latest_cleaning_score,
     cleaning.latest_cleaning_type,
     cleaning.last_cleaned_at,
-    coalesce(delays.fault_delays_recent, 0)             as fault_delays_recent,
-    coalesce(delays.fault_delay_minutes_recent, 0)      as fault_delay_minutes_recent,
     {{ as_of }}                                         as as_of
 from fleet
 left join faults using (set_id)
 left join exams using (set_id)
-left join delays using (set_id)
 left join cleaning using (set_id)
 order by fleet.set_id

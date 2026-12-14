@@ -1,4 +1,5 @@
 -- Unified: delays with station names and cause categories.
+-- Not used by the fleet_status mart (delays belong to train services, not sets); kept for later analysis.
 -- Fleet-fault delays name the set most of the time; the rest can't be counted
 -- against a set from this source alone (see the unmatched check in the yml).
 

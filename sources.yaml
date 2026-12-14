@@ -28,7 +28,7 @@ reports:
     delay: 0.30
     delay_fleet_fault: 0.60              # fault delays get reported more often
     cleaning: 0.40
-    complaint: 1.00
+    complaint: 1.00                      # NOT USED by the pipeline (out of scope for v1); changing it reshuffles the reports
   # Shares of all non-complaint reports:
   mixed_share: 0.10                      # one report, two record types (fault + repair, delay + fault)
   duplicate_share: 0.05                  # a second person reports the same fault

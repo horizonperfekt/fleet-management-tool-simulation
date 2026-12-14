@@ -8,7 +8,7 @@ Run the source generator: read the truth, write the messy sources and the answer
 Outputs (data/sources/ is all the pipeline may read):
     data/sources/fault_log.csv, fault_codes.csv, exam_schedule.csv, delay_log.csv
     data/sources/intake_reports.jsonl     free-text reports from staff
-    data/sources/complaints.jsonl         free-text passenger complaints
+    data/sources/complaints.jsonl         free-text passenger complaints (NOT USED by the pipeline, out of scope for v1)
     data/answer_key/*                     links from every source row back to the truth
 """
 

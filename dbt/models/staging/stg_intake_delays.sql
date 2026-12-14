@@ -1,5 +1,7 @@
 -- Staging: delays the intake assistant found in reports.
 -- service_id (e.g. 20260601-T012) when both the date and the train are known.
+-- NOT USED by the mart (intake delays are out of scope for v1): only listed in int_intake_records.
+-- Fleet delays in the mart come from the delay log (stg_delay_log -> int_delays).
 
 select
     report_id,

@@ -72,7 +72,7 @@ delays:
   non_fault_minutes: [2, 45]
   max_points_per_service: 3
 
-complaints:
+complaints:                             # NOT USED by the pipeline (out of scope for v1); kept so the random draws don't change
   per_visible_fault_per_service: 0.05    # chance a passenger complains about an active visible fault
   per_delay_minute: 0.004                # delay complaints scale with minutes
   unrelated_rate_per_service: 0.02       # staff, other
