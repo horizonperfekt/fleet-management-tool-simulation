@@ -1,5 +1,7 @@
 # Fleet status simulation & management tool
 
+**[Open the live dashboard](https://fleet-status-simulation.streamlit.app/)** (if it's asleep, click the button to wake it up and give it a minute)
+
 Which train needs attention first today, and why? The answer is usually spread over a fault log, an exam schedule, a cleaning contractor's job sheets and a pile of free-text messages from staff, each with its own IDs, codes and gaps.
 
 This project brings those sources together into one status per train set and a daily priority list. An LLM reads the free-text reports, dbt combines everything in DuckDB, and a Streamlit dashboard shows the result. All data is synthetic, so the results can be checked at every step.
