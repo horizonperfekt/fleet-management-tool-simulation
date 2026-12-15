@@ -1,4 +1,4 @@
--- Staging: which set ran which train. The export has one row per train with two
+-- Staging: which set ran which train, plus the plan for the day after the export. The export has one row per train with two
 -- unit columns; here it becomes one row per train per set, so it joins on set_id.
 
 with source as (
@@ -17,6 +17,7 @@ trains as (
         origin,
         destination,
         status = 'CANCELLED'                                               as is_cancelled,
+        status = 'PLANNED'                                                 as is_planned,
         unit_1,
         unit_2
     from source

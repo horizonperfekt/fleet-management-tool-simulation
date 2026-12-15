@@ -13,9 +13,23 @@ macro-paths: ["macros"]
 #   uv run dbt build --vars "{as_of: '2026-11-15'}"
 vars:
   as_of: "2026-11-30"          # "today" for the status: the day the exports were taken
-  recent_days: 28              # "recent" window for fault and delay counts
-  repeat_days: 21              # same set, coach and fault type again within this = possible repeat
+  recent_days: 28              # "recent" window for fault counts
+  repeat_days: 21              # same set, coach (if the fault has one) and fault type again within this = possible repeat
   fault_match_hours: 24        # a reported fault matches a fault-log fault raised or closed within this many hours
+  # Daily priority list: a score out of 100 per set. Each problem adds `each` points, up to `max`;
+  # the max values + low_cleaning add up to 100 (keep it that way when changing them).
+  # Each open fault counts once, at its most urgent level.
+  priority_points:
+    critical_fault: {each: 30, max: 45}   # breakdown-critical: could stop the train in service
+    overdue_exam: {each: 25, max: 25}     # compliance: the set may not be allowed to run
+    severe_fault: {each: 10, max: 15}     # severity 3, not breakdown-critical
+    medium_fault: {each: 4}               # severity 2
+    minor_fault: {each: 2}                # severity 1
+    medium_and_minor_max: 14              # medium and minor faults together
+    repeat_extra: 0.5                     # an open fault that came back counts half as much again;
+                                          # never enough to pass a fault of the next level up
+    low_cleaning: 1                       # comfort, not safety
+  low_cleaning_score: 5        # latest cleaning score at or below this counts as low
 
 models:
   fleet_status:

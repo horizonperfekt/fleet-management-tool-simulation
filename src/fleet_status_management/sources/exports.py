@@ -48,10 +48,23 @@ def fleet_register(truth: dict, settings: dict) -> pd.DataFrame:
 
 
 def unit_allocation(truth: dict, settings: dict) -> pd.DataFrame:
-    """The allocation system: one row per train with the two units that formed it (spare cover included)."""
+    """The allocation system: one row per train with the two units that formed it (spare cover included).
+
+    Also holds tomorrow's plan (status PLANNED), with the timetabled units: cover is arranged on the day.
+    """
     cfg = settings["exports"]["unit_allocation"]
+    ran = truth["service"].assign(status=truth["service"]["cancelled"].map({True: "CANCELLED", False: "RAN"}))
+    # The timetable repeats every two days (with an odd number of legs, a pair starts at the
+    # other end the next day), so tomorrow's plan is yesterday's timetable moved on two days.
+    plan = ran[ran["service_date"] == ran["service_date"].max() - pd.Timedelta(days=1)].copy()
+    for column in ("service_date", "sched_departure"):
+        plan[column] = plan[column] + pd.Timedelta(days=2)
+    plan["set_id"] = plan["planned_set_id"]
+    plan["service_id"] = plan["sched_departure"].dt.strftime("%Y%m%d-") + plan["train_service"]
+    plan["status"] = "PLANNED"
     rows = []
-    for service_id, s in truth["service"].groupby("service_id", sort=False):
+    services: pd.DataFrame = pd.concat([ran, plan])
+    for _, s in services.groupby("service_id", sort=False):
         first = s.iloc[0]
         units = [format_set(set_id, cfg["set_format"]) for set_id in s["set_id"]]
         rows.append({
@@ -62,7 +75,7 @@ def unit_allocation(truth: dict, settings: dict) -> pd.DataFrame:
             "destination": first["destination"],
             "unit_1": units[0],
             "unit_2": units[1] if len(units) > 1 else "",
-            "status": "CANCELLED" if first["cancelled"] else "RAN",
+            "status": first["status"],
         })
     return pd.DataFrame(rows)
 

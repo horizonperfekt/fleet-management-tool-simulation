@@ -1,0 +1,14 @@
+[theme]
+metricValueFontSize = "1.75rem"
+
+[theme.light]
+primaryColor = "#257de0"
+
+[theme.dark]
+primaryColor = "#257de0"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

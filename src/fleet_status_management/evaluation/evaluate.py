@@ -377,10 +377,17 @@ def warehouse(ctx: dict) -> str:
             f"{sum(mart.loc[s, 'latest_cleaning_score'] == cl.loc[s, 'score'] for s in sets)}/{len(sets)}",
          "warehouse total": "–", "truth total": "–"},
     ]
-    typed = wh.sql("select fault_ref, fault_type, type_method from int_faults where channel = 'fault_log'").df()
+    typed = wh.sql("select fault_ref, fault_type, type_method, system from int_faults where channel = 'fault_log'").df()
     typed = typed.merge(ctx["fault_log_key"], on="fault_ref").merge(defects[["defect_id", "fault_type"]], on="defect_id",
                                                                      suffixes=("", "_true"))
-    by_method = [{"type from": m, "faults": len(g), "right": pct(int((g["fault_type"] == g["fault_type_true"]).sum()), len(g))}
+    system_of = pd.read_csv(ROOT / "seeds/fault_types.csv").set_index("fault_type")["system"]
+    typed["system_true"] = typed["fault_type_true"].map(system_of)
+    untyped = {"ambiguous", "unknown"}   # left without a type on purpose: the rules don't guess
+    by_method = [{"type from": m, "faults": len(g),
+                  "type right": "– (left untyped)" if m in untyped
+                  else pct(int((g["fault_type"] == g["fault_type_true"]).sum()), len(g)),
+                  "system right": "–" if g["system"].isna().all()
+                  else pct(int((g["system"] == g["system_true"]).sum()), len(g))}
                  for m, g in typed.groupby("type_method")]
     # bad actors: the 3 sets with the most faults in the warehouse vs the truth
     top_wh = set(mart["faults_recent"].nlargest(3).index)
@@ -389,7 +396,10 @@ def warehouse(ctx: dict) -> str:
             f"`fleet_status` as of {as_of:%d %b %Y}. Exports cover ~95% of the truth, so small "
             "differences are expected.\n\n" + table(rows)
             + f"\nTop 3 sets by recent faults: warehouse {sorted(top_wh)}, truth {sorted(top_truth)}.\n\n"
-            + "Fault types of fault-log faults (`int_faults`):\n\n" + table(by_method))
+            + "Fault types of fault-log faults (`int_faults`). Rules never guess: 'ambiguous' = a vague note under "
+            "a shared legacy code (several types possible, system known), 'unknown' = no code or rule matched. "
+            "These are left untyped on purpose; while open they count in the mart's `open_faults_untyped`.\n\n"
+            + table(by_method))
 
 
 # ---------- 6. hand-check ----------

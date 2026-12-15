@@ -124,14 +124,14 @@ Report-only faults closed because the same report says it was fixed: 9.
 
 Top 3 sets by recent faults: warehouse ['S109', 'S113', 'S114'], truth ['S109', 'S113', 'S114'].
 
-Fault types of fault-log faults (`int_faults`):
+Fault types of fault-log faults (`int_faults`). Rules never guess: 'ambiguous' = a vague note under a shared legacy code (several types possible, system known), 'unknown' = no code or rule matched. These are left untyped on purpose; while open they count in the mart's `open_faults_untyped`.
 
-| type from | faults | right |
-|---|---|---|
-| ambiguous | 102 | 0/102 (0%) |
-| code | 984 | 984/984 (100%) |
-| text | 365 | 365/365 (100%) |
-| unknown | 4 | 0/4 (0%) |
+| type from | faults | type right | system right |
+|---|---|---|---|
+| ambiguous | 102 | – (left untyped) | 102/102 (100%) |
+| code | 984 | 984/984 (100%) | 984/984 (100%) |
+| text | 365 | 365/365 (100%) | 365/365 (100%) |
+| unknown | 4 | – (left untyped) | – |
 
 ## 6. Hand-check of the answer key
 

@@ -193,11 +193,12 @@ all_faults as (
 
 select
     *,
-    -- possible repeat: same set, coach and fault type raised again within repeat_days
-    fault_type is not null and coach_id is not null and exists (
+    -- possible repeat: same set, coach and fault type raised again within repeat_days.
+    -- Faults without a coach (e.g. pantograph damage) are compared on the set alone.
+    fault_type is not null and exists (
         select 1 from all_faults prev
         where prev.set_id = w.set_id
-          and prev.coach_id = w.coach_id
+          and prev.coach_id is not distinct from w.coach_id
           and prev.fault_type = w.fault_type
           and prev.raised_at < w.raised_at
           and prev.raised_at >= w.raised_at - interval ({{ var('repeat_days') }}) day

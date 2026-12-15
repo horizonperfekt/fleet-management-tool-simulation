@@ -4,7 +4,8 @@ models:
   - name: fleet_status
     description: >
       One row per set: open and severe faults, recent faults and possible repeats,
-      overdue and next exams, latest cleaning. As of var('as_of');
+      overdue and next exams, latest cleaning, next planned train, and the daily priority list
+      (score, rank, reason). As of var('as_of');
       "recent" = the last var('recent_days') days.
     columns:
       - name: set_id
@@ -16,4 +17,16 @@ models:
       - name: next_exam_due
         description: Earliest due date among exam tasks not yet completed. Empty when the next task hasn't been raised yet.
       - name: next_exam_type
-
+      - name: next_service_at
+        description: Departure of the set's first planned train after the as_of day. Empty for spares (they only cover).
+      - name: next_service
+        description: That train and its route, e.g. "T041 Harbourside to Northgate".
+      - name: priority_score
+        description: 0-100, points per problem added up (var priority_points). Higher = look at this set first.
+        data_tests: [not_null]
+      - name: priority_rank
+        description: 1 = most urgent. Sets with the same score share a rank.
+        data_tests: [not_null]
+      - name: priority_reason
+        description: The problems behind the score, in words.
+        data_tests: [not_null]

@@ -148,7 +148,7 @@ exports:
   fleet_register:                        # the asset list every operator has (complete, no gaps)
     set_format: "{n}"
 
-  unit_allocation:                       # the allocation system: which units ran each train (complete)
+  unit_allocation:                       # the allocation system: which units ran each train (complete) + tomorrow's plan
     date_format: "%Y-%m-%d"
     set_format: "{n}"
 
