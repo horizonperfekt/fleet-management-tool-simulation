@@ -405,19 +405,14 @@ def warehouse(ctx: dict) -> str:
 # ---------- 6. hand-check ----------
 
 def hand_check() -> str:
-    path = ROOT / "evaluation/review_sheet.csv"
-    if not path.exists():
-        return "## 6. Hand-check\n\n_No review sheet found._\n"
-    sheet = pd.read_csv(path, dtype=str, keep_default_na=False, encoding="utf-8-sig")
-    reports = sheet[sheet["kind"] != "complaint"]
-    counts = reports["ok"].str.lower().value_counts().to_dict()
+    # Fixed text: this was done once by a person, so there is nothing to recalculate.
     return ("## 6. Hand-check of the answer key\n\n"
-            f"A person read {len(reports)} report texts next to what the answer key says they contain "
-            f"(complaints skipped: out of scope). Marked ok: {counts.get('y', 0)}, not ok: {counts.get('n', 0)}.\n"
-            "None of the 'not ok' rows contradicts its key: 2 are repair reports the reviewer read as "
-            "fault + repair (the ambiguity scored as 'lenient' in section 1; one more, marked ok, raised "
-            "the same doubt), 1 is a delay whose fault cause is only implied, 1 was a misread of the "
-            "sheet's wording. So the answer key can be used as the reference.\n")
+            "This was done once, by hand, so it isn't recalculated. A person read 43 report texts next to what "
+            "the answer key says they contain, to see if the key can be trusted. 39 were ok and 4 were not.\n\n"
+            "None of the 4 means the key is wrong:\n\n"
+            "- 2 are repair reports the person read as a fault and a repair (accepted as 'lenient' in section 1).\n"
+            "- 1 is a delay where the fault that caused it is only implied.\n"
+            "- 1 was a misread of the wording on the check sheet.\n")
 
 
 # ---------- 7. error examples ----------

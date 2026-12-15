@@ -1,7 +1,7 @@
 [project]
 name = "fleet-status-management"
 version = "0.1.0"
-description = "Add your description here"
+description = "Fleet status from messy sources: LLM intake, dbt warehouse, priority list, scored against a known truth"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [

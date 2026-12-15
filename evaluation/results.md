@@ -135,8 +135,13 @@ Fault types of fault-log faults (`int_faults`). Rules never guess: 'ambiguous' =
 
 ## 6. Hand-check of the answer key
 
-A person read 43 report texts next to what the answer key says they contain (complaints skipped: out of scope). Marked ok: 39, not ok: 4.
-None of the 'not ok' rows contradicts its key: 2 are repair reports the reviewer read as fault + repair (the ambiguity scored as 'lenient' in section 1; one more, marked ok, raised the same doubt), 1 is a delay whose fault cause is only implied, 1 was a misread of the sheet's wording. So the answer key can be used as the reference.
+This was done once, by hand, so it isn't recalculated. A person read 43 report texts next to what the answer key says they contain, to see if the key can be trusted. 39 were ok and 4 were not.
+
+None of the 4 means the key is wrong:
+
+- 2 are repair reports the person read as a fault and a repair (accepted as 'lenient' in section 1).
+- 1 is a delay where the fault that caused it is only implied.
+- 1 was a misread of the wording on the check sheet.
 
 ## 7. Error examples
 

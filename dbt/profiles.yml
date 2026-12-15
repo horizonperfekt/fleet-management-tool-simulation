@@ -5,5 +5,5 @@ fleet_status:
   outputs:
     dev:
       type: duckdb
-      path: ../data/warehouse.duckdb   # the warehouse (data/ is git-ignored; rebuild with dbt build)
+      path: ../data/warehouse.duckdb   # the warehouse (git-ignored; rebuild with dbt build)
       threads: 4

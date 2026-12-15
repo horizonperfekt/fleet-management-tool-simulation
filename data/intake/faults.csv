@@ -1,0 +1,565 @@
+report_id,record_no,set_ref,coach_ref,fault_type,problem,noticed_at
+R00001,1,106,coach 7,INT-04,Wifi not connecting for anyone,2026-06-01 08:28
+R00002,1,105,8,BOG-02,Rough riding and banging from suspension,2026-06-01 08:37
+R00012,1,105,coach 1,DOR-03,Door step not deploying when doors open; passengers have to step down to board/leave,2026-06-02 09:37
+R00013,1,S114,coach 9,TLT-01,Toilet not working,2026-06-02 11:13
+R00014,1,114,coach 9,TLT-01,Toilet is not in working order,2026-06-02 11:13
+R00015,1,122,coach 2,DOR-03,Door step not deploying on one door,2026-06-02 17:13
+R00023,1,103,coach 6,PIS-02,Announcements coming through muffled and unclear; passengers struggling to make out what's being said.,2026-06-03 11:59
+R00024,1,103,coach 6,PIS-02,"PA announcements barely audible, can't make them out",2026-06-03 11:59
+R00025,1,113,C1,BOG-01,wheel flat,
+R00031,1,122,car 1,TLT-04,"Waste tank level sensor playing up, reading wrong/not registering",2026-06-04 06:04
+R00032,1,Set 122,coach 1,TLT-04,Waste tank gauge playing up,2026-06-04 06:04
+R00034,1,109,coach 2,PIS-02,"PA announcements inaudible, passengers struggling to hear",2026-06-04 15:15
+R00041,1,Set 109,coach 3,TLT-04,Waste tank sensor playing up,2026-06-04 16:46
+R00047,1,105,,BRK-02,Excessive brake pad wear,2026-06-05 13:52
+R00052,1,107,car 5,DOR-04,Internal door hanging/sticking,2026-06-05 17:55
+R00055,1,101,,PWR-02,main circuit breaker tripped,
+R00058,1,113,,CAB-01,Train radio unserviceable on Set 113,
+R00062,1,118,C8,INT-04,wifi no connection,2026-06-06 19:59
+R00067,1,118,car 8,INT-04,No wifi connection,2026-06-06 19:59
+R00068,1,108,7,HVC-02,"Saloon heating not putting out any warmth, still stone cold",2026-06-07 05:21
+R00070,1,108,C6,HVC-01,Saloon air conditioning not cooling,2026-06-07 08:42
+R00080,1,101,coach 8,HVC-02,"saloon heaters dead, no heat coming through",2026-06-08 06:56
+R00081,1,106,car 8,TLT-01,Toilet out of action,2026-06-08 07:07
+R00092,1,106,car 2,INT-02,table top or trim knackered,2026-06-10 16:39
+R00098,1,S121,coach 4,DOR-02,outer door won't open,2026-06-11 06:01
+R00105,1,113,car 7,PIS-03,Seat reservation screen dead,
+R00111,1,117,,CAB-01,Train radio playing up,2026-06-14 14:17
+R00118,1,101,coach 8,HVC-02,saloon heating dead,
+R00119,1,108,coach 7,TLT-02,"Toilet flush not working, fixed on the spot",2026-06-15 02:03
+R00120,1,114,coach 2,DOR-01,external door not shutting,
+R00123,1,118,coach 3,TLT-01,Toilet not in working order,2026-06-15 20:08
+R00140,1,112,C8,HVC-02,Saloon heating completely dead; passengers complaining about the cold,2026-06-17 13:59
+R00141,1,109,,CAB-01,Train radio not working,
+R00146,1,,,PWR-02,Main circuit breaker tripped,2026-06-17 21:04
+R00148,1,Set 118,,PWR-02,Main circuit breaker tripped,
+R00157,1,114,coach 2,BOG-02,Rough ride with suspension noise,2026-06-18 19:52
+R00162,1,S113,coach 6,TLT-02,"Toilet in coach 6 not flushing; noticed at 06:02, passengers have reported it.",2026-06-19 06:02
+R00164,1,116,,BRK-01,Brake fault alarm,
+R00169,1,Set 104,car 6,DOR-01,External door on car 6 won't shut,
+R00170,1,113,,BRK-02,Brake pads worn beyond limit,
+R00175,1,120,the cafe,TLT-03,No water coming through to the toilet or sink,2026-06-20 23:13
+R00178,1,109,coach 7,PIS-02,PA barely audible,2026-06-21 04:26
+R00179,1,,C1,PIS-03,seat reservation display dead,
+R00188,1,112,coach 6,LGT-01,Saloon lighting dead,2026-06-21 20:07
+R00191,1,,car 8,BOG-01,wheel flat,2026-06-22 15:36
+R00194,1,109,coach 7,PIS-01,Information screens dead/displaying rubbish,2026-06-23 01:32
+R00198,1,108,cafe coach,INT-04,wifi not letting anyone connect,2026-06-23 13:01
+R00199,1,114,coach 7,DOR-01,External door wouldn't shut,2026-06-23 05:17
+R00205,1,120,car 5,HVC-01,Saloon air conditioning blowing warm,
+R00206,1,109,car 1,HVC-01,Saloon air conditioning not blowing cold,2026-06-24 04:28
+R00207,1,109,car 1,HVC-01,Saloon air conditioning blowing warm,2026-06-23 21:25
+R00216,1,109,C3,PIS-02,Announcements not coming through properly - passengers can't make out a word,2026-06-24 21:15
+R00222,1,Set 104,coach 6,TLT-01,toilet is not in service,2026-06-25 11:21
+R00224,1,S107,cafe coach,HVC-02,saloon heating dead,2026-06-26 05:31
+R00225,1,Set 109,coach 4,DOR-01,External door wouldn't latch shut,
+R00233,1,115,coach 3,TLT-03,"Toilet and sink both dry, no water supply",2026-06-26 21:38
+R00234,1,106,coach 2,BOG-01,Wheel flat on one of the wheels,2026-06-27 09:05
+R00236,1,107,car 6,INT-02,table/trim damage,2026-06-27 11:53
+R00237,1,106,coach 2,BOG-01,wheel flat,
+R00238,1,115,,TRC-02,"Traction motor running too hot, noticed 16:24; serious — may need to come out of service",2026-06-27 16:24
+R00239,1,109,C4,INT-01,Seat won't stay reclined; back flops forward on its own. Passenger moved elsewhere.,2026-06-27 18:24
+R00240,1,109,buffet,INT-01,"Seat not reclining, appears jammed/knackered",2026-06-27 18:24
+R00243,1,118,coach 2,DOR-04,"Internal door sticking and slow to open, passengers waiting around for it",2026-06-27 22:01
+R00247,1,Set 121,C3,DOR-04,Internal door sticking/slow,2026-06-27 23:20
+R00248,1,119,C9,INT-01,"Seat was knackered, wouldn't recline",2026-06-27 23:21
+R00250,1,115,,TRC-02,Traction motor running too hot,2026-06-27 16:24
+R00253,1,101,coach 8,TLT-03,No water supply to the toilet and sink,2026-06-27 17:25
+R00259,1,S116,,BRK-01,"Brake fault alarm raised, serious enough that the train may need to come out of service.",2026-06-28 15:58
+R00260,1,122,coach 8,DOR-01,external door not closing properly,
+R00267,1,105,coach 2,DOR-02,External door will not open.,2026-06-30 11:52
+R00268,1,109,C6,DOR-01,External door would not shut,2026-06-30 13:02
+R00274,1,,,PWR-03,Auxiliary power loss,2026-07-01 08:37
+R00277,1,108,coach 10,HVC-02,Saloon heating not working at all; passengers complaining it's chilly,2026-07-01 20:05
+R00280,1,113,car 8,DOR-04,Internal door sticking/sluggish,2026-07-02 02:13
+R00282,1,Set 119,,CAB-01,radio u/s,
+R00285,1,120,car 5,TLT-02,toilet flush u/s,2026-07-03 06:05
+R00286,1,,coach 5,SAF-01,Fire alarm false activation,2026-07-03 07:31
+R00294,1,102,C4,PIS-03,Seat reservation display dead,2026-07-03 21:57
+R00299,1,107,coach 4,HVC-02,Saloon heating not working,2026-07-04 02:39
+R00300,1,S119,buffet,INT-04,wifi in the buffet wouldn't connect,
+R00302,1,,coach 7,LGT-01,saloon lights gone out,2026-07-04 12:36
+R00307,1,116,,BRK-01,Brake fault alarm raised; serious enough that unit 116 may need to come out of service.,2026-07-04 17:32
+R00309,1,,coach 3,DOR-04,internal door binding/slow,
+R00312,1,109,,PWR-02,Main circuit breaker tripped,2026-07-04 19:09
+R00314,1,108,coach 1,TLT-01,toilet out of use,2026-07-05 16:39
+R00332,1,110,coach 7,TLT-03,No water coming through at all - toilet and sink both out of action,2026-07-07 07:53
+R00333,1,115,coach 3,INT-01,Seat recline mechanism jammed — won't stay back when reclined,2026-07-07 09:25
+R00334,1,110,coach 7,TLT-03,"toilet and sink both dead, no water supply at all",2026-07-07 07:53
+R00335,1,S101,,PWR-03,Auxiliary power lost; passengers in affected coaches asking what is going on.,2026-07-07 12:05
+R00344,1,113,,PWR-01,"Pantograph damage, described as potentially serious enough that the set might have to come out of service.",2026-07-08 09:34
+R00346,1,113,,PWR-01,"Pantograph found damaged, serious; train may have to come out of service",2026-07-08 09:34
+R00347,1,109,,TRC-01,Traction converter tripped,
+R00352,1,106,the buffet,HVC-01,"Air conditioning in the buffet not cooling; saloon getting warm, passengers have commented",2026-07-08 22:25
+R00368,1,115,C9,HVC-01,Saloon air conditioning is failing to cool the carriage.,2026-07-10 05:14
+R00369,1,114,coach 7,PIS-03,"Electronic seat reservation signs in coach 7 have stopped showing anything, causing passengers to sit in reserved seats.",2026-07-10 10:35
+R00375,1,114,coach 4,LGT-02,emergency lighting fault,2026-07-11 00:40
+R00376,1,110,coach 1,INT-04,Wifi not connecting — passengers unable to get online,2026-07-11 06:27
+R00377,1,118,car 4,CAT-01,cafe fridge not chilling / oven fault,2026-07-11 08:44
+R00378,1,118,C4,CAT-01,Cafe fridge or oven isn't working properly,2026-07-11 08:44
+R00382,1,109,Car 4,BOG-01,Wheel flat on car 4 of set 109.,
+R00385,1,106,C3,PIS-03,Seat reservation display in C3 was dead,2026-07-11 21:58
+R00387,1,109,coach 2,DOR-04,"internal door not closing properly, sluggish",2026-07-12 06:50
+R00390,1,109,coach 1,HVC-01,"Saloon air conditioning not cooling in coach 1, repaired on the spot",2026-07-12 19:47
+R00396,1,113,C8,INT-03,Plug point dead,2026-07-13 06:39
+R00397,1,,,PWR-01,Overhead line fault,
+R00401,1,115,coach 3,BOG-01,"Wheel flat spotted on Set 115 coach 3, serious enough it could have pulled the unit",2026-07-13 17:43
+R00402,1,113,C1,PIS-03,Seat reservation display not functioning,2026-07-13 21:51
+R00406,1,S122,coach 3,PIS-01,Passenger information displays are either blank or showing incorrect information.,2026-07-14 13:12
+R00421,1,113,buffet,SAF-01,False fire alarm activation in the buffet,
+R00426,1,122,car 4,DOR-01,outer door was sticking and wouldn't shut properly,2026-07-15 23:14
+R00428,1,113,coach 5,SAF-01,fire alarm was tripping falsely,
+R00432,1,120,car 6,PIS-01,Information screens blank and some showing wrong information,2026-07-16 14:35
+R00434,1,120,coach 6,PIS-01,"Passenger info screens dead/wrong, needs a look at the display feed",2026-07-16 14:35
+R00435,1,119,coach 5,DOR-02,outer door won't open,2026-07-16 16:43
+R00436,1,119,buffet,DOR-02,Outside door won't open; needs looking at.,2026-07-16 16:43
+R00443,1,118,car 4,CAT-02,Coffee machine not working,2026-07-17 06:23
+R00446,1,115,C4,DOR-01,External door won't shut properly,2026-07-17 15:21
+R00448,1,109,C2,PIS-01,Customer information displays dark or showing wrong info; passengers can't read screens,2026-07-17 19:59
+R00449,1,115,coach 4,DOR-01,External door would not shut properly; serious enough that the train may have to come out of service.,2026-07-17 15:21
+R00457,1,104,C5,DOR-01,external door would not shut,2026-07-18 12:35
+R00466,1,114,car 8,INT-01,Seat damaged and recline function inoperative,2026-07-18 14:15
+R00467,1,,car 7,HVC-01,saloon air conditioning not cooling,2026-07-19 02:22
+R00468,1,102,C10,HVC-01,Saloon air conditioning failing to cool,2026-07-18 18:58
+R00473,1,117,coach 7,INT-01,Seat wouldn't recline,
+R00476,1,,car 4,PIS-02,"Announcements inaudible in car 4; passengers complaining, confirmed by crew checking in person",2026-07-20 09:24
+R00477,1,107,C8,HVC-01,"Saloon air conditioning not cooling, temperature climbing",2026-07-20 10:40
+R00478,1,117,coach 3,INT-02,Table/trim damaged,2026-07-20 11:33
+R00479,1,107,coach 8,HVC-01,"saloon air conditioning blowing warm, not cooling",2026-07-20 10:40
+R00480,1,110,coach 7,TLT-03,no water supply to toilet or sink,2026-07-20 13:58
+R00481,1,110,coach 7,TLT-03,No water supply to toilet or sink,2026-07-20 13:58
+R00485,1,S113,coach 1,PIS-03,Seat reservation display dead in the coach,
+R00487,1,116,,PWR-03,Auxiliary power lost,2026-07-20 17:57
+R00490,1,116,car 7,HVC-01,Saloon air conditioning is not cooling the space.,2026-07-21 06:16
+R00491,1,Set 116,coach 7,HVC-01,A/C not cooling,2026-07-21 06:16
+R00492,1,103,coach 3,HVC-01,"Saloon air conditioning blowing warm, no cooling",2026-07-21 09:42
+R00493,1,S118,,BRK-01,brake fault alarm,
+R00494,1,122,coach 1,LGT-02,Fault with the emergency lighting,2026-07-21 18:12
+R00499,1,119,C2,TLT-03,no water supply to toilet or sink,2026-07-22 01:13
+R00500,1,122,coach 1,LGT-02,Emergency lighting not working,2026-07-21 18:12
+R00502,1,116,coach 6,TLT-02,Toilet isn't flushing at all,2026-07-22 09:28
+R00503,1,116,car 6,TLT-02,toilet flush not working,2026-07-22 09:28
+R00504,1,106,coach 9,INT-03,Power socket failed and not supplying power,2026-07-22 11:28
+R00505,1,,car 9,INT-03,power socket dead,2026-07-22 11:28
+R00506,1,106,coach 1,PIS-02,Announcements really hard to hear; passengers asking what was said.,2026-07-22 17:00
+R00509,1,106,C1,PIS-02,"PA barely audible, can't hear announcements in coach",2026-07-22 17:00
+R00512,1,113,coach 9,PIS-03,Electronic seat reservation display stopped working properly; passengers asking staff where to sit.,2026-07-22 21:06
+R00513,1,101,C4,LGT-01,Saloon lighting dead,2026-07-22 20:32
+R00515,1,,coach 2,TLT-03,"Toilet and sink had no water supply, repaired and signed off 0125 today",2026-07-23 01:25
+R00516,1,107,coach 8,HVC-01,Saloon air conditioning in coach 8 wasn't blowing cold,
+R00517,1,113,C9,PIS-03,Seat reservation display dead,2026-07-22 21:06
+R00519,1,Set 121,coach 3,DOR-02,One of the external doors won't open; passengers having to use other doors.,2026-07-23 12:39
+R00528,1,114,car 2,DOR-04,Internal door sticking/slow to close,2026-07-25 04:21
+R00530,1,110,coach 8,HVC-02,Saloon heating is not functioning.,2026-07-25 13:55
+R00531,1,122,car 1,TLT-03,No water at all in the toilet or the sink,2026-07-25 16:03
+R00533,1,122,C1,TLT-03,No water at the toilet or sink,2026-07-25 16:03
+R00536,1,122,C1,TLT-03,Toilet and sink had no water supply,2026-07-25 23:26
+R00539,1,S116,coach 8,HVC-02,Saloon heating not working at all; passengers feeling the chill,2026-07-26 09:00
+R00540,1,104,,TRC-01,Traction converter has tripped.,2026-07-26 11:27
+R00541,1,Set 111,C2,TLT-01,Toilet is not serviceable,2026-07-26 11:48
+R00543,1,113,car 3,DOR-02,One of the external doors isn't opening when it should; passengers have to walk to the next available door to get off.,2026-07-26 17:45
+R00544,1,113,coach 3,DOR-02,External door won't open,2026-07-26 17:45
+R00551,1,107,car 5,INT-04,wifi not connecting,
+R00552,1,103,coach 4,CAT-01,Cafe fridge and oven not working properly,2026-07-27 07:52
+R00554,1,119,C3,BOG-02,Noticeably rough ride with suspension noise,2026-07-27 12:19
+R00555,1,119,coach 3,BOG-02,Rough riding and knocking from the suspension area,2026-07-27 12:19
+R00564,1,121,coach 8,HVC-04,"Cab air conditioning blowing warm, no cooling",2026-07-28 06:04
+R00566,1,119,coach 4,TLT-03,No water supply to toilet or sink,2026-07-28 12:43
+R00568,1,110,C1,INT-01,seat recline not working,2026-07-28 19:37
+R00569,1,Set 108,,TRC-01,Traction converter tripped. Serious - may have to come out of service.,2026-07-28 20:47
+R00572,1,108,,TRC-01,"Traction converter tripped; serious, train may have to come out of service.",2026-07-28 20:47
+R00575,1,116,7,SAF-02,"Passenger emergency alarm not working (unserviceable), serious",2026-07-28 22:49
+R00576,1,114,car 4,LGT-02,emergency lights not working,2026-07-29 05:01
+R00577,1,Set 108,,TRC-01,Traction converter tripped,2026-07-29 07:00
+R00579,1,110,C3,BOG-01,Wheel flat,
+R00586,1,S108,coach 9,DOR-01,External door on coach 9 won't shut,
+R00597,1,S112,,TRC-01,Traction converter tripped,
+R00599,1,114,car 2,HVC-03,Air conditioning making a racket and dripping onto the floor; passengers complaining and moving seats.,2026-07-31 12:09
+R00601,1,117,,TRC-01,"Traction converter tripped at 16:57 today; serious, train may need to come out of service.",2026-07-31 16:57
+R00607,1,116,coach 6,INT-01,Seat damaged — backrest will not stay in the reclined position.,2026-08-01 15:57
+R00608,1,116,car 6,INT-01,"Seat recline not working, stuck in position",2026-08-01 15:57
+R00609,1,122,C3,DOR-02,External door will not open,2026-08-01 18:43
+R00612,1,106,coach 7,SAF-02,"Passenger alarm not working, traced to faulty alarm switch",2026-08-01 20:27
+R00613,1,106,car 7,SAF-02,Passenger emergency alarm not operating,2026-08-01 14:17
+R00616,1,115,car 7,INT-02,"Table/trim damaged, noted at 19:49.",2026-08-01 19:49
+R00617,1,112,coach 5,PIS-01,Information screens blank or showing incorrect information,2026-08-01 22:34
+R00620,1,111,car 2,PIS-03,Seat reservation display in car 2 was dead,2026-08-02 04:38
+R00621,1,119,coach 5,CAT-02,Coffee machine unserviceable,2026-08-02 08:17
+R00622,1,121,car 8,INT-04,wifi won't connect,2026-08-02 08:34
+R00623,1,121,coach 8,INT-04,wifi not connecting,2026-08-02 08:34
+R00624,1,Set 120,coach C8,DOR-01,External door won't shut,
+R00625,1,122,C3,DOR-02,Door wouldn't open from outside,
+R00626,1,113,C4,HVC-02,Saloon heating not working,2026-08-02 17:55
+R00627,1,112,coach 8,HVC-01,Saloon air conditioning running but not cooling; saloon uncomfortably warm,2026-08-02 20:12
+R00631,1,116,C5,INT-04,wifi wouldn't establish a connection,2026-08-02 17:52
+R00632,1,121,C3,DOR-04,Internal door sticking/creeping,
+R00634,1,113,coach 4,HVC-02,Saloon heater dead,2026-08-02 17:55
+R00642,1,117,coach 6,PIS-02,Announcements not coming through properly; passengers can't make them out at all,2026-08-04 15:25
+R00643,1,109,,PWR-02,main circuit breaker tripped,
+R00648,1,113,,CAB-01,"Train radio not working properly, needs looking at",2026-08-05 09:21
+R00649,1,116,car 6,TLT-01,toilet in car 6 not working,2026-08-05 16:22
+R00656,1,110,coach 2,INT-03,power socket dead,
+R00658,1,116,coach 6,INT-01,"Seat back wouldn't lock upright, recliner mechanism shot",
+R00661,1,114,C2,DOR-01,external door wouldn't shut,2026-08-06 20:23
+R00662,1,103,coach 1,DOR-02,"External door on coach 1 fails to open; tried it with passengers waiting to get off, no joy.",2026-08-07 05:48
+R00664,1,S114,coach 2,DOR-01,External door will not shut,
+R00671,1,Set 103,coach 4,DOR-03,Door step won't come out (not deploying),2026-08-07 20:27
+R00673,1,103,C4,DOR-03,Door step wouldn't come out (not deploying),2026-08-07 20:27
+R00674,1,119,coach 4,TLT-03,No water supply to the toilet or sink,
+R00676,1,108,coach 7,HVC-02,"Saloon heating dead, traced and repaired",
+R00677,1,116,C8,HVC-02,Saloon heating fault,2026-08-08 04:39
+R00678,1,Set 103,car 4,DOR-03,Door step failed to deploy,
+R00689,1,114,C7,BOG-01,Wheel flat noticed,2026-08-09 09:43
+R00690,1,108,C2,TLT-01,Toilet is currently unserviceable.,2026-08-09 15:55
+R00700,1,117,C5,DOR-01,External door would not shut,2026-08-10 09:03
+R00701,1,121,car 8,INT-04,wifi wouldn't connect,
+R00706,1,S114,car 3,TLT-03,"Toilet and sink both dry, no water at all",2026-08-11 05:45
+R00707,1,Set 115,coach 1,DOR-02,One of the external doors won't open; passengers had to be directed to the next door to get off.,2026-08-11 19:39
+R00713,1,115,c6,TLT-02,Toilet not flushing,2026-08-11 12:43
+R00716,1,109,coach 3,DOR-01,external door not closing,
+R00717,1,109,coach 3,DOR-01,outside door won't shut,
+R00718,1,103,coach 8,DOR-02,outside door won't open,
+R00722,1,110,C6,BOG-01,Wheel flat,2026-08-13 09:13
+R00726,1,119,car 9,DOR-01,exterior door won't shut,2026-08-13 16:00? 
+R00736,1,106,coach 3,DOR-01,External door on coach 3 wouldn't shut,
+R00745,1,115,coach 6,DOR-01,External door wouldn't shut properly,
+R00746,1,114,car 9,TLT-01,"Toilet not working, noticed at 09:38; passengers asking about it",2026-08-15 09:38
+R00752,1,114,C1,SAF-01,Fire alarm false activation,
+R00760,1,115,C5,DOR-02,External door wouldn't open,2026-08-16 22:07
+R00761,1,106,,TRC-01,Traction converter trip logged; serious enough that the train may have to come out of service.,2026-08-16 20:57
+R00762,1,Set 114,C8,TLT-03,toilet and sink have no water supply,2026-08-17 06:28
+R00767,1,117,C1,TLT-03,No water supply to toilet or sink,2026-08-17 22:08
+R00772,1,114,C8,TLT-03,toilet and sink both dry,
+R00785,1,112,coach 8,SAF-02,"Passenger emergency alarm reported unserviceable, serious",2026-08-18 15:36
+R00796,1,115,car 7,TLT-03,"Dry tap and no flush, traced to empty water supply",
+R00804,1,104,C2,PIS-01,PIS screens dead or showing rubbish,
+R00805,1,110,,CAB-01,Train radio faulty,
+R00809,1,S114,coach 8,PIS-02,PA was barely audible,
+R00810,1,114,coach 9,TLT-02,Toilet flush not working,2026-08-21 23:45
+R00812,1,120,,BRK-01,"Brake fault alarm came up, described as serious enough that the unit may need to be taken out of service",2026-08-22 14:03
+R00813,1,121,car 6,INT-01,"Seat recline broken, won't stay back",2026-08-22 17:55
+R00818,1,S120,,BRK-01,Brake fault alarm raised; serious enough that the train may need to come out of service.,2026-08-22 14:03
+R00819,1,S109,coach 3,DOR-01,External door would not shut,2026-08-23 13:11
+R00825,1,102,car 7,INT-04,Onboard wifi is failing to establish a connection.,2026-08-24 06:24
+R00826,1,102,car 7,INT-04,"wifi down, passengers can't connect, noticed 06:24, still out at 08:17",2026-08-24 06:24
+R00828,1,115,coach 1,BOG-02,Unsettled ride with suspension noise audible from this coach.,2026-08-24 19:52
+R00829,1,117,coach 6,TLT-02,Toilet flush is not functioning.,2026-08-24 20:32
+R00839,1,107,car 6,LGT-01,no working lighting in the passenger saloon,2026-08-25 14:29
+R00840,1,107,C6,LGT-01,Saloon lighting dead,2026-08-25 14:29
+R00842,1,117,,BRK-02,"Brake pads wearing way too fast, borderline out of service",2026-08-25 08:49
+R00844,1,122,C6,DOR-03,Door step not deploying when doors open,2026-08-25 19:49
+R00849,1,121,car 7,INT-03,Power socket dead when checked,2026-08-25 17:41
+R00851,1,103,coach 2,TLT-02,Toilet flush not working,
+R00853,1,110,C1,HVC-03,AC unit making a racket and dripping,2026-08-26 09:15
+R00854,1,112,,TRC-01,Traction converter tripped,
+R00855,1,112,C2,DOR-02,External door won't open,2026-08-26 11:52
+R00857,1,105,coach 6,,one outside door won't release,
+R00861,1,114,car 2,DOR-01,"External door wouldn't shut, repaired on the spot",2026-08-26 21:45
+R00866,1,122,,CAB-02,The windscreen wiper is failing to operate.,2026-08-27 09:35
+R00867,1,122,,CAB-02,Driver's side windscreen wiper has packed in; blade isn't clearing the screen at all.,2026-08-27 09:35
+R00869,1,112,,TRC-01,Traction converter trip,2026-08-27 18:56
+R00873,1,112,,TRC-01,"Traction converter tripped, serious enough the unit might have to come off",2026-08-27 18:56
+R00875,1,121,car 6,INT-01,Seat recline mechanism jammed and wouldn't recline,2026-08-28 01:46
+R00876,1,114,coach 7,INT-04,wifi won't connect,2026-08-28 14:16
+R00877,1,112,C8,HVC-01,"Saloon AC blowing warm, no cooling",2026-08-28 14:16
+R00881,1,103,,TRC-02,Traction motor running too hot,2026-08-28 19:58
+R00883,1,103,,TRC-02,traction motor running hot,2026-08-28 19:58
+R00893,1,117,car 1,HVC-03,Air conditioning whining and dripping,
+R00895,1,116,car 5,INT-01,Seat backrest will not stay in position and recline function inoperative,2026-08-30 05:35
+R00896,1,Set 112,cafe car,CAT-02,Coffee machine in the cafe car has packed up,2026-08-30 06:57
+R00897,1,Set 122,car 8,HVC-04,"Cab air conditioning blowing warm air, not cooling",2026-08-30 11:42
+R00901,1,S109,car 1,INT-01,"Seat defective, recline function inoperative.",2026-08-30 18:24
+R00903,1,122,car 8,HVC-04,cab air conditioning blowing warm,
+R00904,1,119,coach 6,TLT-02,toilet flush not working,2026-08-31 01:56
+R00908,1,112,,PWR-02,Main circuit breaker tripped on set 112,
+R00909,1,114,,PWR-03,Auxiliary power loss,
+R00910,1,S114,coach 8,DOR-01,External door on coach 8 wouldn't shut (outside fault).,
+R00913,1,109,car 1,INT-01,Seat won't stay put and recline not working,2026-09-01 06:17
+R00915,1,112,,BRK-01,brake fault alarm came up,2026-09-01 11:56
+R00917,1,111,coach 6,DOR-02,outside door won't open,2026-09-01 18:00
+R00918,1,112,,BRK-01,"Brake fault alarm, serious enough it could have pulled the unit out of service.",2026-09-01 11:56
+R00919,1,116,,TRC-01,Traction converter tripped,
+R00921,1,117,,INT-02,a couple of table surfaces were missed,2026-09-01 21:23
+R00922,1,unit 103,,TRC-01,traction converter trip,2026-09-01 21:24
+R00928,1,S120,Car 2,INT-03,"Power socket dead, traced and fixed",
+R00929,1,103,,TRC-01,Traction converter tripped; serious enough that the unit may need to come out of service.,2026-09-01 21:24
+R00931,1,S114,coach 6,DOR-04,Internal door is catching and slow to operate.,2026-09-02 09:17
+R00932,1,,coach 6,DOR-04,Internal door sticking or very slow to respond; passengers having to wait for it,2026-09-02 09:17
+R00933,1,Set 106,car 7,DOR-01,External door would not shut; serious enough that the train was at risk of being taken out of service.,2026-09-02 12:39
+R00941,1,,car 3,DOR-01,External door wouldn't latch shut,2026-09-03 17:47
+R00942,1,119,coach 9,TLT-02,"Toilet in coach 9 isn't flushing properly, causing a queue.",2026-09-04 06:07
+R00960,1,101,coach 1,TLT-02,Toilet flush not working,
+R00962,1,122,,CAB-02,Windscreen wiper dead on the cab,2026-09-06 07:17
+R00963,1,Set 120,C2,TLT-03,Toilet and sink have no water supply.,2026-09-06 08:33
+R00964,1,120,coach 2,TLT-03,No water supply to toilet or sink,2026-09-06 08:33
+R00965,1,118,C3,DOR-02,External door won't open,
+R00966,1,119,C3,SAF-02,Passenger emergency alarm not working,
+R00973,1,S106,C8,DOR-02,One of the external doors won't open; passengers had to walk down to the next door to get off.,2026-09-07 14:14
+R00978,1,116,coach 4,LGT-01,Saloon lights have gone out; passengers sitting in the dark.,2026-09-07 22:47
+R00979,1,S116,coach 4,LGT-01,saloon lighting not working,2026-09-07 22:47
+R00980,1,108,5,HVC-01,Saloon air conditioning blowing warm,2026-09-07 20:41
+R00983,1,105,coach 3,INT-02,Table/trim damaged,2026-09-08 14:27
+R00984,1,S105,car 3,INT-02,Table knocked and surrounding trim damaged,2026-09-08 14:27
+R00985,1,108,coach 9,DOR-03,door step fails to extend,2026-09-08 17:41
+R00986,1,108,coach 9,DOR-03,Door step isn't coming out,2026-09-08 17:41
+R00989,1,,coach 8,BOG-01,wheel flat,2026-09-09 06:08
+R00990,1,109,,TRC-01,"Traction converter cut out; possibly serious, unit may need to be taken out of service",2026-09-09 06:03
+R00991,1,114,C3,INT-02,Table edging coming away and trim damaged in Coach C3,2026-09-09 09:28
+R00993,1,121,,BRK-02,brake pads worn right down,
+R00994,1,120,C6,INT-01,Seat defective — backrest will not stay in the reclined position.,2026-09-09 10:33
+R00995,1,113,car 4,HVC-02,Saloon heating is not functioning.,2026-09-09 10:46
+R00997,1,120,C6,INT-01,"Seat won't stay reclined, back won't lock properly; passengers asked to move",2026-09-09 10:33
+R00998,1,109,,TRC-01,Traction converter tripped,2026-09-09 06:03
+R00999,1,108,coach 8,TLT-01,Toilet in coach 8 not working,2026-09-09 20:24
+R01003,1,119,coach 1,TLT-04,"Waste tank gauge giving bad readings, suspected sensor fault",2026-09-09 20:37
+R01004,1,119,C1,TLT-04,Waste tank level sensor playing up,2026-09-09 20:37
+R01006,1,118,coach 2,HVC-02,Saloon heating not working,2026-09-09 21:03
+R01009,1,111,,PWR-01,Pantograph damaged,
+R01014,1,106,,PWR-02,main circuit breaker tripped,2026-09-10 21:17
+R01017,1,,car 6,DOR-04,internal door binding/slow to move,
+R01018,1,106,,PWR-02,Main circuit breaker tripped,2026-09-10 21:17
+R01021,1,106,,PWR-02,tripped main breaker,
+R01026,1,105,coach 7,PIS-01,Passenger information screens are either dead or showing incorrect content,2026-09-11 21:04
+R01029,1,Set 103,coach 6,PIS-03,Seat reservation screen in coach 6 not showing anything,2026-09-11 22:54
+R01030,1,,C6,PIS-03,The seat reservation display is not functioning.,2026-09-11 22:54
+R01031,1,114,C9,HVC-01,Saloon air conditioning blowing but not delivering any cooling,2026-09-12 05:35
+R01032,1,106,,CPL-01,Automatic coupler failed,
+R01035,1,106,,CPL-01,automatic coupler failed,2026-09-12 07:45
+R01036,1,112,coach 1,TLT-01,Toilet in coach 1 out of order,2026-09-12 16:38
+R01046,1,101,C5,INT-03,Passenger power socket not working,2026-09-13 18:35
+R01048,1,119,car 8,TLT-03,No water supply to toilet or sink,2026-09-14 06:26
+R01049,1,119,coach 8,TLT-03,No water supply to the toilet or sink,2026-09-14 06:26
+R01051,1,109,,TRC-01,Traction converter tripped,2026-09-14 14:00
+R01056,1,106,coach 1,HVC-01,saloon air conditioning not cooling,
+R01062,1,114,,TRC-01,Traction converter tripped,
+R01068,1,120,C3,HVC-01,Saloon air conditioning running but not producing any cooling,2026-09-16 11:18
+R01075,1,115,coach 10,INT-01,"seat knackered, back won't stay where you put it",2026-09-17 05:20
+R01076,1,115,coach 10,INT-01,Seat back won't stay in position and won't recline properly,2026-09-17 05:20
+R01077,1,109,coach 1,TLT-02,Toilet flush is not functioning.,2026-09-17 06:30
+R01078,1,116,C5,PIS-01,Passenger info screens dead/showing wrong info,2026-09-17 12:53
+R01079,1,112,8,HVC-03,AC unit making a racket and dripping water,2026-09-17 14:04
+R01082,1,111,coach 4,PIS-02,"PA too quiet, could barely hear the announcements",2026-09-17 22:44
+R01083,1,109,,TRC-01,"Traction converter tripped, serious, looked like it would have to come out of service",2026-09-17 17:44
+R01087,1,106,coach 1,HVC-01,Saloon air conditioning is not providing cooling.,2026-09-18 07:57
+R01088,1,106,coach 1,HVC-01,"Saloon air conditioning not cooling, blowing warm",2026-09-18 07:57
+R01089,1,109,coach 3,TLT-04,Sensor on the waste tank playing up,2026-09-18 12:23
+R01090,1,120,coach 8,PIS-03,Seat reservation display not functioning,2026-09-18 14:41
+R01092,1,116,C8,HVC-04,cab air conditioning unusable,
+R01094,1,set 109,car 3,TLT-04,Waste tank level sensor giving faulty readings,2026-09-18 12:23
+R01097,1,106,coach 1,HVC-01,saloon air conditioning not cooling,2026-09-18 22:24
+R01104,1,119,,TRC-01,Traction converter tripped.,2026-09-19 21:04
+R01107,1,119,,TRC-01,Traction converter tripped,2026-09-19 21:04
+R01108,1,,coach 5,DOR-01,External door won't shut properly,2026-09-20 07:19
+R01109,1,122,coach 5,DOR-01,External door wouldn't shut properly,2026-09-20 07:19
+R01117,1,101,C6,DOR-01,Outer door wouldn't shut,2026-09-20 22:44
+R01119,1,112,,TRC-01,Traction converter tripped out,
+R01121,1,113,C10,HVC-04,Cab air conditioning is not functioning,2026-09-21 11:36
+R01124,1,115,C1,TLT-04,Waste tank gauge playing up,2026-09-21 18:57
+R01127,1,113,coach 10,HVC-04,cab air conditioning not cooling,2026-09-22 02:17
+R01129,1,Set 109,,TRC-01,Traction converter tripped,
+R01131,1,Set 114,coach 9,PIS-01,Information screens dead or showing wrong information; passengers confused about destination,2026-09-22 19:18
+R01137,1,108,coach 1,SAF-01,Fire alarm activated when there was no fire,2026-09-22 22:05
+R01138,1,121,C1,DOR-04,Internal door was catching/slow to close,2026-09-22 15:30
+R01139,1,,coach 8,PIS-03,Seat reservation display dead,
+R01140,1,114,buffet,INT-01,Seat won't stay in position when leaned back on,2026-09-23 05:06
+R01141,1,101,C1,TLT-01,Toilet not working,2026-09-23 05:55
+R01143,1,119,car 2,INT-02,table/trim damaged,2026-09-23 13:12
+R01157,1,,C10,PIS-01,Passenger information screens blank or showing wrong details,2026-09-25 09:05
+R01160,1,114,C10,DOR-01,outer door won't shut,
+R01168,1,118,coach 2,SAF-01,Fire alarm was going off when it shouldn't (false activation),2026-09-26 00:43
+R01170,1,102,coach 2,HVC-01,Saloon air conditioning not cooling,2026-09-27 00:33
+R01171,1,115,C1,SAF-01,"Fire alarm going off, turned out to be a false activation",
+R01176,1,118,Coach 2,LGT-02,"Emergency lighting fault, repaired on the spot",
+R01177,1,115,coach 1,DOR-02,External door wouldn't open,2026-09-28 06:55
+R01178,1,Set 114,,BRK-01,Brake fault alarm raised; serious enough that the train may have to come out of service.,2026-09-28 07:44
+R01190,1,S121,car 8,SAF-01,Fire alarm going off for no reason (false activation),2026-09-29 00:13
+R01192,1,106,coach 2,SAF-02,Passenger emergency alarm in coach 2 dead,
+R01194,1,102,coach 10,INT-02,tbale/trim damaged,2026-09-29 19:46
+R01195,1,102,coach 10,INT-02,table/trim damaged,2026-09-29 19:46
+R01196,1,114,coach 1,INT-03,One of the power sockets isn't working,2026-09-29 22:09
+R01197,1,114,car 1,INT-03,power socket dead,2026-09-29 22:09
+R01202,1,104,,TRC-02,Traction motor getting too hot (overheating),2026-09-30 07:12
+R01203,1,113,coach 1,DOR-01,external door wouldn't shut,2026-09-30 12:15
+R01209,1,111,,TRC-02,"Traction motor getting hot, serious enough it could have pulled the unit",2026-09-30 18:41
+R01214,1,,,,"Driver reports the cab air conditioning is not working, cab too hot for driver.",2026-10-01 08:37
+R01215,1,116,C5,PIS-03,Electronic seat reservation screens not showing anything,2026-10-01 08:50
+R01216,1,S120,,PWR-02,main circuit breaker tripped,
+R01225,1,110,coach 8,INT-01,Seat won't stay in the reclined position; passenger had to move.,2026-10-02 07:47
+R01226,1,Set 121,car 4,TLT-01,Toilet not working,2026-10-02 10:12
+R01229,1,114,coach 9,HVC-02,Saloon heating not working at all,2026-10-02 17:53
+R01230,1,S112,coach 4,TLT-02,Toilet won't flush,2026-10-02 20:08
+R01236,1,114,coach 2,HVC-01,Saloon air conditioning in coach 2 not putting out cold air,2026-10-02 00:13
+R01238,1,114,coach 9,HVC-02,Saloon heating not working,2026-10-02 17:53
+R01239,1,S113,coach 4,DOR-04,Internal door was catching/slow,2026-10-02 19:41
+R01240,1,116,car 8,PIS-03,reservation screen dead,2026-10-03 11:58
+R01243,1,107,coach 2,INT-03,Plug socket by seat not giving any power,2026-10-03 19:48
+R01244,1,107,coach 2,INT-03,"Power socket dead, no output at all; needs a look at the wiring.",2026-10-03 19:48
+R01246,1,113,car 3,INT-03,Power socket in car 3 not working,2026-10-03 22:14
+R01248,1,Set 121,car 4,CAT-02,coffee machine in car 4 has stopped working properly,2026-10-04 08:40
+R01250,1,117,coach 2,INT-01,Seat is defective — the backrest will not stay in position and the recline function does not operate.,2026-10-04 13:36
+R01254,1,116,coach 7,DOR-03,Door step fails to deploy.,2026-10-05 06:10
+R01255,1,,C7,DOR-03,Door step not deploying,2026-10-05 06:10
+R01261,1,113,coach 4,DOR-01,outside door won't shut,2026-10-06 08:59
+R01262,1,113,C4,DOR-01,External door wouldn't shut,2026-10-06 09:36
+R01264,1,122,C8,TLT-01,toilet not in working order,2026-10-06 18:20
+R01265,1,103,car 5,PIS-01,"Passenger information screens blank or showing wrong info, causing passenger confusion",2026-10-06 17:44
+R01267,1,115,C1,PIS-01,Information screens blank or showing wrong information,2026-10-06 19:12
+R01272,1,Set 103,coach 5,PIS-01,Passenger information displays showing nothing or incorrect information,2026-10-06 17:44
+R01274,1,,coach 5,CAT-01,cafe appliance not working — either the fridge or the oven is faulty,2026-10-07 07:28
+R01279,1,109,coach 7,DOR-03,Door step not deploying,2026-10-07 22:11
+R01283,1,109,car 7,DOR-03,Door step isn't coming out,2026-10-07 22:11
+R01286,1,103,,CAB-01,radio not working,2026-10-08 07:42
+R01298,1,Set 114,the buffet,CAT-02,coffee machine stopped working properly,2026-10-08 22:50
+R01301,1,114,buffet,CAT-02,Coffee machine was down,2026-10-08 22:50
+R01302,1,118,car 2,LGT-02,emergency lighting fault,2026-10-09 05:04
+R01307,1,122,3,HVC-02,Saloon heating is not functioning.,2026-10-09 14:43
+R01308,1,119,coach 1,DOR-03,Door step not deploying; passengers managing without it,2026-10-09 17:45
+R01314,1,112,car 2,DOR-04,internal door binding/slow,
+R01315,1,Set 116,,PWR-03,Auxiliary power supply failure,2026-10-10 06:00
+R01316,1,116,,PWR-03,Auxiliary power lost,2026-10-10 06:00
+R01317,1,114,9,DOR-01,External door won't shut,
+R01324,1,117,car 8,HVC-03,air conditioning making a racket and dripping on the seats,2026-10-10 21:05
+R01325,1,Set 114,C4,DOR-03,door step failing to extend when required,2026-10-11 16:36
+R01331,1,S108,the buffet,DOR-04,Internal door is sticking and slow to operate.,2026-10-12 07:57
+R01337,1,109,,DOR-04,Internal door in the buffet sticking or moving very slowly,2026-10-13 10:37
+R01341,1,Set 109,the cafe,INT-03,power socket not working,2026-10-14 13:47
+R01342,1,109,cafe coach,INT-03,"power socket unusable, no supply detected",2026-10-14 13:47
+R01344,1,103,,BRK-01,brake fault alarm flagged,2026-10-14 20:09
+R01347,1,113,car 4,DOR-01,External door wouldn't shut; serious enough it could have pulled the train. Fixed on the spot by 04:16.,2026-10-14 19:55
+R01348,1,109,C4,PIS-03,Seat reservation display dead,
+R01350,1,114,coach 7,TLT-04,Waste tank sensor playing up,2026-10-15 18:39
+R01351,1,113,C10,HVC-04,Cab air conditioning not working,2026-10-15 20:09
+R01366,1,114,C5,CAT-02,coffee machine fault,
+R01367,1,Set 120,car 2,INT-03,"Power socket not working — checked by crew, no power",2026-10-16 21:24
+R01370,1,120,C2,INT-03,Power socket dead,2026-10-16 21:24
+R01372,1,105,,PWR-02,Main circuit breaker tripped,
+R01375,1,109,C6,BOG-02,"rough ride with suspension noise, first noticed 14:14",2026-10-17 14:14
+R01376,1,122,coach 1,TLT-01,Toilet stopped working / out of order,2026-10-17 15:12
+R01377,1,122,C1,TLT-01,Toilet is out of service.,2026-10-17 15:12
+R01387,1,118,C7,DOR-02,External door would not open,2026-10-17 17:25
+R01388,1,S121,coach 1,SAF-01,Fire alarm triggered without cause,2026-10-18 09:19
+R01392,1,Set 119,,BRK-02,Brake pads worn past limit,
+R01393,1,S109,,BRK-01,Brake fault alarm,
+R01394,1,108,C8,LGT-01,All saloon lights out in coach C8; passengers sitting in the dark.,2026-10-18 18:46
+R01396,1,109,,BRK-01,"Brake fault alarm flagged, serious enough the set could have been pulled from service",2026-10-18 17:11
+R01400,1,107,car 6,TLT-01,Toilet not working at all; passengers sent to next coach,2026-10-18 22:34
+R01402,1,109,coach 7,DOR-03,Door step wasn't coming out,2026-10-18 23:52
+R01403,1,121,C1,SAF-01,Fire alarm going off for no reason,2026-10-19 00:41
+R01406,1,114,coach 3,INT-02,Table/trim damage,2026-10-19 05:55
+R01417,1,121,C7,TLT-02,Toilet flush not working,2026-10-20 08:09
+R01418,1,111,car 5,HVC-02,saloon heating u/s,2026-10-20 13:00
+R01419,1,111,coach 5,HVC-02,saloon heaters dead,2026-10-20 13:00
+R01420,1,109,car 8,PIS-02,Passenger announcements could not be heard clearly in this coach.,2026-10-20 14:09
+R01422,1,103,coach 7,DOR-04,internal door sticking/sluggish,2026-10-20 20:36
+R01427,1,105,coach 3,INT-04,Passengers unable to get online through the onboard wifi,2026-10-20 15:12
+R01431,1,110,,CPL-01,automatic coupler failure,2026-10-21 10:55
+R01434,1,110,,CPL-01,Automatic coupler wouldn't engage,2026-10-21 10:55
+R01436,1,S103,,TRC-01,Traction converter tripped,2026-10-21 13:00
+R01437,1,S110,,CPL-01,Automatic coupler failure,2026-10-21 14:00
+R01447,1,105,cafe coach,PIS-03,Reservation screen dead,2026-10-22 09:24
+R01448,1,119,,BRK-02,Brake pads wearing well beyond expected level,2026-10-22 10:15
+R01450,1,114,C2,TLT-02,Toilet flush not working,2026-10-22 13:07
+R01456,1,Set 114,car 10,TLT-01,"Toilet out of order, unusable; passengers sent to next coach",2026-10-22 22:40
+R01460,1,114,coach 10,TLT-01,toilet not serviceable,2026-10-22 22:40
+R01462,1,113,coach 1,DOR-01,door won't shut,
+R01463,1,S120,C4,INT-03,Power socket is dead; no supply at this seat.,2026-10-23 16:38
+R01466,1,,coach 4,INT-03,power socket dead,2026-10-23 16:38
+R01471,1,109,coach 3,DOR-01,External door wouldn't shut properly,2026-10-24 06:29
+R01479,1,107,car 3,TLT-01,Toilet cubicle is not in service.,2026-10-25 08:00
+R01480,1,107,3,TLT-01,toilet not working,2026-10-25 08:00
+R01481,1,113,coach 10,DOR-01,External door would not shut properly; serious enough that the train may have to come out of service.,2026-10-25 11:30
+R01486,1,111,coach 5,HVC-02,"Saloon heating dead, traced to faulty heater relay",2026-10-25 23:06
+R01488,1,101,car 1,DOR-03,Door step wouldn't come out; sorted on the spot.,2026-10-26 02:23
+R01489,1,118,C5,INT-01,Seat is damaged — it won't stay in the reclined position.,2026-10-26 11:30
+R01490,1,,car 5,INT-01,"Seat defective, won't stay in position when reclined. Needs looking at.",2026-10-26 11:30
+R01493,1,106,car 1,PIS-03,Seat reservation display dead,
+R01495,1,S101,coach 6,HVC-01,Saloon air conditioning not blowing cold at all; passengers starting to feel it. Requesting inspection when possible.,2026-10-27 06:12
+R01496,1,101,car 6,HVC-01,"Saloon air conditioning blowing warm, no cooling",2026-10-27 06:12
+R01499,1,Set 106,,BRK-01,Brake fault alarm,
+R01511,1,108,car 7,HVC-01,saloon air conditioning is not providing cooling,2026-10-28 22:57
+R01515,1,Set 120,coach 5,INT-03,Power socket dead,2026-10-29 10:28
+R01516,1,121,C5,HVC-01,Saloon air conditioning is running but not cooling the saloon.,2026-10-29 10:44
+R01517,1,121,C5,HVC-01,"Saloon air conditioning blowing warm, no cooling",2026-10-29 10:44
+R01518,1,115,,BRK-01,"Brake fault alarm, described as serious - may need to come out of service",2026-10-29 11:38
+R01520,1,103,,PWR-02,"Main circuit breaker tripped; serious, train may have to come out of service.",2026-10-29 10:54
+R01521,1,117,,PWR-03,Auxiliary power supply lost,2026-10-29 12:45
+R01524,1,115,,BRK-01,"Brake fault alarm flagged, serious enough it could have pulled the unit out of service.",2026-10-29 11:38
+R01525,1,106,coach 8,TLT-02,toilet flush is not working,2026-10-29 19:09
+R01527,1,,Coach 8,TLT-02,Toilet won't flush,2026-10-29 19:09
+R01541,1,108,coach 8,BOG-01,Wheel flat,
+R01542,1,105,coach 7,DOR-03,Step won't come out,2026-10-31 11:49
+R01546,1,112,cafe car,PIS-03,Seat reservation display blank since 19:42; passengers can't see which seats are booked.,2026-10-31 19:42
+R01552,1,104,car 10,TLT-01,toilet not working,2026-11-01 16:51
+R01553,1,104,car 10,TLT-01,toilet not working,2026-11-01 16:51
+R01567,1,106,,TRC-01,Traction converter tripped; serious enough that the train may need to come out of service.,2026-11-03 10:16
+R01575,1,114,car 8,TLT-03,Toilet and sink both have no water supply.,2026-11-04 05:25
+R01579,1,108,,PWR-02,"Main circuit breaker tripped, unit wouldn't power up",2026-11-04 14:00
+R01580,1,119,coach 10,HVC-04,cab air conditioning is not functioning,2026-11-04 20:54
+R01590,1,107,C3,DOR-01,External door wouldn't shut properly,2026-11-05 08:06
+R01591,1,107,coach 3,DOR-01,"External door wouldn't shut, repaired and closed up ok",2026-11-05 16:36
+R01613,1,113,car 3,DOR-01,external door wouldn't shut properly,2026-11-08 02:35
+R01635,1,105,coach 6,DOR-03,Door step not deploying; stripped and freed off,2026-11-10 06:07
+R01637,1,S121,coach 2,DOR-02,The exterior door will not open.,2026-11-10 11:58
+R01640,1,114,coach 10,HVC-01,Saloon air conditioning not blowing cold,2026-11-10 22:31
+R01641,1,Set 121,C2,DOR-02,External door wouldn't open,2026-11-11 03:39
+R01644,1,Set 116,,BRK-01,Brake fault alarm,2026-11-11 08:23
+R01645,1,113,coach 8,BOG-01,Flat wheel,
+R01653,1,103,the buffet,CAT-01,Catering refrigeration or cooking appliance not working properly,2026-11-12 07:23
+R01654,1,,Coach 4,CAT-01,cafe fridge not working,2026-11-12 07:23
+R01655,1,113,,PWR-02,Main circuit breaker trip,2026-11-12 11:47
+R01656,1,108,,TRC-01,Traction converter tripped en route,
+R01657,1,,,TRC-01,"Traction converter tripped, serious enough it could have put the train out of service",2026-11-12 15:36
+R01659,1,106,cafe coach,BOG-01,Wheel flat reported,2026-11-12 20:39
+R01662,1,S112,coach 6,TLT-03,No water supply to toilet or sink,
+R01666,1,Set 118,car 1,HVC-02,Saloon heating not working at all; passengers feeling the cold. Needs attention when set comes in.,2026-11-13 18:56
+R01672,1,Set 110,car 4,CAT-01,catering fridge/oven u/s,2026-11-14 06:48
+R01673,1,110,coach 4,CAT-01,cafe fridge/oven not working,2026-11-14 06:48
+R01676,1,114,C5,CAT-02,Coffee machine not working,2026-11-14 13:26
+R01687,1,S122,coach 2,TLT-04,"Waste tank sensor playing up, reading isn't right",2026-11-15 05:44
+R01688,1,122,car 2,TLT-04,Waste tank sensor giving false readings,2026-11-15 05:45
+R01689,1,117,,TRC-01,Traction converter tripped,
+R01690,1,106,C5,HVC-02,Saloon heating is not functioning.,2026-11-15 15:03
+R01692,1,106,C5,HVC-02,"Saloon heater dead, no heat coming through",2026-11-15 15:03
+R01701,1,112,coach 2,INT-03,Plug point (power socket) not working; noticed when a passenger asked to charge their phone and it was dead.,2026-11-16 13:52
+R01702,1,111,,PWR-02,"Main circuit breaker dropped out, noticed about 18:00; could have put the unit out of service.",2026-11-16 18:00
+R01709,1,Set 109,coach 2,PIS-01,Passenger info displays dead or showing wrong information,2026-11-17 15:53
+R01710,1,S119,coach 10,HVC-04,cab air conditioning u/s (unserviceable),
+R01716,1,109,C2,PIS-01,Passenger information screens blank or displaying incorrect content,2026-11-17 15:53
+R01724,1,112,C6,INT-01,"seat back won't stay in position, keeps flopping back",2026-11-19 06:16
+R01725,1,119,10,HVC-04,Cab air conditioning not working,2026-11-19 08:27
+R01726,1,,C7,SAF-01,Fire alarm false activation in coach C7 — no sign of any fire.,2026-11-19 12:50
+R01727,1,S102,buffet coach,TLT-02,Toilet in the buffet coach won't flush; still playing up at time of report.,2026-11-19 19:08
+R01732,1,115,car 7,SAF-01,"Nuisance fire alarm going off, turned out to be a false trip",2026-11-19 12:58
+R01734,1,110,coach 8,SAF-02,Passenger emergency alarm in coach 8 wasn't operating,2026-11-20 09:26
+R01736,1,113,coach 5,CAT-02,Coffee machine not working,2026-11-20 12:26
+R01738,1,112,the buffet,CAT-02,Coffee machine not brewing properly,2026-11-20 16:55
+R01739,1,Set 112,the buffet,CAT-02,coffee machine not working properly,2026-11-20 16:56
+R01744,1,109,coach 8,TLT-04,Defective waste tank sensor,2026-11-20 17:05
+R01747,1,107,,PWR-01,Pantograph damaged,
+R01748,1,117,car 8,INT-02,table/trim damaged,2026-11-21 10:57
+R01749,1,Set 107,,PWR-01,"Pantograph sustained damage, serious enough that the train may need to come out of service.",2026-11-21 07:54
+R01750,1,120,coach 8,INT-04,Wifi won't connect at all — passengers keep getting dropped or can't join.,2026-11-21 16:35
+R01763,1,120,car 5,DOR-02,external door wouldn't open,"2026-11-23 00:51 (approx., before repair finished; exact time not stated)"
+R01765,1,120,coach 2,HVC-02,"Saloon heating not working in coach 2, fixed on the spot",2026-11-23 04:12
+R01770,1,114,coach 7,DOR-02,External door would not open,2026-11-23 18:08
+R01771,1,120,car 4,DOR-03,Door step wasn't extending,
+R01773,1,114,C8,HVC-03,Air con unit making a loud noise and water dripping from it,2026-11-24 11:38
+R01774,1,,carriage 8,HVC-03,air conditioning unit emitting excessive noise and showing signs of leakage,2026-11-24 11:38
+R01775,1,118,,PWR-02,Main circuit breaker tripped,2026-11-24 11:54
+R01781,1,118,coach 3,INT-03,power socket not functioning,2026-11-24 17:44
+R01784,1,103,coach 8,INT-01,"Seat defective - won't recline, looks broken",2026-11-25 05:25
+R01794,1,Set 120,car 2,DOR-01,an external door will not shut properly,2026-11-26 19:01
+R01801,1,120,C2,DOR-01,External door wouldn't shut,
+R01802,1,120,car 2,DOR-01,external door wouldn't shut,2026-11-26 19:01
+R01803,1,,Coach 5,HVC-01,Saloon air conditioning not cooling at all,2026-11-27 07:24
+R01810,1,122,car 5,TLT-02,Toilet flush was not operating.,2026-11-27 18:17
+R01811,1,109,the cafe,CAT-02,Coffee machine in the cafe car playing up; passengers turned away with no hot drinks available.,2026-11-28 07:19
+R01812,1,116,coach 2,DOR-02,External door won't open from outside,2026-11-28 08:00
+R01818,1,,coach 7,HVC-01,Saloon air conditioning blowing but not cooling,2026-11-29 10:11
+R01819,1,113,car 7,HVC-01,Saloon air conditioning not cooling,2026-11-29 10:11
+R01821,1,S110,coach 2,LGT-01,saloon lights out,2026-11-29 18:26
+R01822,1,111,C6,TLT-01,Toilet in coach C6 not working,2026-11-29 19:44
+R01823,1,,car 2,LGT-01,saloon lighting not working,2026-11-29 18:26
+R01829,1,111,coach 4,PIS-02,PA in coach 4 not working properly — passengers struggling to hear announcements,2026-11-30 11:10
+R01831,1,111,buffet,PIS-02,Passenger announcements not audible in the buffet,2026-11-30 11:10

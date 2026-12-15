@@ -1,5 +1,7 @@
 """Read the warehouse for the dashboard. Only reads: every number is worked out in dbt."""
 
+import subprocess
+import sys
 from pathlib import Path
 
 import altair as alt
@@ -12,6 +14,18 @@ PROJECT_ROOT = Path(__file__).resolve().parents[3]
 WAREHOUSE = PROJECT_ROOT / "data" / "warehouse.duckdb"
 BLUE = "#257de0"
 DATE, DATE_TIME = "D MMM YYYY", "D MMM YYYY, HH:mm"
+
+
+@st.cache_resource(show_spinner="Preparing the fleet data. This only happens the first time and takes about a minute…")
+def build_warehouse() -> None:
+    """Run dbt build if there is no warehouse yet. Cached, so a second visitor waits for the first one's build."""
+    if WAREHOUSE.exists():
+        return
+    build = subprocess.run([sys.executable, "-m", "dbt.cli.main", "--no-use-colors", "build"], cwd=PROJECT_ROOT / "dbt",
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if build.returncode != 0:
+        WAREHOUSE.unlink(missing_ok=True)   # a half-built one would be used next time
+        raise RuntimeError((build.stdout + build.stderr)[-2000:])
 
 
 @st.cache_data

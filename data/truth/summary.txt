@@ -1,0 +1,58 @@
+Per set (complaints_named = complaints naming a coach of the set):
+        is_spare  reliability_factor  start_mileage_km  defects  per_week  repeats  open_defects  overdue_exams  maint_cancels  spare_cover  covered_for_others  fault_delay_min  complaints_named
+set_id                                                                                                                                                                                            
+S114       False                2.39           1814252      171      6.54       24             4              0             22            4                   0              519                33
+S109       False                2.36            753292      145      5.55       25             2              0             13            7                   0              478                28
+S113       False                2.28           1899445      132      5.05       17             1              0             22            7                   0              329                33
+S119       False                1.11           1777796       69      2.64       10             2              0              9           15                   0              383                19
+S112       False                1.09            520547       73      2.79       15             1              0              6           10                   0              318                29
+S122        True                1.09            987230       65      2.49        8             0              0              0            0                  78               73                 8
+S118       False                1.07           1285208       57      2.18       12             3              0              7            7                   0               86                14
+S121        True                1.06           2143761       66      2.52       12             1              0              0            0                  79               51                 8
+S108       False                1.03           2382479       64      2.45        4             1              0              9            6                   0              197                28
+S115       False                1.02           1310146       74      2.83       12             1              0             16           10                   0               82                25
+S106       False                1.01           2224952       64      2.45        7             1              0              9           11                   0              307                26
+S120       False                1.00            678537       62      2.37        7             1              0              9           10                   0              104                21
+S116       False                0.99           1498945       78      2.98       13             1              0             16            5                   0              249                18
+S103       False                0.98           1871123       64      2.45       11             1              0             12            5                   0              304                18
+S111       False                0.90           1120649       37      1.42        4             1              0              6            9                   0              174                13
+S101       False                0.89            590668       53      2.03        9             2              0              4            9                   0               80                14
+S104       False                0.88           1528808       42      1.61        7             1              0             12            6                   0               20                12
+S105       False                0.88            861751       47      1.80        9             0              0              9            6                   0              174                14
+S107       False                0.85           1602941       43      1.64        4             1              1              9            4                   0               77                12
+S110       False                0.81           1174618       53      2.03        5             3              0             13            7                   0              128                14
+S117       False                0.75           1030615       52      1.99        8             1              0              7            7                   0              322                15
+S102       False                0.52           1237413       21      0.80        2             0              0              4           12                   0                7                12
+
+Defects by system:
+fault_type
+toilets           252
+doors             240
+interior          227
+hvac              218
+passenger_info    147
+power              78
+traction           61
+catering           60
+lighting           59
+bogie              56
+brakes             52
+cab                36
+safety             36
+coupling           10
+
+Defects by severity: {1: 1099, 2: 359, 3: 74}
+Maintenance events: {('exam', 'cancelled'): 13, ('exam', 'completed'): 467, ('exam', 'in progress'): 3, ('repair', 'completed'): 1503, ('repair', 'in progress'): 4}
+Cancelled services: {'maintenance': 107, 'operational': 32} of 3660
+Delays by cause: {'infrastructure': 439, 'operations': 421, 'external': 197, 'fleet faults': 101}
+Complaints by topic: {'delay': 108, 'information': 75, 'toilets': 72, 'doors': 65, 'cleanliness': 63, 'temperature': 52, 'seats and interior': 46, 'wifi and power': 44, 'staff': 42, 'other': 40, 'catering': 30, 'lighting': 10, 'power and lighting': 7, 'ride comfort': 3}
+Cleaning by type: {'routine': 1321, 'deep': 67}
+
+Does it look realistic?
+  ok   the 3 bad actors have the most defects
+  ok   some repeat faults (15% of defects)
+  ok   some sets overdue (1 sets, 1 exams)
+  ok   some defects still open (29)
+  ok   cancellations stay modest (3.8% of services)
+  ok   a realistic share of services delayed (22%)
+  ok   doors/toilets/hvac lead the fault list (toilets)

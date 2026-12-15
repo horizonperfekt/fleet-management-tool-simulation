@@ -10,13 +10,24 @@ wheels/
 .venv
 
 .env
-data/
+.streamlit/secrets.toml
+# data: the synthetic dataset is in the repo, so everything runs without an API key;
+# the warehouse (rebuilt by dbt), saved reports and the LLM caches are not
+data/*
+!data/truth/
+!data/sources/
+!data/answer_key/
+!data/intake/
 fleet-status-project-plan.md
+
+# local Claude Code settings
+.claude/
 
 # dbt
 dbt/target/
 dbt/logs/
 dbt/dbt_packages/
+dbt/.user.yml
 
-# hand-check sheet: local only (results are summarised in the plan / README)
+# hand-check sheet: local only (the result is in evaluation/results.md)
 evaluation/review_sheet.csv

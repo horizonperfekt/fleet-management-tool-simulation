@@ -1,0 +1,605 @@
+report_id,record_no,set_ref,job,exam_type,fault_type,coach_ref,status,at
+R00006,1,104,exam,E1,,,completed,2026-06-01 22:30
+R00007,1,,repair,,TLT-04,coach 4,completed,2026-06-01 00:34
+R00008,1,106,repair,,,C7,completed,2026-06-02 01:43
+R00009,1,105,repair,,BOG-02,coach 8,completed,2026-06-02 02:48
+R00010,1,113,repair,,TLT-02,C9,completed,2026-06-02 02:39
+R00021,1,113,repair,,PIS-02,C5,completed,2026-06-02 23:31
+R00022,1,114,exam,E1,,,completed,2026-06-03 00:19
+R00030,1,113,repair,,,C1,completed,2026-06-03 00:26
+R00041,1,Set 109,repair,,TLT-04,coach 3,completed,2026-06-04 23:40
+R00042,1,114,repair,,HVC-02,coach 8,completed,2026-06-05 01:42
+R00043,1,105,repair,,DOR-03,car 1,completed,2026-06-05 04:28
+R00044,1,109,repair,,,car 2,completed,2026-06-05 05:06
+R00045,1,106,exam,E2,,,completed,2026-06-05 07:58
+R00047,1,105,repair,,BRK-02,,completed,2026-06-05 19:51
+R00051,1,112,exam,E1,,,completed,2026-06-05 00:32
+R00052,1,107,repair,,DOR-04,car 5,completed,2026-06-06 06:21
+R00053,1,107,repair,,DOR-04,coach 5,completed,2026-06-06 06:21
+R00054,1,117,exam,E2,,,completed,2026-06-06 08:08
+R00064,1,113,repair,,PWR-03,,completed,2026-06-06 23:28
+R00065,1,116,repair,,TRC-01,,completed,2026-06-06 00:00
+R00066,1,109,repair,,LGT-02,coach 7,completed,2026-06-06 23:22
+R00067,1,118,repair,,INT-04,car 8,completed,2026-06-07 01:58
+R00069,1,105,exam,E2,,,completed,2026-06-07 05:27
+R00079,1,118,repair,,,C7,completed,2026-06-08 02:13
+R00096,1,119,exam,E1,,,completed,2026-06-10 23:44
+R00097,1,115,exam,E1,,,completed,2026-06-10 22:58
+R00102,1,118,exam,E1,,,completed,2026-06-11 22:30
+R00105,1,113,repair,,PIS-03,car 7,completed,2026-06-13 01:11
+R00108,1,113,repair,,,3,completed,
+R00117,1,112,repair,,,coach 6,completed,2026-06-14 23:13
+R00118,1,101,repair,,HVC-02,coach 8,completed,2026-06-15 00:10
+R00119,1,108,repair,,TLT-02,coach 7,completed,2026-06-15 02:03
+R00120,1,114,repair,,DOR-01,coach 2,completed,2026-06-15 10:39
+R00128,1,,repair,,,coach 7,completed,2026-06-16 03:12
+R00129,1,,repair,,,coach 7,completed,2026-06-16 03:48
+R00134,1,112,exam,E1,,,completed,2026-06-17 00:14
+R00135,1,109,repair,,,8,completed,2026-06-16 01:21
+R00136,1,114,repair,,,coach 8,completed,2026-06-17 02:36
+R00145,1,109,repair,,TLT-01,coach 7,completed,2026-06-18 01:51
+R00146,1,,repair,,PWR-02,,completed,2026-06-18 04:07
+R00147,1,114,repair,,,car 9,completed,2026-06-18 06:23
+R00153,1,120,repair,,,coach 1,completed,2026-06-18 21:15
+R00157,1,114,repair,,BOG-02,coach 2,completed,2026-06-18 22:33
+R00158,1,120,exam,E1,,,completed,2026-06-18 22:06
+R00160,1,113,repair,,,C8,completed,2026-06-19 04:06
+R00174,1,101,exam,E3,,,completed,2026-06-20 22:50
+R00175,1,120,repair,,TLT-03,the cafe,completed,2026-06-20 23:13
+R00176,1,116,repair,,HVC-04,car 8,completed,2026-06-21 02:00
+R00177,1,,repair,E1,,,completed,2026-06-21 02:53
+R00178,1,109,repair,,PIS-02,coach 7,completed,2026-06-21 04:26
+R00179,1,,repair,,,C1,completed,2026-06-21 05:00
+R00181,1,116,repair,,,,completed,2026-06-21 16:57
+R00187,1,108,repair,,,coach 9,completed,2026-06-22 02:17
+R00188,1,112,repair,,LGT-01,coach 6,completed,2026-06-22 03:06
+R00191,1,,repair,,BOG-01,car 8,completed,2026-06-22 21:26
+R00194,1,109,repair,,PIS-01,coach 7,completed,2026-06-23 01:32
+R00195,1,114,repair,,,C6,completed,2026-06-23 01:38
+R00196,1,120,exam,E2,,,completed,2026-06-23 04:41
+R00199,1,114,repair,,DOR-01,coach 7,completed,2026-06-23 14:39
+R00203,1,,repair,,TLT-01,car 6,completed,2026-06-23 22:39
+R00205,1,120,repair,,HVC-01,car 5,completed,2026-06-23 23:57
+R00206,1,109,repair,,HVC-01,car 1,completed,2026-06-24 04:28
+R00207,1,109,repair,,,car 1,completed,2026-06-24 04:28
+R00218,1,116,repair,,CAB-01,,completed,2026-06-24 23:05
+R00219,1,115,exam,E1,,,completed,2026-06-25 01:43
+R00225,1,Set 109,repair,,DOR-01,coach 4,completed,2026-06-26 17:53
+R00230,1,110,repair,,,coach 1,completed,2026-06-27 01:17
+R00231,1,,exam,E1,,,completed,2026-06-27 02:19
+R00232,1,113,repair,,INT-04,C9,completed,2026-06-27 03:22
+R00233,1,115,repair,,TLT-03,coach 3,completed,2026-06-27 04:45
+R00247,1,Set 121,repair,,DOR-04,C3,completed,2026-06-27 23:20
+R00248,1,119,repair,,INT-01,C9,completed,2026-06-27 23:21
+R00249,1,122,repair,,PWR-03,,completed,2026-06-27 23:58
+R00250,1,115,repair,,TRC-02,,completed,2026-06-28 01:15
+R00251,1,109,repair,,,coach 8,completed,2026-06-28 01:57
+R00252,1,104,repair,E1,,,completed,2026-06-28 02:34
+R00253,1,101,repair,,TLT-03,coach 8,completed,2026-06-28 05:37
+R00254,1,109,exam,E2,,,completed,2026-06-28 07:12
+R00259,1,S116,repair,,BRK-01,,completed,2026-06-28 22:18
+R00260,1,122,repair,,DOR-01,coach 8,completed,2026-06-29 12:15
+R00265,1,108,exam,E1,,,completed,2026-06-29 23:58
+R00266,1,112,exam,E1,,,completed,2026-06-30 00:33
+R00268,1,109,repair,,DOR-01,C6,completed,2026-06-30 16:19
+R00279,1,113,repair,,HVC-04,C10,completed,2026-07-01 22:39
+R00280,1,113,repair,,DOR-04,car 8,completed,2026-07-02 02:13
+R00281,1,S106,repair,,BOG-01,coach 2,completed,2026-07-02 03:07
+R00284,1,117,repair,,CAB-01,,completed,2026-07-03 02:53
+R00290,1,113,repair,,,car 3,completed,2026-07-03 21:06
+R00292,1,120,repair,,,coach 5,completed,2026-07-03 21:09
+R00294,1,102,repair,,PIS-03,C4,completed,2026-07-03 21:57
+R00297,1,119,repair,,,C9,completed,2026-07-03 23:40
+R00298,1,109,repair,,,cafe,completed,2026-07-04 02:05
+R00299,1,107,repair,,HVC-02,coach 4,completed,2026-07-04 02:39
+R00300,1,S119,repair,,INT-04,buffet,completed,2026-07-04 03:04
+R00306,1,116,repair,,BRK-01,,completed,2026-07-05 00:19
+R00307,1,116,repair,,BRK-01,,completed,2026-07-05 00:19
+R00308,1,111,repair,,,coach 7,completed,2026-07-05 00:33
+R00309,1,,repair,,DOR-04,coach 3,completed,2026-07-05 02:01
+R00310,1,109,repair,,,car 6,completed,2026-07-05 02:28
+R00311,1,109,repair,,PWR-02,,completed,2026-07-05 03:15
+R00312,1,109,repair,,PWR-02,,completed,2026-07-05 03:15
+R00318,1,114,repair,,,C4,completed,2026-07-05 20:38
+R00320,1,104,repair,,HVC-03,coach 2,completed,2026-07-05 22:55
+R00321,1,109,repair,,PIS-01,2,completed,2026-07-06 01:33
+R00322,1,122,exam,E1,,,completed,2026-07-06 02:05
+R00323,1,111,repair,,,coach 8,completed,2026-07-06 03:15
+R00328,1,104,exam,E1,,,completed,2026-07-06 22:05
+R00330,1,102,exam,E1,,,completed,2026-07-07 01:38
+R00331,1,112,exam,E2,,,completed,2026-07-07 05:57
+R00342,1,S103,exam,E1,,,completed,2026-07-07 23:34
+R00343,1,110,exam,E1,,,completed,2026-07-08 00:23
+R00346,1,113,repair,,PWR-01,,completed,2026-07-08 13:25
+R00348,1,113,exam,E3,,,completed,2026-07-08 18:02
+R00353,1,115,exam,E1,,,completed,2026-07-08 22:05
+R00356,1,115,repair,,,C3,completed,2026-07-09 01:12
+R00364,1,115,repair,,,car 9,completed,2026-07-09 23:16
+R00365,1,107,exam,E1,,,completed,2026-07-09 23:20
+R00366,1,105,repair,,,car 8,completed,2026-07-10 00:47
+R00367,1,103,repair,,LGT-01,coach 5,completed,2026-07-10 05:11
+R00372,1,122,repair,,TRC-01,,completed,2026-07-10 22:12
+R00374,1,114,repair,,,car 7,completed,2026-07-10 22:14
+R00375,1,114,repair,,LGT-02,coach 4,completed,2026-07-11 00:40
+R00383,1,121,repair,,,coach 2,completed,2026-07-11 20:13
+R00385,1,106,repair,,PIS-03,C3,completed,2026-07-11 21:58
+R00390,1,109,repair,,HVC-01,coach 1,completed,2026-07-12 19:47
+R00400,1,108,repair,,,,completed,2026-07-13 20:30
+R00401,1,115,repair,,BOG-01,coach 3,completed,2026-07-13 21:02
+R00412,1,121,repair,,DOR-02,coach 5,completed,2026-07-13 22:42
+R00413,1,109,repair,,,coach 5,completed,2026-07-14 23:05
+R00414,1,115,repair,,,coach 3,completed,2026-07-15 01:34
+R00417,1,S118,repair,,,car 3,completed,2026-07-15 05:26
+R00426,1,122,repair,,DOR-01,car 4,completed,2026-07-15 23:14
+R00427,1,113,repair,,,C10,completed,2026-07-16 00:10
+R00428,1,113,repair,,SAF-01,coach 5,completed,2026-07-16 00:26
+R00429,1,104,exam,E1,,,completed,2026-07-16 02:14
+R00430,1,106,repair,,,coach 9,completed,2026-07-16 03:35
+R00439,1,119,repair,,CAT-01,the cafe,completed,2026-07-16 21:06
+R00441,1,106,repair,,,C7,completed,2026-07-17 00:39
+R00442,1,,exam,E2,,,completed,2026-07-17 05:40
+R00449,1,115,repair,,DOR-01,coach 4,completed,2026-07-17 21:14
+R00453,1,101,repair,,,,completed,2026-07-18 00:05
+R00454,1,110,exam,E1,,,completed,2026-07-18 00:17
+R00455,1,108,repair,E1,,,completed,2026-07-18 00:50
+R00457,1,104,repair,,DOR-01,C5,completed,2026-07-18 17:27
+R00466,1,114,repair,,INT-01,car 8,completed,2026-07-19 00:29
+R00467,1,,repair,,HVC-01,car 7,completed,2026-07-19 02:22
+R00468,1,102,repair,,HVC-01,C10,completed,2026-07-19 03:45
+R00469,1,103,repair,,,car 1,completed,2026-07-19 05:33
+R00470,1,118,repair,,,C3,completed,2026-07-19 19:53
+R00471,1,108,repair,,CAB-02,,completed,2026-07-19 21:31
+R00473,1,117,repair,,INT-01,coach 7,completed,2026-07-19 22:03
+R00475,1,114,repair,,,cafe coach,completed,2026-07-20 03:35
+R00485,1,S113,repair,,PIS-03,coach 1,completed,2026-07-20 22:43
+R00486,1,116,repair,,PWR-03,,completed,2026-07-20 23:39
+R00487,1,116,repair,,PWR-03,,completed,2026-07-20 23:39
+R00489,1,110,repair,,,C6,completed,2026-07-21 05:30
+R00499,1,119,repair,,TLT-03,C2,completed,2026-07-22 01:13
+R00500,1,122,repair,,LGT-02,coach 1,completed,2026-07-22 02:47
+R00501,1,122,repair,,,coach 1,completed,2026-07-21 02:47
+R00510,1,118,exam,E1,,,completed,2026-07-22 22:18
+R00513,1,101,repair,,LGT-01,C4,completed,2026-07-23 00:56
+R00514,1,116,repair,,,car 6,completed,2026-07-23 00:52
+R00515,1,,repair,,TLT-03,coach 2,completed,2026-07-23 01:25
+R00516,1,107,repair,,HVC-01,coach 8,completed,2026-07-23 02:44
+R00517,1,113,repair,,PIS-03,C9,completed,2026-07-23 04:45
+R00518,1,109,repair,,DOR-03,7,completed,2026-07-23 05:59
+R00525,1,101,repair,,DOR-02,6,completed,2026-07-24 23:59
+R00526,1,117,repair,,,car 6,completed,2026-07-24 01:15
+R00527,1,114,repair,,,coach 5,completed,2026-07-25 02:51
+R00528,1,114,repair,,DOR-04,car 2,completed,2026-07-25 04:21
+R00529,1,109,repair,,,the cafe,completed,2026-07-25 05:07
+R00533,1,122,repair,,TLT-03,C1,completed,2026-07-25 23:26
+R00535,1,102,repair,,,,completed,2026-07-24 22:57
+R00536,1,122,repair,,TLT-03,C1,completed,2026-07-25 23:26
+R00537,1,112,exam,E1,,,completed,2026-07-26 00:14
+R00547,1,104,repair,,,C7,completed,2026-07-26 20:22
+R00551,1,107,repair,,INT-04,car 5,completed,2026-07-27 02:30
+R00556,1,101,repair,,BRK-01,,completed,2026-07-27 12:52
+R00563,1,111,repair,,,2,completed,2026-07-28 03:53
+R00570,1,107,exam,E1,,,completed,2026-07-28 23:12
+R00571,1,115,repair,,,,completed,2026-07-29 00:45
+R00572,1,108,repair,,TRC-01,,completed,2026-07-29 02:13
+R00573,1,108,repair,,TRC-01,,completed,2026-07-29 02:13
+R00574,1,118,repair,,,coach 8,completed,2026-07-29 02:07
+R00575,1,116,repair,,SAF-02,7,completed,2026-07-29 04:03
+R00582,1,103,repair,,CAT-01,car 4,completed,2026-07-30 01:57
+R00583,1,110,repair,,,car 1,completed,2026-07-30 02:18
+R00594,1,122,exam,E1,,,completed,2026-07-31 01:33
+R00596,1,117,repair,,PWR-03,,completed,2026-07-31 02:44
+R00601,1,117,repair,,TRC-01,,completed,2026-07-31 21:07
+R00605,1,114,repair,,HVC-03,coach 2,completed,2026-08-01 03:20
+R00612,1,106,repair,,SAF-02,coach 7,completed,2026-08-01 20:27
+R00613,1,106,repair,,SAF-02,car 7,completed,2026-08-01 20:27
+R00616,1,115,repair,,INT-02,car 7,completed,2026-08-01 22:38
+R00617,1,112,repair,,PIS-01,coach 5,completed,2026-08-02 00:16
+R00618,1,116,repair,,,car 6,completed,2026-08-02 01:12
+R00619,1,114,repair,,,cafe coach,completed,2026-08-02 02:42
+R00620,1,111,repair,,PIS-03,car 2,completed,2026-08-02 04:38
+R00631,1,116,repair,,INT-04,C5,completed,2026-08-02 21:51
+R00632,1,121,repair,,DOR-04,C3,completed,2026-08-03 01:00
+R00633,1,118,exam,E1,,,completed,2026-08-03 01:32
+R00634,1,113,repair,,HVC-02,coach 4,completed,2026-08-03 05:54
+R00638,1,102,repair,,,car 2,completed,2026-08-03 21:47
+R00639,1,116,repair,,,C7,completed,2026-08-04 01:54
+R00640,1,114,repair,,,,completed,2026-08-04 02:55
+R00641,1,101,repair,,CAB-01,,completed,2026-08-04 03:39
+R00647,1,120,exam,E2,,,completed,2026-08-05 04:58
+R00654,1,109,exam,E1,,,completed,2026-08-06 00:06
+R00656,1,110,repair,,INT-03,coach 2,completed,2026-08-06 21:29
+R00658,1,116,repair,,INT-01,coach 6,completed,2026-08-06 21:50
+R00660,1,,exam,E1,,,completed,2026-08-07 01:44
+R00661,1,114,repair,,DOR-01,C2,completed,2026-08-07 01:47
+R00673,1,103,repair,,DOR-03,C4,completed,2026-08-07 23:47
+R00674,1,119,repair,,TLT-03,coach 4,completed,2026-08-08 00:57
+R00675,1,122,repair,,,coach 6,completed,2026-08-08 00:49
+R00676,1,108,repair,,HVC-02,coach 7,completed,2026-08-08 01:39
+R00677,1,116,repair,,HVC-02,C8,completed,2026-08-08 04:39
+R00687,1,ODN-E3,exam,E3,,,completed,2026-08-08 22:25:00
+R00688,1,107,repair,E1,,,completed,2026-08-09 02:55
+R00693,1,113,repair,,PWR-02,,completed,2026-08-09 19:03
+R00696,1,,repair,E1,,,completed,2026-08-09 23:32
+R00697,1,115,repair,,,coach 4,completed,2026-08-10 02:01
+R00698,1,114,repair,,CAB-02,,completed,2026-08-10 04:08
+R00700,1,117,repair,,DOR-01,C5,completed,2026-08-10 17:58
+R00701,1,121,repair,,INT-04,car 8,completed,2026-08-10 19:10
+R00705,1,103,repair,,HVC-02,C8,completed,2026-08-10 23:51
+R00708,1,103,repair,,,coach 1,completed,2026-08-11 19:35
+R00709,1,122,repair,,,,completed,2026-08-11 20:23
+R00711,1,,exam,E3,,,completed,2026-08-11 20:35
+R00713,1,115,repair,,TLT-02,c6,completed,2026-08-11 21:54
+R00716,1,109,repair,,DOR-01,coach 3,completed,2026-08-12 04:58
+R00720,1,122,exam,E1,,,completed,2026-08-13 01:31
+R00721,1,109,repair,,,car 7,completed,2026-08-13 03:01
+R00732,1,109,repair,,HVC-02,coach 3,completed,2026-08-13 23:13
+R00744,1,113,repair,,,coach 9,completed,2026-08-14 23:32
+R00745,1,115,repair,,DOR-01,coach 6,completed,2026-08-15 09:21
+R00750,1,114,exam,E1,,,completed,2026-08-16 00:58
+R00751,1,115,repair,,,car 8,completed,2026-08-16 06:39
+R00758,1,110,repair,,BOG-01,car 6,completed,2026-08-17 00:24
+R00759,1,115,repair,,,the buffet,completed,2026-08-17 00:38
+R00760,1,115,repair,,DOR-02,C5,completed,2026-08-17 00:38
+R00761,1,106,repair,,TRC-01,,completed,2026-08-17 04:44
+R00769,1,115,exam,E1,,,completed,2026-08-17 22:19
+R00770,1,112,exam,E1,,,completed,2026-08-17 23:02
+R00771,1,106,repair,,,coach 1,completed,2026-08-18 00:52
+R00772,1,114,repair,,,C8,completed,2026-08-18 03:28
+R00773,1,,exam,E2,,,completed,2026-08-18 05:08
+R00781,1,102,repair,,,,completed,2026-08-18 20:54
+R00785,1,112,repair,,SAF-02,coach 8,completed,2026-08-19 01:14
+R00786,1,S121,repair,,,coach 7,completed,2026-08-19 01:16
+R00787,1,112,repair,,,coach 5,completed,2026-08-19 01:19
+R00788,1,107,exam,E2,,,completed,2026-08-19 04:17
+R00791,1,110,repair,,BRK-02,,completed,2026-08-19 20:52
+R00793,1,105,exam,E1,,,completed,2026-08-20 02:27
+R00796,1,115,repair,,TLT-03,car 7,completed,2026-08-20 20:42
+R00803,1,107,exam,E1,,,completed,2026-08-20 23:58
+R00804,1,104,repair,,PIS-01,C2,completed,2026-08-21 00:12
+R00806,1,113,repair,,,coach 5,completed,2026-08-21 19:58
+R00809,1,S114,repair,,PIS-02,coach 8,completed,2026-08-21 23:32
+R00810,1,114,repair,,TLT-02,coach 9,completed,2026-08-21 23:45
+R00817,1,121,exam,E1,,,completed,2026-08-22 22:45
+R00818,1,S120,repair,,BRK-01,,completed,2026-08-23 00:19
+R00819,1,S109,repair,,DOR-01,coach 3,completed,2026-08-23 16:18
+R00824,1,114,repair,,,coach 9,completed,2026-08-24 03:02
+R00831,1,Set 114,repair,,,car 9,completed,2026-08-24 22:35
+R00833,1,121,repair,,BRK-02,,completed,2026-08-25 01:01
+R00835,1,,repair,,DOR-02,c7,completed,2026-08-25 04:56
+R00842,1,117,repair,,BRK-02,,completed,2026-08-25 17:59
+R00843,1,117,repair,,,,completed,2026-08-25 17:59
+R00849,1,121,repair,,INT-03,car 7,completed,2026-08-25 22:11
+R00850,1,114,repair,,CAT-02,the cafe,completed,2026-08-26 00:09
+R00851,1,103,repair,,TLT-02,coach 2,completed,2026-08-26 01:09
+R00852,1,113,repair,,BOG-02,car 1,completed,2026-08-26 03:28
+R00856,1,112,repair,,TRC-01,,completed,2026-08-26 14:41
+R00861,1,114,repair,,DOR-01,car 2,completed,2026-08-26 21:45
+R00864,1,119,exam,E1,,,completed,2026-08-27 02:55
+R00865,1,121,exam,E2,,,completed,2026-08-27 05:52
+R00873,1,112,repair,,TRC-01,,completed,2026-08-27 22:47
+R00874,1,108,exam,E1,,,completed,2026-08-28 01:22
+R00875,1,121,repair,,INT-01,car 6,completed,2026-08-28 01:46
+R00883,1,103,repair,,TRC-02,,completed,2026-08-28 22:50
+R00885,1,120,exam,E1,,,completed,2026-08-29 01:07
+R00886,1,114,repair,,,car 2,completed,2026-08-29 01:04
+R00890,1,116,exam,E1,,,completed,2026-08-29 23:20
+R00892,1,109,repair,,,the cafe,completed,2026-08-30 01:06
+R00893,1,117,repair,,HVC-03,car 1,completed,2026-08-30 02:41
+R00894,1,114,repair,,,coach 4,completed,2026-08-30 03:11
+R00901,1,S109,repair,,INT-01,car 1,completed,2026-08-30 22:31
+R00903,1,122,repair,,HVC-04,car 8,completed,2026-08-30 23:34
+R00904,1,119,repair,,TLT-02,coach 6,completed,2026-08-31 01:56
+R00906,1,120,repair,,BRK-01,,completed,2026-08-31 12:49
+R00907,1,106,repair,,,,completed,2026-08-31 15:57
+R00911,1,Set 114,repair,,,car 3,completed,2026-08-31 21:46
+R00912,1,111,repair,,,car 8,completed,2026-08-31 23:12
+R00918,1,112,repair,,BRK-01,,completed,2026-09-01 17:44
+R00923,1,,repair,,DOR-02,C2,completed,2026-09-01 21:44
+R00926,1,110,repair,,CAB-01,,completed,2026-09-01 23:07
+R00927,1,104,repair,,,,completed,2026-09-01 23:58
+R00928,1,S120,repair,,INT-03,Car 2,completed,2026-09-02 01:46
+R00929,1,103,repair,,TRC-01,,completed,2026-09-02 05:08
+R00930,1,113,exam,E2,,,completed,2026-09-02 06:35
+R00933,1,Set 106,repair,,DOR-01,car 7,completed,2026-09-02 20:38
+R00938,1,114,repair,,TLT-02,C6,completed,2026-09-03 00:11
+R00941,1,,repair,,DOR-01,car 3,completed,2026-09-04 01:00
+R00947,1,102,repair,,INT-04,coach 7,completed,2026-09-04 21:39
+R00949,1,119,exam,E1,,,completed,2026-09-04 22:49
+R00950,1,103,exam,E1,,,completed,2026-09-04 23:49
+R00951,1,104,exam,E2,,,completed,2026-09-05 04:29
+R00956,1,105,repair,,,C3,completed,2026-09-05 22:34
+R00957,1,117,exam,E1,,,completed,2026-09-05 23:42
+R00958,1,121,exam,E1,,,completed,2026-09-06 00:30
+R00959,1,113,repair,,,C10,completed,2026-09-06 01:19
+R00960,1,101,repair,,TLT-02,coach 1,completed,2026-09-06 04:48
+R00961,1,109,repair,,,coach 1,completed,2026-09-06 04:23
+R00968,1,120,repair,,,coach 5,completed,2026-09-06 22:27
+R00971,1,103,repair,,,car 6,completed,2026-09-07 04:09
+R00980,1,108,repair,,,5,completed,2026-09-07 23:59
+R00998,1,109,repair,,TRC-01,,completed,2026-09-09 12:44
+R01002,1,118,exam,E1,,,completed,2026-09-09 23:29
+R01004,1,119,repair,,TLT-04,C1,completed,2026-09-10 02:56
+R01005,1,104,repair,,,buffet,completed,2026-09-10 03:45
+R01006,1,118,repair,,HVC-02,coach 2,completed,2026-09-10 03:53
+R01007,1,103,repair,,,coach 5,completed,2026-09-10 05:25
+R01015,1,115,exam,E1,,,completed,2026-09-10 22:10
+R01016,1,103,exam,E1,,,completed,2026-09-11 00:06
+R01017,1,,repair,,DOR-04,car 6,completed,2026-09-11 00:56
+R01018,1,106,repair,,PWR-02,,completed,2026-09-11 02:03
+R01019,1,116,repair,,PIS-03,coach 3,completed,2026-09-11 02:31
+R01023,1,115,repair,,DOR-01,coach 3,completed,2026-09-11 15:28
+R01034,1,106,repair,,,,completed,2026-09-12 13:40
+R01035,1,106,repair,,CPL-01,,completed,2026-09-12 13:40
+R01038,1,114,repair,,HVC-02,coach 8,completed,2026-09-13 02:32
+R01039,1,,exam,E2,,,completed,2026-09-13 04:08
+R01044,1,114,repair,,,car 10,completed,2026-09-13 23:13
+R01045,1,114,repair,,HVC-03,coach 7,completed,2026-09-14 04:02
+R01046,1,101,repair,,INT-03,C5,completed,2026-09-14 05:29
+R01047,1,109,exam,E2,,,completed,2026-09-14 05:40
+R01052,1,108,exam,E3,,,completed,2026-09-14 19:48
+R01054,1,116,repair,,PIS-03,coach 8,completed,2026-09-14 23:49
+R01056,1,106,repair,,HVC-01,coach 1,completed,2026-09-15 02:15
+R01059,1,112,repair,,,car 1,completed,2026-09-15 13:26
+R01071,1,110,repair,,INT-03,car 7,completed,2026-09-17 00:42
+R01072,1,109,repair,,,coach 1,completed,2026-09-17 01:50
+R01073,1,113,exam,E1,,,completed,2026-09-17 02:45
+R01074,1,114,repair,,DOR-02,C4,completed,2026-09-17 05:22
+R01082,1,111,repair,,PIS-02,coach 4,completed,2026-09-17 22:44
+R01083,1,109,repair,,TRC-01,,completed,2026-09-18 00:00
+R01084,1,109,repair,,TRC-01,,completed,2026-09-18 00:00
+R01085,1,S109,repair,,,coach 1,completed,2026-09-18 00:44
+R01086,1,110,repair,,DOR-03,the cafe,completed,2026-09-18 04:35
+R01093,1,102,exam,E1,,,cancelled,2026-09-18 21:27
+R01094,1,set 109,repair,,,car 3,completed,2026-09-18 21:32
+R01097,1,106,repair,,HVC-01,coach 1,completed,2026-09-18 22:24
+R01107,1,119,repair,,TRC-01,,completed,2026-09-20 06:42
+R01109,1,122,repair,,DOR-01,coach 5,completed,2026-09-20 09:32
+R01114,1,122,repair,,,coach 8,completed,2026-09-20 22:45
+R01115,1,121,repair,,,C7,completed,2026-09-20 23:30
+R01116,1,111,exam,E1,,,completed,2026-09-21 00:11
+R01117,1,101,repair,,DOR-01,C6,completed,2026-09-21 04:20
+R01126,1,109,repair,,TRC-01,,completed,2026-09-22 00:37
+R01127,1,113,repair,,HVC-04,coach 10,completed,2026-09-22 02:17
+R01136,1,110,repair,,,C6,completed,2026-09-23 00:52
+R01137,1,108,repair,,SAF-01,coach 1,completed,2026-09-23 00:44
+R01138,1,121,repair,,DOR-04,C1,completed,2026-09-23 03:18
+R01139,1,,repair,,PIS-03,coach 8,completed,2026-09-23 03:29
+R01142,1,102,exam,E2,,,completed,2026-09-23 07:18
+R01147,1,,exam,E1,,,completed,2026-09-23 23:15
+R01148,1,118,repair,,CAT-01,car 4,completed,2026-09-23 23:17
+R01149,1,115,repair,,,coach 9,completed,2026-09-24 02:19
+R01150,1,110,repair,,CAB-02,,completed,2026-09-24 02:42
+R01151,1,101,repair,,PWR-02,,completed,2026-09-23 03:47
+R01152,1,119,exam,E2,,,completed,2026-09-24 07:12
+R01153,1,103,repair,,BRK-01,,completed,2026-09-24 15:13
+R01156,1,107,repair,,HVC-01,the cafe,completed,2026-09-25 02:14
+R01166,1,S120,repair,,,coach 2,completed,2026-09-25 22:03
+R01168,1,118,repair,,SAF-01,coach 2,completed,2026-09-26 00:43
+R01170,1,102,repair,,HVC-01,coach 2,completed,2026-09-27 00:33
+R01176,1,118,repair,,LGT-02,Coach 2,completed,2026-09-28 00:05
+R01177,1,115,repair,,DOR-02,coach 1,completed,2026-09-28 06:55
+R01178,1,Set 114,repair,,BRK-01,,completed,2026-09-28 15:56
+R01179,1,114,repair,,BRK-01,,completed,2026-09-28 15:56
+R01180,1,108,repair,,TRC-02,,completed,2026-09-28 17:50
+R01181,1,119,exam,E3,,,completed,2026-09-28 18:02
+R01189,1,109,exam,E1,,,completed,2026-09-28 23:30
+R01190,1,S121,repair,,SAF-01,car 8,completed,2026-09-29 00:13
+R01192,1,106,repair,,SAF-02,coach 2,completed,2026-09-29 14:19
+R01195,1,102,repair,,INT-02,coach 10,completed,2026-09-29 21:53
+R01198,1,,exam,E1,,,completed,2026-09-30 00:31
+R01200,1,109,repair,,CAT-02,C4,completed,2026-09-30 03:02
+R01201,1,S110,repair,,,car 3,completed,2026-09-30 04:51
+R01202,1,104,repair,,TRC-02,,completed,2026-09-30 13:01
+R01203,1,113,repair,,,,completed,2026-09-30 20:18
+R01207,1,109,repair,,,coach 8,completed,2026-09-30 22:31
+R01209,1,111,repair,,TRC-02,,completed,2026-09-30 23:30
+R01210,1,111,repair,,TRC-01,,completed,2026-09-30 23:30
+R01211,1,109,repair,,,car 2,completed,2026-10-01 02:56
+R01212,1,116,repair,,HVC-04,car 8,completed,2026-10-01 03:13
+R01213,1,106,repair,,INT-03,coach 1,completed,2026-10-01 02:58
+R01217,1,120,repair,,PWR-02,,completed,2026-10-01 17:58
+R01224,1,107,repair,,TLT-04,the cafe,completed,2026-10-01 23:17
+R01227,1,S122,repair,,DOR-01,car 8,completed,2026-10-02 10:23
+R01231,1,115,repair,,TLT-04,C1,completed,2026-10-02 19:59
+R01236,1,114,repair,,HVC-01,coach 2,completed,2026-10-02 00:13
+R01237,1,108,exam,E1,,,completed,2026-10-03 02:18
+R01238,1,114,repair,,HVC-02,coach 9,completed,2026-10-03 02:04
+R01239,1,S113,repair,,,coach 4,completed,2026-10-03 02:50
+R01246,1,113,repair,,INT-03,car 3,completed,2026-10-03 22:14
+R01247,1,111,exam,E1,,,completed,2026-10-04 01:31
+R01251,1,103,repair,,TRC-02,,completed,2026-10-04 19:16
+R01260,1,109,repair,,,coach 5,completed,2026-10-06 00:44
+R01262,1,113,repair,,DOR-01,C4,completed,2026-10-06 12:20
+R01271,1,119,exam,E1,,,completed,2026-10-07 01:16
+R01272,1,Set 103,repair,,PIS-01,coach 5,completed,2026-10-07 05:34
+R01273,1,S119,repair,,TLT-02,C9,completed,2026-10-07 05:33
+R01275,1,114,exam,E2,,,completed,2026-10-07 07:30
+R01280,1,113,exam,E1,,,completed,2026-10-07 22:06
+R01284,1,113,repair,,CAT-01,coach 5,completed,2026-10-08 01:56
+R01285,1,119,repair,,INT-01,C2,completed,2026-10-08 05:36
+R01297,1,113,repair,,CAB-02,,completed,2026-10-08 22:05
+R01299,1,114,repair,,LGT-02,coach 7,completed,2026-10-09 01:28
+R01300,1,114,repair,,,C5,completed,2026-10-09 03:57
+R01301,1,114,repair,,CAT-02,buffet,completed,2026-10-09 03:57
+R01314,1,112,repair,,DOR-04,car 2,completed,2026-10-10 03:30
+R01316,1,116,repair,,PWR-03,,completed,2026-10-10 07:51
+R01321,1,104,repair,,TLT-02,coach 2,completed,2026-10-10 22:18
+R01323,1,111,repair,,,C1,completed,2026-10-10 23:46
+R01324,1,117,repair,,HVC-03,car 8,completed,2026-10-11 03:22
+R01330,1,112,repair,,INT-04,C7,completed,2026-10-12 03:23
+R01335,1,115,exam,E1,,,completed,2026-10-12 22:04
+R01336,1,105,repair,,,Car 7,completed,2026-10-12 23:33
+R01344,1,103,repair,,BRK-01,,completed,2026-10-15 04:07
+R01346,1,109,exam,E2,,,completed,2026-10-15 04:27
+R01347,1,113,repair,,DOR-01,car 4,completed,2026-10-15 04:16
+R01348,1,109,repair,,PIS-03,C4,completed,2026-10-15 06:01
+R01349,1,113,exam,E2,,,completed,2026-10-15 06:10
+R01356,1,S101,repair,,HVC-02,car 9,completed,2026-10-16 00:03
+R01357,1,113,repair,,PWR-01,,completed,2026-10-16 15:08
+R01363,1,114,repair,,DOR-02,coach 7,completed,2026-10-16 21:46
+R01366,1,114,repair,,CAT-02,C5,completed,2026-10-16 22:16
+R01369,1,119,exam,E1,,,completed,2026-10-16 23:35
+R01370,1,120,repair,,INT-03,C2,completed,2026-10-17 02:58
+R01371,1,105,repair,,PWR-02,,completed,2026-10-17 04:10
+R01384,1,119,repair,,,coach 2,completed,2026-10-17 23:18
+R01385,1,116,exam,E1,,,completed,2026-10-17 23:54
+R01386,1,114,repair,,TLT-04,coach 6,completed,2026-10-18 02:55
+R01387,1,118,repair,,DOR-02,C7,completed,2026-10-18 05:22
+R01395,1,121,repair,,BOG-01,car 2,completed,2026-10-18 20:18
+R01396,1,109,repair,,BRK-01,,completed,2026-10-18 21:43
+R01398,1,109,repair,,BRK-01,,completed,2026-10-18 21:43
+R01402,1,109,repair,,DOR-03,coach 7,completed,2026-10-18 23:52
+R01403,1,121,repair,,SAF-01,C1,completed,2026-10-19 00:41
+R01404,1,106,repair,,DOR-02,car 8,completed,2026-10-19 01:03
+R01405,1,109,repair,,PWR-03,,completed,2026-10-19 02:02
+R01407,1,110,repair,,,car 2,completed,2026-10-19 13:31
+R01415,1,103,repair,,,coach 2,completed,2026-10-19 23:28
+R01416,1,115,exam,E1,,,completed,2026-10-20 01:08
+R01422,1,103,repair,,DOR-04,coach 7,completed,2026-10-20 20:36
+R01425,1,116,repair,,,coach 5,completed,2026-10-21 00:46
+R01426,1,105,repair,,INT-04,car 3,completed,2026-10-21 01:57
+R01427,1,105,repair,,INT-04,coach 3,completed,2026-10-21 01:57
+R01428,1,109,repair,,TRC-01,,completed,2026-10-21 03:27
+R01429,1,103,repair,,,car 3,completed,2026-10-21 03:32
+R01432,1,103,repair,,TRC-01,,completed,2026-10-21 11:14
+R01434,1,110,repair,,CPL-01,,completed,2026-10-21 13:45
+R01442,1,116,repair,,,coach 1,completed,2026-10-21 22:25
+R01445,1,101,repair,,,coach 9,completed,2026-10-22 01:14
+R01446,1,,exam,E1,,,completed,2026-10-22 02:19
+R01455,1,119,repair,,DOR-03,coach 1,completed,2026-10-22 23:37
+R01457,1,S122,repair,,HVC-02,coach 2,completed,2026-10-23 01:29
+R01459,1,116,exam,E2,,,completed,2026-10-23 05:09
+R01460,1,114,repair,,TLT-01,coach 10,completed,2026-10-23 05:06
+R01464,1,114,repair,,,coach 3,completed,2026-10-23 20:26
+R01466,1,,repair,,INT-03,coach 4,completed,2026-10-23 22:35
+R01468,1,105,repair,,,coach 2,completed,2026-10-23 23:49
+R01469,1,101,exam,E1,,,completed,2026-10-24 01:37
+R01471,1,109,repair,,DOR-01,coach 3,completed,2026-10-24 11:44
+R01474,1,S118,exam,E3,,,completed,2026-10-24 21:51
+R01477,1,106,repair,,,C3,completed,2026-10-24 23:42
+R01478,1,118,repair,,,coach 5,completed,2026-10-24 23:58
+R01481,1,113,repair,,DOR-01,coach 10,completed,2026-10-25 18:30
+R01486,1,111,repair,,HVC-02,coach 5,completed,2026-10-25 22:26
+R01487,1,103,exam,E1,,,completed,2026-10-26 00:00
+R01488,1,101,repair,,DOR-03,car 1,completed,2026-10-26 02:23
+R01493,1,106,repair,,PIS-03,car 1,completed,2026-10-26 20:58
+R01494,1,118,repair,,,coach 5,completed,2026-10-27 01:50
+R01497,1,106,repair,,BRK-01,,completed,2026-10-27 10:39
+R01502,1,114,repair,,,coach 4,completed,2026-10-27 23:12
+R01503,1,,repair,,BOG-02,coach 2,completed,2026-10-28 02:52
+R01504,1,114,repair,,TLT-04,car 7,completed,2026-10-28 04:41
+R01509,1,116,repair,,BRK-02,,completed,2026-10-28 20:44
+R01512,1,107,repair,,,coach 7,completed,2026-10-29 02:22
+R01513,1,106,exam,E1,,,completed,2026-10-28 02:16
+R01519,1,117,repair,,PWR-03,,completed,2026-10-29 16:00
+R01520,1,103,repair,,PWR-02,,completed,2026-10-29 15:35
+R01521,1,117,repair,,PWR-03,,completed,2026-10-29 16:00
+R01524,1,115,repair,,BRK-01,,completed,2026-10-29 18:41
+R01526,1,115,repair,,BRK-01,,completed,2026-10-29 18:41
+R01529,1,109,repair,,,coach 4,completed,2026-10-29 23:19
+R01538,1,109,repair,,,coach 3,completed,2026-10-31 02:13
+R01544,1,113,repair,,PWR-02,,completed,2026-10-31 14:19
+R01551,1,114,repair,,,coach 2,completed,2026-10-31 21:51
+R01555,1,109,exam,E1,,,completed,2026-11-01 00:37
+R01556,1,113,repair,,CAT-01,buffet,completed,2026-11-02 02:18
+R01557,1,117,repair,,LGT-01,coach 4,completed,2026-11-02 04:01
+R01558,1,102,exam,E2,,,completed,2026-11-02 07:32
+R01567,1,106,repair,,TRC-01,,completed,2026-11-03 14:14
+R01571,1,112,repair,,,C3,completed,2026-11-03 23:22
+R01572,1,101,exam,E1,,,completed,2026-11-04 00:20
+R01574,1,108,repair,,,C8,completed,2026-11-04 03:51
+R01576,1,105,exam,E2,,,completed,2026-11-04 07:21
+R01581,1,119,exam,E1,,,cancelled,2026-11-04 21:33
+R01582,1,117,repair,,,C6,completed,2026-11-04 22:33
+R01584,1,122,exam,E1,,,completed,2026-11-04 22:42
+R01585,1,106,repair,,,coach 1,completed,2026-11-05 01:08
+R01586,1,111,repair,,,C7,completed,2026-11-05 01:31
+R01587,1,114,repair,,CAB-02,,completed,2026-11-05 01:31
+R01590,1,107,repair,,DOR-01,C3,completed,2026-11-05 16:36
+R01591,1,107,repair,,DOR-01,coach 3,completed,2026-11-05 16:36
+R01592,1,113,exam,E3,,,completed,2026-11-05 20:30
+R01595,1,110,repair,,,coach 6,completed,2026-11-06 00:21
+R01596,1,121,exam,E1,,,completed,2026-11-06 01:19
+R01597,1,112,exam,E1,,,completed,2026-11-06 02:31
+R01599,1,119,exam,E2,,,completed,2026-11-06 07:48
+R01610,1,116,repair,,,,completed,2026-11-07 23:17
+R01611,1,102,exam,E1,,,completed,2026-11-08 00:32
+R01612,1,113,repair,,HVC-01,cafe,completed,2026-11-08 00:41
+R01613,1,113,repair,,DOR-01,car 3,completed,2026-11-08 02:35
+R01614,1,S111,exam,E1,,,completed,2026-11-08 02:45
+R01616,1,112,repair,,,the cafe,completed,2026-11-08 21:35
+R01618,1,110,exam,E1,,,cancelled,2026-11-08 22:58
+R01619,1,104,exam,E2,,,completed,2026-11-09 04:44
+R01620,1,103,exam,E2,,,completed,2026-11-09 08:35
+R01629,1,101,repair,,,C6,completed,2026-11-09 21:52
+R01633,1,114,repair,,CAT-01,coach 5,completed,2026-11-09 23:00
+R01634,1,104,repair,,HVC-04,coach 1,completed,2026-11-09 23:40
+R01635,1,105,repair,,DOR-03,coach 6,completed,2026-11-10 06:07
+R01640,1,114,repair,,HVC-01,coach 10,completed,2026-11-10 22:31
+R01641,1,Set 121,repair,,DOR-02,C2,completed,2026-11-11 03:39
+R01646,1,113,repair,,,coach 8,completed,2026-11-11 22:30
+R01649,1,S115,repair,,SAF-01,car 1,completed,2026-11-11 22:39
+R01650,1,108,repair,,CAT-01,cafe,completed,2026-11-11 23:02
+R01651,1,121,repair,,SAF-02,C1,completed,2026-11-12 00:15
+R01652,1,115,repair,,DOR-02,car 4,completed,2026-11-12 01:31
+R01657,1,,repair,,TRC-01,,completed,2026-11-12 18:55
+R01662,1,S112,repair,,TLT-03,coach 6,completed,2026-11-12 21:25
+R01664,1,113,repair,,,cafe,completed,2026-11-12 23:21
+R01665,1,104,repair,,DOR-04,C9,completed,2026-11-13 00:25
+R01667,1,105,exam,E1,,,completed,2026-11-13 22:45
+R01669,1,107,exam,E1,,,completed,2026-11-14 00:15
+R01670,1,113,repair,,,car 6,completed,2026-11-14 02:53
+R01671,1,116,repair,,HVC-01,coach 8,completed,2026-11-14 04:16
+R01683,1,115,exam,E1,,,completed,2026-11-14 23:48
+R01684,1,114,repair,,,,completed,2026-11-15 01:32
+R01685,1,114,repair,,PWR-03,,completed,2026-11-15 02:49
+R01686,1,106,repair,,TRC-02,,completed,2026-11-14 02:23
+R01698,1,114,exam,E1,,,completed,2026-11-16 00:16
+R01699,1,106,repair,,,,completed,
+R01702,1,111,repair,,PWR-02,,completed,2026-11-16 21:39
+R01704,1,,repair,,PWR-02,,completed,2026-11-16 21:39
+R01707,1,113,repair,,,,completed,2026-11-16 23:06
+R01716,1,109,repair,,PIS-01,C2,completed,2026-11-18 00:39
+R01717,1,106,repair,,,coach 5,completed,2026-11-18 16:26
+R01723,1,112,exam,E1,,,completed,2026-11-18 23:38
+R01729,1,121,exam,E1,,,completed,2026-11-19 23:05
+R01730,1,119,repair,,HVC-04,coach 10,completed,2026-11-20 00:34
+R01731,1,119,exam,E1,,,completed,2026-11-20 02:03
+R01732,1,115,repair,,SAF-01,car 7,completed,2026-11-20 01:58
+R01733,1,115,repair,,,coach 7,completed,2026-11-20 01:58
+R01734,1,110,repair,,SAF-02,coach 8,completed,2026-11-20 09:26
+R01740,1,110,repair,,TRC-01,,completed,2026-11-20 19:29
+R01742,1,107,repair,,TLT-02,coach 4,completed,2026-11-20 22:26
+R01744,1,109,repair,,TLT-04,coach 8,completed,2026-11-20 23:02
+R01745,1,109,repair,,TLT-04,C8,completed,2026-11-20 23:02
+R01746,1,103,exam,E1,,,completed,2026-11-20 23:59
+R01749,1,Set 107,repair,,PWR-01,,completed,2026-11-21 13:28
+R01755,1,106,exam,E1,,,completed,2026-11-21 23:33
+R01756,1,109,repair,,HVC-01,coach 7,completed,2026-11-22 04:08
+R01761,1,114,repair,,,,completed,2026-11-22 23:16
+R01762,1,117,exam,E1,,,completed,2026-11-22 23:17
+R01763,1,120,repair,,DOR-02,car 5,completed,2026-11-23 00:51
+R01765,1,120,repair,,HVC-02,,completed,2026-11-23 04:12
+R01770,1,114,repair,,DOR-02,coach 7,completed,2026-11-24 00:23
+R01771,1,120,repair,,DOR-03,car 4,completed,2026-11-24 01:29
+R01772,1,111,repair,,HVC-01,C1,completed,2026-11-24 03:46
+R01775,1,118,repair,,PWR-02,,completed,2026-11-24 16:07
+R01781,1,118,repair,,INT-03,coach 3,completed,2026-11-24 23:57
+R01782,1,107,repair,,DOR-01,car 8,completed,2026-11-25 03:28
+R01783,1,113,exam,E2,,,completed,2026-11-25 04:06
+R01787,1,105,repair,,,,completed,2026-11-25 23:11
+R01788,1,110,repair,,SAF-02,C4,completed,2026-11-26 01:47
+R01790,1,,repair,,TRC-01,,completed,2026-11-26 12:01
+R01795,1,103,exam,E1,,,completed,2026-11-26 22:03
+R01800,1,112,repair,,,the cafe,completed,2026-11-27 00:08
+R01801,1,120,repair,,DOR-01,C2,completed,2026-11-27 05:21
+R01802,1,120,repair,,DOR-01,car 2,completed,2026-11-27 05:21
+R01808,1,104,exam,E1,,,completed,2026-11-28 01:24
+R01809,1,Set 122,repair,,TLT-02,C5,completed,2026-11-28 03:00
+R01810,1,122,repair,,TLT-02,car 5,completed,2026-11-28 03:00
+R01816,1,109,repair,,CAT-02,the cafe,completed,2026-11-28 23:42
+R01827,1,,repair,,TLT-01,car 6,completed,2026-11-30 01:03
+R01832,1,101,exam,E2,,,in_progress,2026-11-30 19:52
+R01838,1,118,exam,E1,,,completed,2026-11-30 22:57
+R01839,1,111,repair,,,car 4,completed,2026-11-30 23:27
+R01840,1,112,exam,E1,,,completed,2026-11-30 23:39

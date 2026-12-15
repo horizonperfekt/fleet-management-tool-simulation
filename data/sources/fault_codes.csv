@@ -1,0 +1,34 @@
+code,description
+DR10,External door fault
+DR20,Door step fault
+DR30,Internal door fault
+AC10,Saloon air conditioning
+AC11,Saloon heating
+AC20,Cab climate control
+WC10,Toilet unserviceable
+WC11,Toilet flush
+WC12,Toilet water supply
+WC20,Toilet tank system
+BR10,Brake system
+TR10,Traction converter
+TR11,Traction motor temperature
+HV10,High voltage / pantograph
+LV10,Auxiliary supply
+CP10,Coupler
+RG10,Wheelset
+RG11,Ride / suspension
+SF10,Fire detection
+SF20,Passenger alarm
+CB10,Cab equipment
+PI10,Information screens
+PI11,Public address
+PI20,Reservation display
+LT10,Saloon lighting
+LT20,Emergency lighting
+IN10,Seats
+IN11,Interior trim
+IN20,Passenger power sockets
+IN21,Wifi
+CT10,Catering equipment
+CT11,Hot drinks machine
+XX99,Other / miscellaneous

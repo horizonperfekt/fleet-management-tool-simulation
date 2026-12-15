@@ -5,12 +5,18 @@
   assistant.py   type a report and see what the intake assistant makes of it
 
 Run:  uv run streamlit run src/fleet_status_management/dashboard/app.py
-Needs data/warehouse.duckdb (dbt build). The assistant page also needs the API key in .env.
+If data/warehouse.duckdb is missing (a fresh copy, or the online version), the app runs dbt build
+first. The assistant page also needs the API key: in .env, or in the app's Secrets when online.
 """
+
+import sys
+from pathlib import Path
 
 import streamlit as st
 
-from fleet_status_management.dashboard.data import WAREHOUSE
+# use the code in this folder, also when the project itself isn't installed (online)
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from fleet_status_management.dashboard.data import build_warehouse
 
 st.set_page_config(page_title="Fleet status", page_icon=":material/train:", layout="wide")
 
@@ -21,7 +27,10 @@ page = st.navigation([
 ])
 st.sidebar.caption("All data is synthetic")
 
-if not WAREHOUSE.exists():
-    st.error("There is no warehouse yet. Run `uv run dbt build` in the `dbt` folder first.")
+try:
+    build_warehouse()
+except RuntimeError as e:
+    st.error("Building the warehouse failed. Run `uv run dbt build` in the `dbt` folder to see why.")
+    st.code(str(e))
     st.stop()
 page.run()

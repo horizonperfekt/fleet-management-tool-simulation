@@ -1,0 +1,385 @@
+report_id,record_no,train_ref,service_date,departure_time,origin,destination,location,minutes,cause_category
+R00003,1,T072,2026-06-01,2026-06-01 15:00,Harbourside,Northgate,Kingsmere,7,external
+R00004,1,T102,2026-06-01,16:00,Northgate,Harbourside,Harbourside,25,operations
+R00016,1,T072,2026-06-02,15:00,Harbourside,Northgate,Kingsmere,23,external
+R00017,1,T102,2026-06-02,,Northgate,Harbourside,Kingsmere,28,
+R00025,1,T072,2026-06-03,15:00,Harbourside,Northgate,Northgate,6,fleet faults
+R00033,1,T041,2026-06-04,07:00,Harbourside,Northgate,Northgate,27,infrastructure
+R00035,1,T012,2026-06-04,2026-06-04 13:00,Harbourside,Northgate,Harbourside,13,operations
+R00036,1,T012,2026-06-04,13:00,Harbourside,Northgate,Kingsmere,5,infrastructure
+R00037,1,T102,2026-06-04,16:00,Northgate,Harbourside,Kingsmere,40,infrastructure
+R00046,1,T081,2026-06-05,08:00,Northgate,Westbrook,Ashford Vale,24,infrastructure
+R00055,1,T011,2026-06-06,06:00,Northgate,Harbourside,Kingsmere,13,fleet faults
+R00056,1,T061,2026-06-06,07:00,Harbourside,Westbrook,Rivermouth,39,external
+R00057,1,T071,2026-06-06,08:00,Northgate,Harbourside,Northgate,7,operations
+R00058,1,T071,2026-06-06,08:00,Northgate,Harbourside,Kingsmere,49,
+R00059,1,T081,2026-06-06,2026-06-06 08:09,Northgate,Westbrook,Northgate,9,operations
+R00071,1,T021,2026-06-07,06:00,Northgate,Westbrook,Ashford Vale,13,external
+R00072,1,T041,2026-06-07,07:00,Harbourside,Northgate,Kingsmere,13,operations
+R00073,1,T012,2026-06-07,13:00,Harbourside,Northgate,Harbourside,7,external
+R00074,1,T092,2026-06-07,15:00,Harbourside,Westbrook,Harbourside,2,operations
+R00075,1,T082,2026-06-07,15:00,Westbrook,Northgate,Northgate,8,external
+R00082,1,T011,2026-06-08,,Northgate,Harbourside,Northgate,25,
+R00083,1,T011,2026-06-08,06:00,Northgate,Harbourside,Kingsmere,17,external
+R00084,1,T092,2026-06-08,2026-06-08 15:00,Harbourside,Westbrook,Westbrook,16,external
+R00087,1,T081,2026-06-09,08:00,Northgate,Westbrook,Northgate,4,external
+R00088,1,T062,2026-06-09,14:00,Westbrook,Harbourside,Westbrook,6,external
+R00093,1,T072,2026-06-10,15:00,Harbourside,Northgate,Kingsmere,30,
+R00094,1,T072,2026-06-10,15:00,Harbourside,Northgate,Northgate,37,external
+R00103,1,T061,2026-06-12,07:00,Harbourside,Westbrook,Westbrook,22,external
+R00106,1,T061,2026-06-13,07:00,Harbourside,Westbrook,Rivermouth,11,external
+R00109,1,T061,2026-06-14,07:00,Harbourside,Westbrook,Rivermouth,8,external
+R00110,1,T071,2026-06-14,08:00,Northgate,Harbourside,Harbourside,23,infrastructure
+R00112,1,T092,2026-06-14,15:00,Harbourside,Westbrook,Rivermouth,7,infrastructure
+R00113,1,T102,2026-06-14,16:00,Northgate,Harbourside,Kingsmere,26,infrastructure
+R00121,1,T042,2026-06-15,14:00,Northgate,Harbourside,Kingsmere,13,infrastructure
+R00130,1,T052,2026-06-16,14:00,Northgate,Westbrook,Ashford Vale,17,external
+R00131,1,T072,2026-06-16,15:00,Harbourside,Northgate,Harbourside,8,infrastructure
+R00138,1,T041,2026-06-17,07:00,Harbourside,Northgate,Harbourside,32,external
+R00139,1,T071,2026-06-17,08:00,Northgate,Harbourside,Harbourside,32,infrastructure
+R00141,1,T052,2026-06-17,14:00,Northgate,Westbrook,Northgate,50,
+R00148,1,T091,2026-06-18,08:00,Westbrook,Harbourside,Westbrook,15,
+R00149,1,T081,2026-06-18,08:00,Northgate,Westbrook,Westbrook,18,external
+R00150,1,T101,2026-06-18,,Harbourside,Northgate,Kingsmere,13,
+R00163,1,T011,2026-06-19,06:00,Northgate,Harbourside,Harbourside,38,external
+R00164,1,T082,2026-06-19,15:00,Westbrook,Northgate,Ashford Vale,32,fleet faults
+R00165,1,T102,2026-06-19,16:00,Northgate,Harbourside,Harbourside,14,infrastructure
+R00169,1,T021,2026-06-20,06:00,Northgate,Westbrook,Ashford Vale,20,external
+R00170,1,T071,2026-06-20,2026-06-20 08:00,Northgate,Harbourside,Kingsmere,19,fleet faults
+R00171,1,T092,2026-06-20,2026-06-20 15:00,Harbourside,Westbrook,Westbrook,22,external
+R00180,1,T012,2026-06-21,,Harbourside,Northgate,Kingsmere,18,infrastructure
+R00189,1,T061,2026-06-22,2026-06-22 07:00,Harbourside,Westbrook,Harbourside,41,infrastructure
+R00190,1,T061,2026-06-22,07:00,Harbourside,Westbrook,Westbrook,23,external
+R00197,1,T021,2026-06-23,2026-06-23 06:00,Northgate,Westbrook,Northgate,40,operations
+R00200,1,T042,2026-06-23,14:00,Northgate,Harbourside,Harbourside,26,external
+R00208,1,T011,2026-06-24,2026-06-24 06:00,Northgate,Harbourside,Northgate,5,operations
+R00209,1,T011,2026-06-24,2026-06-24 06:00,Northgate,Harbourside,Kingsmere,19,external
+R00210,1,T031,2026-06-24,06:00,Westbrook,Harbourside,Westbrook,12,operations
+R00211,1,T031,2026-06-24,2026-06-24 06:00,Westbrook,Harbourside,Rivermouth,4,
+R00212,1,T041,2026-06-24,07:00,Harbourside,Northgate,Kingsmere,22,external
+R00213,1,T072,2026-06-24,15:00,Harbourside,Northgate,Harbourside,44,external
+R00221,1,T071,2026-06-25,08:00,Northgate,Harbourside,Harbourside,5,infrastructure
+R00223,1,T081,2026-06-25,,Northgate,Westbrook,Northgate,30,
+R00235,1,T041,2026-06-27,07:00,Harbourside,Northgate,Northgate,25,external
+R00237,1,T032,2026-06-27,13:00,Harbourside,Westbrook,Harbourside,6,fleet faults
+R00255,1,T091,2026-06-28,08:00,Westbrook,Harbourside,Rivermouth,7,infrastructure
+R00256,1,T061,2026-06-28,07:00,Harbourside,Westbrook,Westbrook,32,external
+R00256,2,T061,2026-06-28,07:00,Harbourside,Westbrook,Westbrook,32,external
+R00257,1,T071,2026-06-28,08:00,Northgate,Harbourside,Northgate,29,infrastructure
+R00261,1,T052,2026-06-29,14:00,Northgate,Westbrook,Westbrook,26,operations
+R00275,1,T062,2026-07-01,2026-07-01 14:00,Westbrook,Harbourside,Rivermouth,10,external
+R00276,1,T092,2026-07-01,15:00,Harbourside,Westbrook,Westbrook,12,external
+R00282,1,T102,2026-07-02,16:00,Northgate,Harbourside,Northgate,5,
+R00287,1,T032,2026-07-03,2026-07-03 13:00,Harbourside,Westbrook,Harbourside,7,
+R00288,1,T072,2026-07-03,2026-07-03 15:00,Harbourside,Northgate,Harbourside,14,operations
+R00301,1,T021,2026-07-04,,Northgate,Westbrook,Ashford Vale,34,
+R00303,1,T062,2026-07-04,14:00,Westbrook,Harbourside,Harbourside,11,external
+R00313,1,T041,2026-07-05,07:00,Harbourside,Northgate,Harbourside,24,external
+R00315,1,T042,2026-07-05,14:00,Northgate,Harbourside,Kingsmere,40,
+R00316,1,T042,2026-07-05,2026-07-05 14:00,Northgate,Harbourside,Harbourside,40,operations
+R00317,1,T102,2026-07-05,16:00,Northgate,Harbourside,Kingsmere,16,external
+R00324,1,T021,2026-07-06,06:00,Northgate,Westbrook,Westbrook,32,external
+R00325,1,T091,2026-07-06,08:00,Westbrook,Harbourside,Rivermouth,31,external
+R00326,1,T012,2026-07-06,13:00,Harbourside,Northgate,Northgate,6,
+R00327,1,T012,2026-07-06,13:00,Harbourside,Northgate,Harbourside,22,operations
+R00336,1,T101,2026-07-07,09:00,Harbourside,Northgate,Harbourside,30,external
+R00337,1,T042,2026-07-07,2026-07-07 14:00,Northgate,Harbourside,Kingsmere,41,infrastructure
+R00345,1,T081,2026-07-08,08:00,Northgate,Westbrook,Ashford Vale,41,infrastructure
+R00347,1,T052,2026-07-08,14:00,Northgate,Westbrook,Ashford Vale,22,fleet faults
+R00357,1,T081,2026-07-09,,Northgate,Westbrook,Westbrook,29,external
+R00358,1,T102,2026-07-09,16:00,Northgate,Harbourside,Northgate,4,
+R00379,1,T071,2026-07-11,08:00,Northgate,Harbourside,Harbourside,22,external
+R00380,1,T101,2026-07-11,2026-07-11 09:00,Harbourside,Northgate,Harbourside,41,operations
+R00381,1,T051,2026-07-11,07:00,Westbrook,Northgate,Ashford Vale,35,operations
+R00382,1,T052,2026-07-11,14:00,Northgate,Westbrook,Ashford Vale,71,fleet faults
+R00388,1,T092,2026-07-12,15:00,Harbourside,Westbrook,Westbrook,7,external
+R00389,1,T092,2026-07-12,15:00,Harbourside,Westbrook,Rivermouth,14,infrastructure
+R00397,1,T091,2026-07-13,08:00,Westbrook,Harbourside,Rivermouth,3,infrastructure
+R00398,1,T091,2026-07-13,2026-07-13 08:00,Westbrook,Harbourside,Harbourside,2,
+R00404,1,T081,2026-07-14,2026-07-14 08:00,Northgate,Westbrook,Northgate,23,external
+R00405,1,T101,2026-07-14,,,,Kingsmere,40,
+R00407,1,T012,2026-07-14,13:00,Harbourside,Northgate,Northgate,10,external
+R00418,1,T091,2026-07-15,2026-07-15 08:00,Westbrook,Harbourside,Rivermouth,21,operations
+R00419,1,T091,2026-07-15,08:00,Westbrook,Harbourside,Harbourside,23,external
+R00420,1,T032,2026-07-15,13:00,Harbourside,Westbrook,Westbrook,9,infrastructure
+R00421,1,T072,2026-07-15,15:00,Harbourside,Northgate,Northgate,90,fleet faults
+R00431,1,T021,2026-07-16,06:00,Northgate,Westbrook,Northgate,11,infrastructure
+R00433,1,T012,2026-07-16,13:00,Harbourside,Northgate,Harbourside,37,infrastructure
+R00437,1,T072,2026-07-16,,Harbourside,Northgate,Harbourside,12,
+R00444,1,T081,2026-07-17,08:00,Northgate,Westbrook,Ashford Vale,3,operations
+R00445,1,T081,2026-07-17,08:00,Northgate,Westbrook,Westbrook,2,external
+R00447,1,T062,2026-07-17,14:00,Westbrook,Harbourside,Westbrook,12,external
+R00456,1,T032,2026-07-18,13:00,Harbourside,Westbrook,Westbrook,23,infrastructure
+R00493,1,T092,2026-07-21,15:00,Harbourside,Westbrook,Harbourside,31,operations
+R00507,1,T072,2026-07-22,15:00,Harbourside,Northgate,Kingsmere,3,infrastructure
+R00508,1,T052,2026-07-22,14:00,Northgate,Westbrook,Westbrook,43,external
+R00520,1,T072,2026-07-23,15:00,Harbourside,Northgate,Harbourside,38,operations
+R00522,1,T021,2026-07-24,2026-07-24 06:00,Northgate,Westbrook,Westbrook,34,external
+R00532,1,T042,2026-07-25,14:00,Northgate,Harbourside,Harbourside,39,infrastructure
+R00542,1,T012,2026-07-26,13:00,Harbourside,Northgate,Northgate,22,
+R00545,1,T082,2026-07-26,2026-07-26 15:00,,,Westbrook,38,operations
+R00553,1,T021,2026-07-27,06:00,Northgate,Westbrook,Westbrook,29,external
+R00557,1,T052,2026-07-27,14:00,Northgate,Westbrook,Northgate,34,infrastructure
+R00565,1,T081,2026-07-28,08:00,Northgate,Westbrook,Northgate,18,operations
+R00567,1,T022,2026-07-28,13:00,Westbrook,Northgate,Westbrook,13,operations
+R00577,1,T041,2026-07-29,2026-07-29 07:00,Harbourside,Northgate,Harbourside,12,fleet faults
+R00578,1,T042,2026-07-29,14:00,Northgate,Harbourside,Kingsmere,5,external
+R00579,1,T052,2026-07-29,14:00,Northgate,Westbrook,Northgate,14,fleet faults
+R00584,1,T011,2026-07-30,06:00,Northgate,Harbourside,Harbourside,30,infrastructure
+R00585,1,T011,2026-07-30,06:00,Northgate,Harbourside,Kingsmere,36,infrastructure
+R00586,1,T041,2026-07-30,2026-07-30 07:00,Harbourside,Northgate,Harbourside,47,external
+R00587,1,T022,2026-07-30,13:00,Westbrook,Northgate,Ashford Vale,4,infrastructure
+R00597,1,T061,2026-07-31,07:00,Harbourside,Westbrook,Harbourside,37,fleet faults
+R00598,1,T021,2026-07-31,06:00,Northgate,Westbrook,Northgate,2,external
+R00600,1,T082,2026-07-31,15:00,Westbrook,Northgate,Northgate,6,external
+R00606,1,T101,2026-08-01,09:00,Harbourside,Northgate,Kingsmere,10,infrastructure
+R00624,1,T101,2026-08-02,09:00,Harbourside,Northgate,Harbourside,22,external
+R00625,1,T021,2026-08-02,2026-08-02 06:00,Northgate,Westbrook,Northgate,73,external
+R00635,1,T081,2026-08-03,2026-08-03 08:00,Northgate,Westbrook,Westbrook,35,
+R00636,1,T012,2026-08-03,13:00,Harbourside,Northgate,Northgate,10,external
+R00637,1,T052,2026-08-03,14:00,Northgate,Westbrook,Northgate,10,infrastructure
+R00643,1,T052,2026-08-04,14:00,Northgate,Westbrook,Ashford Vale,69,fleet faults
+R00650,1,T082,2026-08-05,2026-08-05 15:00,Westbrook,Northgate,Westbrook,8,external
+R00655,1,T081,2026-08-06,08:00,Northgate,Westbrook,Ashford Vale,32,operations
+R00663,1,T081,2026-08-07,2026-08-07 08:00,Northgate,Westbrook,Westbrook,8,external
+R00664,1,T071,2026-08-07,08:00,Northgate,Harbourside,Northgate,50,external
+R00665,1,T101,2026-08-07,2026-08-07 09:00,Harbourside,Northgate,Kingsmere,10,external
+R00666,1,T032,2026-08-07,13:00,Harbourside,Westbrook,Harbourside,31,infrastructure
+R00667,1,T022,2026-08-07,13:00,Westbrook,Northgate,Northgate,19,external
+R00678,1,T021,2026-08-08,06:00,Northgate,Westbrook,Northgate,61,
+R00679,1,T062,2026-08-08,14:00,Westbrook,Harbourside,Westbrook,27,operations
+R00680,1,T062,2026-08-08,14:00,Westbrook,Harbourside,Harbourside,14,external
+R00681,1,T042,2026-08-08,14:00,Northgate,Harbourside,Kingsmere,39,operations
+R00691,1,T062,2026-08-09,14:00,Westbrook,Harbourside,Westbrook,20,external
+R00692,1,T052,2026-08-09,14:00,Northgate,Westbrook,Northgate,10,infrastructure
+R00699,1,T011,2026-08-10,,Northgate,Harbourside,Kingsmere,28,external
+R00717,1,T051,2026-08-12,07:00,Westbrook,Northgate,Westbrook,32,
+R00718,1,T021,2026-08-12,2026-08-12 06:00,Northgate,Westbrook,Northgate,69,external
+R00723,1,T061,2026-08-13,07:00,Harbourside,Westbrook,Rivermouth,22,operations
+R00724,1,T091,2026-08-13,08:00,Westbrook,Harbourside,Rivermouth,38,operations
+R00725,1,T092,2026-08-13,15:00,Harbourside,Westbrook,Westbrook,3,external
+R00726,1,T102,2026-08-13,16:00,Northgate,Harbourside,Northgate,63,external
+R00733,1,T031,2026-08-14,2026-08-14 06:00,Westbrook,Harbourside,Westbrook,11,external
+R00734,1,T061,2026-08-14,07:00,Harbourside,Westbrook,Westbrook,42,
+R00735,1,T061,2026-08-14,07:00,Harbourside,Westbrook,Harbourside,35,external
+R00736,1,T032,2026-08-14,2026-08-14 13:00,Harbourside,Westbrook,Harbourside,13,
+R00737,1,T062,2026-08-14,14:00,Westbrook,Harbourside,Harbourside,38,external
+R00738,1,T082,2026-08-14,15:00,Westbrook,Northgate,Ashford Vale,33,external
+R00739,1,T082,2026-08-14,,Westbrook,Northgate,Northgate,7,external
+R00747,1,T051,2026-08-15,07:00,Westbrook,Northgate,Westbrook,43,operations
+R00748,1,T062,2026-08-15,2026-08-15 14:00,Westbrook,Harbourside,Westbrook,25,external
+R00752,1,T072,2026-08-16,15:00,Harbourside,Northgate,Harbourside,49,infrastructure
+R00763,1,T032,2026-08-17,13:00,Harbourside,Westbrook,Westbrook,28,infrastructure
+R00774,1,T041,2026-08-18,2026-08-18 07:00,Harbourside,Northgate,Kingsmere,11,infrastructure
+R00775,1,T071,2026-08-18,08:00,Northgate,Harbourside,Harbourside,38,external
+R00776,1,T071,2026-08-18,2026-08-18 08:00,Northgate,Harbourside,Kingsmere,2,
+R00777,1,T081,2026-08-18,08:00,Northgate,Westbrook,Westbrook,22,external
+R00778,1,T032,2026-08-18,13:00,Harbourside,Westbrook,Harbourside,6,infrastructure
+R00779,1,T032,2026-08-18,13:00,Harbourside,Westbrook,Rivermouth,2,external
+R00780,1,T092,2026-08-18,2026-08-18 15:00,Harbourside,Westbrook,Rivermouth,27,external
+R00789,1,T011,2026-08-19,2026-08-19 06:00,Northgate,Harbourside,Kingsmere,6,external
+R00790,1,T041,2026-08-19,07:00,Harbourside,Northgate,Northgate,6,external
+R00794,1,T041,2026-08-20,2026-08-20 07:00,Harbourside,Northgate,Harbourside,30,external
+R00805,1,T052,2026-08-21,14:00,Northgate,Westbrook,Northgate,32,fleet faults
+R00811,1,T071,2026-08-22,2026-08-22 08:00,Northgate,Harbourside,Kingsmere,9,external
+R00820,1,T102,2026-08-23,16:00,Northgate,Harbourside,Harbourside,10,external
+R00827,1,T071,2026-08-24,2026-08-24 08:00,Northgate,Harbourside,Kingsmere,43,external
+R00836,1,T011,2026-08-25,06:00,Northgate,Harbourside,Harbourside,12,infrastructure
+R00837,1,T031,2026-08-25,2026-08-25 06:00,Westbrook,Harbourside,Harbourside,11,operations
+R00838,1,T021,2026-08-25,,Northgate,Westbrook,Westbrook,4,operations
+R00841,1,T052,2026-08-25,14:00,Northgate,Westbrook,Northgate,23,operations
+R00854,1,T061,2026-08-26,2026-08-26 07:00,Harbourside,Westbrook,Westbrook,89,
+R00857,1,T032,2026-08-26,13:00,Harbourside,Westbrook,Harbourside,59,
+R00868,1,T022,2026-08-27,13:00,Westbrook,Northgate,Ashford Vale,41,infrastructure
+R00878,1,T102,2026-08-28,16:00,Northgate,Harbourside,Harbourside,3,external
+R00879,1,T082,2026-08-28,15:00,Westbrook,Northgate,Ashford Vale,10,infrastructure
+R00898,1,T092,2026-08-30,15:00,Harbourside,Westbrook,Rivermouth,8,infrastructure
+R00908,1,T062,2026-08-31,14:00,Westbrook,Harbourside,Rivermouth,28,fleet faults
+R00909,1,T072,2026-08-31,15:00,Harbourside,Northgate,Kingsmere,64,operations
+R00910,1,T072,2026-08-31,2026-08-31 15:00,Harbourside,Northgate,Harbourside,28,external
+R00914,1,T011,2026-09-01,06:00,Northgate,Harbourside,Harbourside,13,external
+R00916,1,T092,2026-09-01,,Harbourside,Westbrook,Rivermouth,29,external
+R00919,1,T082,2026-09-01,2026-09-01 15:00,Westbrook,Northgate,Westbrook,78,fleet faults
+R00939,1,T012,2026-09-03,2026-09-03 13:00,Harbourside,Northgate,Harbourside,22,external
+R00943,1,T051,2026-09-04,07:00,Westbrook,Northgate,Northgate,27,infrastructure
+R00944,1,T051,2026-09-04,07:00,,,Westbrook,38,operations
+R00952,1,T031,2026-09-05,06:00,Westbrook,Harbourside,Harbourside,41,infrastructure
+R00953,1,T042,2026-09-05,14:00,Northgate,Harbourside,Harbourside,5,external
+R00965,1,T091,2026-09-06,2026-09-06 08:00,Westbrook,Harbourside,Rivermouth,40,
+R00966,1,T102,2026-09-06,16:00,Northgate,Harbourside,Kingsmere,67,infrastructure
+R00972,1,T031,2026-09-07,06:00,Westbrook,Harbourside,Westbrook,27,external
+R00981,1,T051,2026-09-08,07:00,Westbrook,Northgate,Ashford Vale,21,external
+R00982,1,T051,2026-09-08,07:00,Westbrook,Northgate,Westbrook,20,infrastructure
+R00987,1,T072,2026-09-08,15:00,Harbourside,Northgate,Kingsmere,4,infrastructure
+R00992,1,T021,2026-09-09,06:00,Northgate,Westbrook,Northgate,27,external
+R00993,1,T041,2026-09-09,,Harbourside,Northgate,Harbourside,51,
+R00996,1,T041,2026-09-09,07:00,Harbourside,Northgate,Northgate,2,external
+R01008,1,T092,2026-09-10,15:00,Harbourside,Westbrook,Westbrook,21,infrastructure
+R01009,1,T062,2026-09-10,14:00,Westbrook,Harbourside,Harbourside,89,infrastructure
+R01020,1,T031,2026-09-11,2026-09-11 06:00,Westbrook,Harbourside,Harbourside,18,operations
+R01021,1,T031,2026-09-11,2026-09-11 06:00,Westbrook,Harbourside,Westbrook,57,fleet faults
+R01022,1,T071,2026-09-11,08:00,Northgate,Harbourside,Northgate,19,infrastructure
+R01024,1,T032,2026-09-11,13:00,Harbourside,Westbrook,Harbourside,36,operations
+R01025,1,T032,2026-09-11,13:00,Harbourside,Westbrook,Westbrook,20,infrastructure
+R01032,1,T031,2026-09-12,06:00,Westbrook,Harbourside,Harbourside,62,fleet faults
+R01033,1,T081,2026-09-12,,Northgate,Westbrook,Ashford Vale,27,infrastructure
+R01040,1,T011,2026-09-13,2026-09-13 06:00,Northgate,Harbourside,Harbourside,7,external
+R01050,1,T021,2026-09-14,06:00,Northgate,Westbrook,Northgate,19,operations
+R01051,1,T052,2026-09-14,14:00,Northgate,Westbrook,Westbrook,53,fleet faults
+R01057,1,T021,2026-09-15,06:00,Northgate,Westbrook,Ashford Vale,29,infrastructure
+R01058,1,T091,2026-09-15,2026-09-15 08:00,,,Westbrook,5,
+R01060,1,T022,2026-09-15,13:00,Westbrook,Northgate,Ashford Vale,16,external
+R01061,1,T042,2026-09-15,14:00,Northgate,Harbourside,Harbourside,12,operations
+R01062,1,T072,2026-09-15,2026-09-15 15:00,Harbourside,Northgate,Kingsmere,45,fleet faults
+R01066,1,T061,2026-09-16,2026-09-16 07:00,Harbourside,Westbrook,Westbrook,10,infrastructure
+R01067,1,T041,2026-09-16,07:00,Harbourside,Northgate,Northgate,22,external
+R01069,1,T012,2026-09-16,13:00,Harbourside,Northgate,Northgate,37,external
+R01091,1,T022,2026-09-18,13:00,Westbrook,Northgate,Northgate,18,
+R01092,1,T082,2026-09-18,15:00,,,Westbrook,15,fleet faults
+R01101,1,T021,2026-09-19,06:00,Northgate,Westbrook,Westbrook,32,external
+R01102,1,T061,2026-09-19,07:00,Harbourside,Westbrook,Harbourside,39,operations
+R01103,1,T082,2026-09-19,15:00,Westbrook,Northgate,Westbrook,23,infrastructure
+R01110,1,T031,2026-09-20,06:00,Westbrook,Harbourside,Westbrook,39,infrastructure
+R01111,1,T051,2026-09-20,,Westbrook,Northgate,Ashford Vale,17,infrastructure
+R01112,1,T062,2026-09-20,14:00,Westbrook,Harbourside,Harbourside,24,external
+R01118,1,T061,2026-09-21,07:00,Harbourside,Westbrook,Westbrook,38,external
+R01119,1,T061,2026-09-21,07:00,Harbourside,Westbrook,Harbourside,12,
+R01120,1,T071,2026-09-21,08:00,Northgate,Harbourside,Harbourside,8,external
+R01122,1,T051,2026-09-21,07:00,Westbrook,Northgate,Ashford Vale,38,operations
+R01123,1,T022,2026-09-21,13:00,Westbrook,Northgate,Westbrook,14,infrastructure
+R01128,1,T011,2026-09-22,06:00,Northgate,Harbourside,Northgate,35,infrastructure
+R01129,1,T051,2026-09-22,07:00,Westbrook,Northgate,Westbrook,47,fleet faults
+R01130,1,T062,2026-09-22,14:00,Westbrook,Harbourside,Rivermouth,37,external
+R01144,1,T092,2026-09-23,15:00,Harbourside,Westbrook,Harbourside,17,infrastructure
+R01154,1,T092,2026-09-24,15:00,Harbourside,Westbrook,Rivermouth,11,infrastructure
+R01155,1,T092,2026-09-24,,Harbourside,Westbrook,Harbourside,17,
+R01158,1,T061,2026-09-25,,Harbourside,Westbrook,Rivermouth,2,external
+R01159,1,T051,2026-09-25,07:00,Westbrook,Northgate,Northgate,2,external
+R01160,1,T071,2026-09-25,2026-09-25 08:00,Northgate,Harbourside,Northgate,43,
+R01171,1,T081,2026-09-27,08:00,Northgate,Westbrook,Northgate,40,fleet faults
+R01172,1,T062,2026-09-27,14:00,Westbrook,Harbourside,Harbourside,27,operations
+R01182,1,T082,2026-09-28,15:00,Westbrook,Northgate,Northgate,31,external
+R01191,1,T091,2026-09-29,08:00,Westbrook,Harbourside,Westbrook,29,infrastructure
+R01216,1,T101,2026-10-01,,Harbourside,Northgate,Northgate,82,
+R01218,1,T072,2026-10-01,15:00,Harbourside,Northgate,Harbourside,39,infrastructure
+R01219,1,T082,2026-10-01,2026-10-01 15:00,Westbrook,Northgate,Westbrook,35,external
+R01228,1,T082,2026-10-02,15:00,Westbrook,Northgate,Northgate,19,external
+R01241,1,T092,2026-10-03,15:00,Harbourside,Westbrook,Westbrook,41,external
+R01242,1,T092,2026-10-03,15:00,Harbourside,Westbrook,Harbourside,7,infrastructure
+R01249,1,T071,2026-10-04,08:00,Northgate,Harbourside,Northgate,31,external
+R01256,1,T041,2026-10-05,07:00,Harbourside,Northgate,Northgate,8,external
+R01257,1,T041,2026-10-05,,Harbourside,Northgate,Kingsmere,6,infrastructure
+R01261,1,T071,2026-10-06,2026-10-06 08:00,Northgate,Harbourside,Harbourside,59,
+R01263,1,T012,2026-10-06,13:00,Harbourside,Northgate,Harbourside,39,infrastructure
+R01266,1,T072,2026-10-06,15:00,Harbourside,Northgate,Kingsmere,41,
+R01276,1,T022,2026-10-07,13:00,Westbrook,Northgate,Ashford Vale,43,operations
+R01277,1,T072,2026-10-07,2026-10-07 15:00,Harbourside,Northgate,Northgate,34,external
+R01287,1,T021,2026-10-08,06:00,Northgate,Westbrook,Westbrook,9,
+R01288,1,T041,2026-10-08,07:00,Harbourside,Northgate,Northgate,19,
+R01289,1,T091,2026-10-08,08:00,Westbrook,Harbourside,Westbrook,12,infrastructure
+R01290,1,T091,2026-10-08,08:00,Westbrook,Harbourside,Harbourside,11,external
+R01291,1,T022,2026-10-08,13:00,Westbrook,Northgate,Westbrook,2,external
+R01292,1,T082,2026-10-08,15:00,Westbrook,Northgate,Westbrook,23,external
+R01303,1,T031,2026-10-09,2026-10-09 06:00,Westbrook,Harbourside,Harbourside,29,infrastructure
+R01304,1,T101,2026-10-09,09:00,Harbourside,Northgate,Kingsmere,4,external
+R01305,1,T101,2026-10-09,09:00,Harbourside,Northgate,Northgate,39,external
+R01306,1,T101,2026-10-09,2026-10-09 09:00,Harbourside,Northgate,Harbourside,40,operations
+R01317,1,T072,2026-10-10,,Harbourside,Northgate,Kingsmere,87,
+R01326,1,T022,2026-10-11,13:00,Westbrook,Northgate,Northgate,5,external
+R01327,1,T082,2026-10-11,15:00,Westbrook,Northgate,Northgate,32,external
+R01332,1,T101,2026-10-12,09:00,Harbourside,Northgate,Kingsmere,38,external
+R01338,1,T081,2026-10-13,08:00,Northgate,Westbrook,Ashford Vale,31,external
+R01358,1,T042,2026-10-16,14:00,Northgate,Harbourside,Kingsmere,14,operations
+R01359,1,T042,2026-10-16,2026-10-16 14:00,Northgate,Harbourside,Northgate,8,external
+R01372,1,T031,2026-10-17,06:00,Westbrook,Harbourside,Westbrook,9,operations
+R01373,1,T031,2026-10-17,06:00,Westbrook,Harbourside,Harbourside,3,external
+R01374,1,T071,2026-10-17,08:00,Northgate,Harbourside,Harbourside,41,infrastructure
+R01378,1,T022,2026-10-17,13:00,Westbrook,Northgate,Northgate,18,infrastructure
+R01379,1,T092,2026-10-17,15:00,Harbourside,Westbrook,Harbourside,21,infrastructure
+R01380,1,T092,2026-10-17,15:00,Harbourside,Westbrook,Westbrook,36,external
+R01389,1,T061,2026-10-18,,Harbourside,Westbrook,Rivermouth,36,infrastructure
+R01390,1,T071,2026-10-18,,Northgate,Harbourside,Kingsmere,25,external
+R01391,1,T101,2026-10-18,09:00,Harbourside,Northgate,Kingsmere,20,operations
+R01392,1,T101,2026-10-18,09:00,Harbourside,Northgate,Harbourside,23,external
+R01393,1,T052,2026-10-18,14:00,Northgate,Westbrook,Westbrook,11,fleet faults
+R01408,1,T052,2026-10-19,14:00,Northgate,Westbrook,Northgate,21,operations
+R01430,1,T031,2026-10-21,06:00,Westbrook,Harbourside,Westbrook,23,infrastructure
+R01433,1,T081,2026-10-21,08:00,Northgate,Westbrook,Northgate,26,infrastructure
+R01435,1,T012,2026-10-21,13:00,Harbourside,Northgate,Harbourside,29,external
+R01436,1,T022,2026-10-21,13:00,Westbrook,Northgate,Westbrook,75,fleet faults
+R01437,1,T052,2026-10-21,2026-10-21 14:00,Northgate,Westbrook,Northgate,82,
+R01438,1,T082,2026-10-21,2026-10-21 15:00,Westbrook,Northgate,Westbrook,19,
+R01439,1,T082,2026-10-21,15:00,Westbrook,Northgate,Ashford Vale,16,operations
+R01449,1,T041,2026-10-22,07:00,Harbourside,Northgate,Kingsmere,23,external
+R01461,1,T092,2026-10-23,15:00,Harbourside,Westbrook,Harbourside,3,infrastructure
+R01462,1,T072,2026-10-23,15:00,Harbourside,Northgate,Kingsmere,42,external
+R01498,1,T081,2026-10-27,08:00,Northgate,Westbrook,Westbrook,21,external
+R01499,1,T032,2026-10-27,13:00,,,Harbourside,19,
+R01505,1,T031,2026-10-28,06:00,Westbrook,Harbourside,Westbrook,41,operations
+R01514,1,T061,2026-10-29,07:00,Harbourside,Westbrook,Rivermouth,12,infrastructure
+R01522,1,T052,2026-10-29,2026-10-29 14:00,Northgate,Westbrook,Northgate,4,external
+R01523,1,T052,2026-10-29,14:00,Northgate,Westbrook,Westbrook,12,external
+R01532,1,T061,2026-10-30,07:00,Harbourside,Westbrook,Westbrook,25,infrastructure
+R01533,1,T052,2026-10-30,14:00,Northgate,Westbrook,Westbrook,11,external
+R01534,1,T052,2026-10-30,14:00,Northgate,Westbrook,Ashford Vale,18,external
+R01541,1,T041,2026-10-31,,Harbourside,Northgate,Harbourside,85,fleet faults
+R01543,1,T081,2026-10-31,08:00,Northgate,Westbrook,Northgate,19,infrastructure
+R01545,1,T012,2026-10-31,2026-10-31 13:00,Harbourside,Northgate,Harbourside,14,external
+R01559,1,T031,2026-11-02,06:00,Westbrook,Harbourside,Westbrook,23,external
+R01560,1,T021,2026-11-02,06:00,Northgate,Westbrook,Ashford Vale,35,external
+R01561,1,T081,2026-11-02,,Northgate,Westbrook,Northgate,3,external
+R01562,1,T032,2026-11-02,,Harbourside,Westbrook,Rivermouth,23,external
+R01566,1,T051,2026-11-03,2026-11-03 07:23,Westbrook,Northgate,Westbrook,23,
+R01577,1,T021,2026-11-04,06:00,Northgate,Westbrook,Westbrook,32,external
+R01578,1,T032,2026-11-04,2026-11-04 13:00,Harbourside,Westbrook,Westbrook,44,external
+R01579,1,T042,2026-11-04,14:00,Northgate,Harbourside,Northgate,40,fleet faults
+R01588,1,T101,2026-11-05,,Harbourside,Northgate,Northgate,30,external
+R01589,1,T101,2026-11-05,,Harbourside,Northgate,Kingsmere,21,external
+R01600,1,T061,2026-11-06,07:00,Harbourside,Westbrook,Harbourside,26,external
+R01606,1,T041,2026-11-07,07:00,Harbourside,Northgate,Kingsmere,42,infrastructure
+R01607,1,T041,2026-11-07,07:00,Harbourside,Northgate,Northgate,45,infrastructure
+R01615,1,T072,2026-11-08,2026-11-08 15:00,Harbourside,Northgate,Northgate,38,external
+R01621,1,T061,2026-11-09,07:00,Harbourside,Westbrook,Rivermouth,17,external
+R01622,1,T051,2026-11-09,07:00,Westbrook,Northgate,Ashford Vale,12,external
+R01623,1,T101,2026-11-09,2026-11-09 09:00,Harbourside,Northgate,Harbourside,23,
+R01624,1,T101,2026-11-09,09:00,Harbourside,Northgate,Northgate,44,external
+R01625,1,T052,2026-11-09,14:00,Northgate,Westbrook,Northgate,35,external
+R01626,1,T052,2026-11-09,14:00,Northgate,Westbrook,Ashford Vale,15,external
+R01636,1,T091,2026-11-10,08:00,Westbrook,Harbourside,Rivermouth,17,infrastructure
+R01638,1,T101,2026-11-10,09:00,Harbourside,Northgate,Harbourside,28,external
+R01642,1,T011,2026-11-11,,Northgate,Harbourside,Harbourside,23,external
+R01643,1,T011,2026-11-11,,Northgate,Harbourside,Kingsmere,43,
+R01644,1,T081,2026-11-11,2026-11-11 08:00,Northgate,Westbrook,Ashford Vale,23,fleet faults
+R01645,1,T072,2026-11-11,,Harbourside,Northgate,Harbourside,22,
+R01656,1,T042,2026-11-12,2026-11-12 14:00,Northgate,Harbourside,Harbourside,13,fleet faults
+R01674,1,T061,2026-11-14,07:00,Harbourside,Westbrook,Harbourside,25,external
+R01675,1,T061,2026-11-14,07:00,Harbourside,Westbrook,Rivermouth,6,external
+R01677,1,T072,2026-11-14,15:00,Harbourside,Northgate,Kingsmere,15,operations
+R01689,1,T091,2026-11-15,08:00,Westbrook,Harbourside,Westbrook,56,fleet faults
+R01691,1,T022,2026-11-15,13:00,Westbrook,Northgate,Northgate,19,external
+R01693,1,T022,2026-11-15,13:00,Westbrook,Northgate,Westbrook,3,external
+R01700,1,T081,2026-11-16,,Northgate,Westbrook,Westbrook,29,external
+R01708,1,T011,2026-11-17,2026-11-17 06:00,Northgate,Harbourside,Northgate,22,
+R01710,1,T102,2026-11-17,16:00,Northgate,Harbourside,Northgate,31,fleet faults
+R01718,1,T022,2026-11-18,13:00,Westbrook,Northgate,Westbrook,42,external
+R01735,1,T091,2026-11-20,08:00,Westbrook,Harbourside,Harbourside,39,external
+R01737,1,T101,2026-11-20,09:00,Harbourside,Northgate,Kingsmere,39,infrastructure
+R01747,1,T041,2026-11-21,2026-11-21 07:00,Harbourside,Northgate,Kingsmere,49,
+R01751,1,T062,2026-11-21,14:00,Westbrook,Harbourside,Harbourside,33,operations
+R01757,1,T101,2026-11-22,09:00,Harbourside,Northgate,Northgate,31,external
+R01758,1,T062,2026-11-22,,,,Rivermouth,22,
+R01766,1,T032,2026-11-23,13:00,Harbourside,Westbrook,Harbourside,40,external
+R01767,1,T102,2026-11-23,,Northgate,Harbourside,Kingsmere,43,external
+R01768,1,T082,2026-11-23,15:00,Westbrook,Northgate,Ashford Vale,45,external
+R01776,1,T062,2026-11-24,14:00,Westbrook,Harbourside,Rivermouth,2,external
+R01785,1,T011,2026-11-25,06:00,Northgate,Harbourside,Kingsmere,12,operations
+R01786,1,T031,2026-11-25,06:00,Westbrook,Harbourside,Rivermouth,33,infrastructure
+R01789,1,T101,2026-11-26,09:00,Harbourside,Northgate,Kingsmere,13,external
+R01791,1,T032,2026-11-26,2026-11-26 13:00,Harbourside,Westbrook,Harbourside,36,external
+R01792,1,T062,2026-11-26,2026-11-26 14:00,Westbrook,Harbourside,Rivermouth,8,external
+R01793,1,T062,2026-11-26,14:00,Westbrook,Harbourside,Westbrook,7,infrastructure
+R01812,1,T081,2026-11-28,,Northgate,Westbrook,Northgate,13,
+R01813,1,T062,2026-11-28,14:00,Westbrook,Harbourside,Westbrook,2,external
+R01820,1,T092,2026-11-29,,Harbourside,Westbrook,Westbrook,21,
+R01828,1,T091,2026-11-30,08:00,Westbrook,Harbourside,Rivermouth,19,operations
+R01830,1,T081,2026-11-30,08:00,Northgate,Westbrook,Northgate,24,external
